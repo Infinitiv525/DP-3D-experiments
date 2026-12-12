@@ -43,16 +43,26 @@ latexmk -pdf -interaction=nonstopmode -halt-on-error supplementary.tex
 
 The source package was compiled and the rendered PDFs were inspected before
 backup. The main article has 19 single-column template pages and
-Supplementary Information has 5 pages. These are author-template page counts,
+Supplementary Information has 4 pages. These are author-template page counts,
 not the publisher's final typeset pagination.
 
 ## Version and scientific scope
 
-The migration retains the same experiment, numerical tables, equations,
-28 bibliography records, and eight figure images. The main manuscript uses
-five figures and three tables; the remaining three figures and two tables
-are in Supplementary Information. No new experimental runs or inferential
-results were introduced by the migration.
+The current version restores the approved IEEE article's complete 197-word
+abstract, scientific wording, section titles, and section order. Materials
+and Methods precedes Results; Background, Limitations, Reproducibility,
+and Conclusion remain separate. The optional Scientific Reports section
+reordering and editorial rewrites from the first migration were reversed.
+
+All original captions, numerical tables, equations, 28 bibliography records,
+and eight figure images are retained. The main manuscript uses five figures
+and three tables; the remaining three figures and two tables are in the
+supplement. The original appendix is preserved verbatim as Supplementary
+Note S1. Original author biographies are archived as
+[`source/author_biographies.txt`](source/author_biographies.txt).
+Only required publisher formatting, display references, and mandatory
+declarations differ from the approved article. No new experimental runs or
+inferential results were introduced.
 
 The cover letter records author-confirmed approval, absence of competing
 interests, no concurrent journal consideration, and no prior editorial
@@ -72,6 +82,6 @@ separate archival task has been completed.
 size, and SHA-256 hash of every other file in this directory. The manifest
 excludes itself. A directory-local `.gitattributes` disables line-ending
 conversion so archived files can be compared byte for byte with their local
-originals. The older `MIGRATION_REPORT.md` describes the migration stage;
-its statement that no upload occurred refers to that earlier stage, before
-this separate backup request.
+originals. The current migration report and exact change list describe this
+minimal adaptation; the initial, more extensively rearranged version remains
+available in Git history at commit `0d55cc9`.

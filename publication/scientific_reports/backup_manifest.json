@@ -2,11 +2,13 @@
   "repository": "Infinitiv525/DP-3D-experiments",
   "branch": "main",
   "folder": "publication/scientific_reports",
-  "base_commit": "51e6359c8443d76ebb5dd3c089b156432b271478",
-  "scope": "Scientific Reports manuscript, Supplementary Information, source, cover letter, and exact migration change record",
+  "base_commit": "0d55cc9faa7e36163af612c51d60af663f555bea",
+  "scope": "Minimal Scientific Reports adaptation restoring the approved IEEE abstract and scientific body",
+  "approved_abstract_words": 197,
+  "approved_scientific_body_restored": true,
   "manifest_excludes_itself": true,
-  "file_count_excluding_manifest": 38,
-  "total_bytes_excluding_manifest": 5490804,
+  "file_count_excluding_manifest": 39,
+  "total_bytes_excluding_manifest": 5437252,
   "files": [
     {
       "path": ".gitattributes",
@@ -15,18 +17,18 @@
     },
     {
       "path": "archives/scientific_reports_source.zip",
-      "bytes": 1340002,
-      "sha256": "6b8fe5829c5805623cfc1c7a3fdb55f6b9524f6603f5936f38479a33211459da"
+      "bytes": 1338945,
+      "sha256": "700708a4336e21fd8e1503ad11e1aab9bb5a10c4e5fea6f8089dc684a7769972"
     },
     {
       "path": "changes/article_ieee_to_scientific_reports.diff",
-      "bytes": 63315,
-      "sha256": "53d35e4511122518008e2576ef52d61ac7667524abecc0cd13daa86ddf7967c0"
+      "bytes": 28936,
+      "sha256": "08aa37d275c93852ba81d5628176509f5ec503db5caeb3d2574c1cac91a945d1"
     },
     {
       "path": "changes/MIGRATION_REPORT.md",
-      "bytes": 4505,
-      "sha256": "a1b34606ca9b8b839243fe06d6bec789ff33cfa01cd6222085588dc604a3bc58"
+      "bytes": 3056,
+      "sha256": "f0b55a44ca04c4c95ac60128a3955008f4da1ccebab279fa07022b3368207e08"
     },
     {
       "path": "changes/sn_nature_style_changes.diff",
@@ -35,8 +37,8 @@
     },
     {
       "path": "changes/zmeny_oproti_IEEE.txt",
-      "bytes": 17157,
-      "sha256": "d1c99439ea989bcd965a6848dd6b863db8bb50da49de2639df0a8be4fa9aee51"
+      "bytes": 6137,
+      "sha256": "650c80ffeb53df04336bd1c496995581db7f0cde6adb4bcdce7ccdc6b6ff4b77"
     },
     {
       "path": "cover_letter/cover_letter_scientific_reports.docx",
@@ -55,18 +57,18 @@
     },
     {
       "path": "manuscript/article_scientific_reports.pdf",
-      "bytes": 1357878,
-      "sha256": "28b99a54cd684eb8b715e7595083e677ebad140f168e23f7a0b2cd1c07a2ed82"
+      "bytes": 1383719,
+      "sha256": "d965b0b9a8450c00968395f5b342a1750e456561da7d4b9048a5f2fc194308ad"
     },
     {
       "path": "manuscript/supplementary_information.pdf",
-      "bytes": 561104,
-      "sha256": "378be358c5c3ee76ad1b4e6ad211beba25bf486353846ab0066cb98b181471fc"
+      "bytes": 532540,
+      "sha256": "729c42fe5bb38ff9a54bc18ddf058f65e6a0d673b73a73557ec9182d3d4d6336"
     },
     {
       "path": "README.md",
-      "bytes": 3898,
-      "sha256": "f2daa520663991da4ef61e9e8b58761cadc6b97a348f7e18a73f72d0810a3809"
+      "bytes": 4549,
+      "sha256": "d260fca24a2f8d1c69811c4ccc65b8377640d49fbe0607e160392e872337b68c"
     },
     {
       "path": "source/article.bbl",
@@ -75,8 +77,8 @@
     },
     {
       "path": "source/article.tex",
-      "bytes": 48333,
-      "sha256": "ad46ea0ecf0d4aad5a53711b97f6dfcbd3bf85dd0cbb01ece5b39a68df6f2f6a"
+      "bytes": 47374,
+      "sha256": "6c19cf63be8dd0ce32167eee644d305dd7b349d6264a7c497e952f7d42104228"
     },
     {
       "path": "source/article_figures/fig0_workflow.png",
@@ -159,9 +161,14 @@
       "sha256": "32e36c279dee303722ba63603e47f10ffde0fcd3506eb41ecd8504c869173ccd"
     },
     {
+      "path": "source/author_biographies.txt",
+      "bytes": 1386,
+      "sha256": "b9b9eede6604a8e8419bfec6ca9fbc3957caf70904aa27f8f6978d97f2209524"
+    },
+    {
       "path": "source/AUTHOR_METADATA.md",
-      "bytes": 1206,
-      "sha256": "90a53fb3f767487ddb1d148903d832996047373cfdb61625d0ae6b9658387d0d"
+      "bytes": 1390,
+      "sha256": "ec131e73e864b93d6277754b7d8b143aac09f0be66c5b9d8265caaa2e3c1bfe7"
     },
     {
       "path": "source/bst/sn-nature.bst",
@@ -170,18 +177,18 @@
     },
     {
       "path": "source/migration_manifest.json",
-      "bytes": 673,
-      "sha256": "a54fe3379a22d7d29f31f7417ce835c220003bfbaf0de7092f1b45d0561bf2b5"
+      "bytes": 1150,
+      "sha256": "4c8694a0d3caf6555e54b8c816f63702afb9461b188b70d967ded494ce1429fb"
     },
     {
       "path": "source/MIGRATION_REPORT.md",
-      "bytes": 4505,
-      "sha256": "a1b34606ca9b8b839243fe06d6bec789ff33cfa01cd6222085588dc604a3bc58"
+      "bytes": 3056,
+      "sha256": "f0b55a44ca04c4c95ac60128a3955008f4da1ccebab279fa07022b3368207e08"
     },
     {
       "path": "source/README_ARTICLE.md",
-      "bytes": 3602,
-      "sha256": "0c12f9fca89949897b18f897316168a3ba243410e0ee766a137f7c4548fdbcbe"
+      "bytes": 3456,
+      "sha256": "5cf8219ed627054a193ae63493f2ac38e2b9d314cfef9fd36ac8c22fda33de48"
     },
     {
       "path": "source/sn-jnl.cls",
@@ -195,8 +202,8 @@
     },
     {
       "path": "source/supplementary.tex",
-      "bytes": 8299,
-      "sha256": "86f068f333248917a4b89d7e1d3cc400a8f313f183caa4d82847fab30f260005"
+      "bytes": 5231,
+      "sha256": "d239104c8f63f0d7ea5d0781b135ad018a779c46b1795a132bda13a01fcc7943"
     }
   ]
 }

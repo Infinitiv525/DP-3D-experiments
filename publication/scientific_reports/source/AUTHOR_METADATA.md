@@ -18,9 +18,11 @@
    - Corresponding author.
 
 Names, author order, contact details, and existing ORCID records were carried
-over from the verified article metadata. Department-level affiliations are
-shown separately in the Springer Nature author block. ORCID identifiers can
-be entered in the submission portal.
+over from the verified article metadata. The printed article uses the same
+shared faculty-level affiliation as the approved IEEE version; department
+information above is retained as author metadata. ORCID identifiers can be
+entered in the submission portal. The approved IEEE biographies are preserved
+verbatim in `author_biographies.txt` outside the research manuscript.
 
 The submitting author confirmed the contribution descriptions included in
 `article.tex` and confirmed absence of competing interests for all three

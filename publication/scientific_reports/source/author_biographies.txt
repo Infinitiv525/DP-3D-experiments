@@ -1,0 +1,26 @@
+APPROVED IEEE AUTHOR BIOGRAPHIES
+
+Preserved verbatim as author metadata rather than IEEE-specific
+biography blocks in the Scientific Reports research manuscript.
+
+Luk{\'a}{\v{s}} Toma{\v{s}}{\v{c}}{\'i}k
+is pursuing the Ph.D. degree with the Department of Computers and Informatics,
+Faculty of Electrical Engineering and Informatics, Technical University of
+Ko{\v{s}}ice, Slovakia. His research interests include scientific machine
+learning, neural operators, physics-informed neural networks, computational
+fluid dynamics, and reproducible high-performance computing.
+
+Norbert {\'A}d{\'a}m
+is an Associate Professor with the Department of Computers and Informatics,
+Faculty of Electrical Engineering and Informatics, Technical University of
+Ko{\v{s}}ice, Slovakia, and the Head of the Computer Architectures and Security
+Laboratory. His research interests include advanced and parallel computer
+architectures, high-performance computing, simulation, and performance
+evaluation of computer systems.
+
+Nikola Toma{\v{s}}{\v{c}}{\'i}kov{\'a}
+(formerly Nikola Geciov{\'a}) is with the Department of Mathematics and
+Theoretical Informatics, Faculty of Electrical Engineering and Informatics,
+Technical University of Ko{\v{s}}ice, Slovakia. Her research interests include
+discrete-event systems, optimization, computational modeling, and applications
+of artificial intelligence in education.
