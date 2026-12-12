@@ -1,0 +1,25 @@
+{
+  "main_figures": [
+    "fig0_workflow.png",
+    "fig2_primary_contrasts.png",
+    "fig4_search_trajectories.png",
+    "fig6_training_diagnostics.png",
+    "fig8_final_flow_case.png"
+  ],
+  "main_tables": [
+    "tab:accuracy",
+    "tab:contrasts",
+    "tab:behavior"
+  ],
+  "supplementary_figures": [
+    "fig1_test_accuracy.png",
+    "fig3_search_cost.png",
+    "fig5_latency.png"
+  ],
+  "supplementary_tables": [
+    "tab:configurators",
+    "tab:rationale"
+  ],
+  "preserved_ieee_source_sha256": "fadd1576bdd71db5ff013d7cb74d763e06d9c4b1b7890b8021b5834d7f0a5d1f",
+  "preserved_bibliography_sha256": "32e36c279dee303722ba63603e47f10ffde0fcd3506eb41ecd8504c869173ccd"
+}

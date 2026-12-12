@@ -1,0 +1,365 @@
+PRESNÝ ZOZNAM ZMIEN: IEEE ACCESS -> SCIENTIFIC REPORTS
+
+Porovnanie sa vzťahuje na poslednú zachovanú IEEE verziu, nie na staršie
+verzie experimentu ani na skoršie návrhy článku.
+
+Východiskové súbory:
+  ACCESS_latex_template_20260513/article.tex
+  ACCESS_latex_template_20260513/article_references.bib
+
+Porovnávané nové súbory:
+  sn-article-template/article.tex
+  sn-article-template/supplementary.tex
+  sn-article-template/article_references.bib
+
+Úplný riadkový rozdiel je v súbore
+  article_ieee_to_scientific_reports.diff
+Lokálna oprava dodaného bibliografického štýlu je zaznamenaná v
+  sn_nature_style_changes.diff
+
+Tento zoznam opisuje vykonanú migráciu. Pri príprave sprievodného listu
+a tohto porovnania sa obsah článku ani jeho prílohy ďalej nemenil.
+
+
+1. ČO SA VO VEDECKOM EXPERIMENTE NEZMENILO
+
+1.1 Zachovaný je názov:
+    Local Large Language Models for Fourier Neural Operator Hyperparameter
+    Selection: A Controlled Study of Steady 3D Flow.
+
+1.2 Zachované je poradie autorov Lukáš Tomaščík, Norbert Ádám,
+    Nikola Tomaščíková. Korespondenčnou autorkou zostáva Nikola.
+    Zachované sú všetky tri kontaktné e-mailové adresy.
+
+1.3 Zachovaný je dataset, jeho rozdelenie podľa geometrií, 1 000 prípadov,
+    pomer 700/150/150, rozlíšenie 64^3 a celý existujúci predspracovací postup.
+
+1.4 Zachované sú architektúra FNO, jej veľkosť, tréningový horizont,
+    štyri hľadané hyperparametre, ich rozsahy, štyri rodiny LLM,
+    TPE, náhodné hľadanie a manuálna konfigurácia.
+
+1.5 Zachovaných je 15 hlavných hľadaní na adaptívnu metódu, 12 pokusov
+    na hľadanie a päť spoločných záverečných tréningových seedov.
+    Tri pilotné hľadania na metódu zostávajú vylúčené z hlavnej inferencie.
+
+1.6 Zachované sú definície straty, relatívnych chýb a skóre S,
+    presné sign-flip testy, Bonferroniho korekcia, bootstrap aj jeho seedy.
+    Samotné matematické výrazy sa nemenili.
+
+1.7 Všetky číselné hodnoty v piatich pôvodných tabuľkách sú totožné.
+    Nezmenili sa p-hodnoty, intervaly, závery, počty behov ani latencie.
+
+1.8 Všetkých osem použitých obrazových súborov je obsahovo totožných;
+    zhodu potvrdzujú kontrolné súčty SHA-256. Grafy sa neprepočítavali.
+
+1.9 BibTeX databáza je zhodná bajt po bajte. Zachovaných je všetkých
+    28 referencií a aj ich číslovanie v zostavenom zozname [1] až [28].
+    Predchádzajúce návrhy na doplnenie DOI alebo opravu strán sa nevykonali.
+
+
+2. ŠABLÓNA A VZHĽAD
+
+2.1 Trieda dokumentu sa zmenila z ieeeaccess na sn-jnl s voľbami
+    pdflatex,sn-nature. Dvojstĺpcová IEEE sadzba sa zmenila na
+    jednostĺpcovú sadzbu dodanej šablóny Springer Nature.
+
+2.2 Prispôsobili sa fonty, okraje, riadkovanie a umiestnenie titulku,
+    abstraktu, kontaktov, nadpisov, popisov a referencií.
+    Použili sa T1/Latin Modern fonty a nečíslované sekčné nadpisy.
+    V zdroji je nastavené raggedright a raggedbottom podľa novej sadzby.
+
+2.3 Odstránené sú IEEE makrá a pomocné nastavenia, najmä:
+    history, doi, vol, year, authorrefmark, address, tfootnote,
+    markboth, corresp, titlepgskip, PARstart, EOD a IEEE úpravy boldmath.
+    Odstránené sú aj pomocná definícia loga BibTeX a balík cite;
+    citovanie zabezpečuje nová trieda s natbib.
+
+2.4 Zmizli zástupné IEEE údaje o prijatí, akceptovaní, publikovaní,
+    ročníku a DOI, ktoré neboli reálnymi pridelenými údajmi.
+
+2.5 Pôvodný bežiaci IEEE titulok nahradil skrátený názov v argumente
+    title: Local LLMs for FNO hyperparameter selection.
+    Plný názov článku sa nezmenil.
+
+2.6 Všetky tri biografie autorov boli z novej verzie odstránené.
+    Samotná identita autorov a ich poradie sa tým nemenia.
+
+2.7 Výsledné lokálne PDF: IEEE verzia má 11 strán;
+    nová hlavná verzia 19 strán a samostatná príloha 5 strán.
+    Rozdiel vyplýva zo sadzby, presunov a opísaných doplnení,
+    nie z nových experimentov. Nejde o odhad finálnej vydavateľskej sadzby.
+
+
+3. TITULNÁ STRANA A AFILIÁCIE
+
+3.1 Mená už nie sú vynútene zapísané veľkými písmenami.
+    Každý autor má samostatný blok author/fnm/sur/email.
+
+3.2 Jedna všeobecná fakultná afiliácia sa rozdelila na dve podrobnejšie:
+    - Lukáš a Norbert: Department of Computers and Informatics,
+      Faculty of Electrical Engineering and Informatics, TUKE.
+    - Nikola: Department of Mathematics and Theoretical Informatics,
+      Faculty of Electrical Engineering and Informatics, TUKE.
+    Katedry sa prevzali z existujúcich overených autorských metadát.
+
+3.3 Korespondenčná autorka je označená hviezdičkou v novej šablóne.
+    V závere je navyše samostatná veta o korešpondencii a materiáloch.
+
+3.4 ORCID identifikátory zostávajú v sprievodných metadátach.
+    Do tlačeného autorského bloku sa nepridávali ani z neho neodstraňovali.
+
+
+4. ABSTRAKT A KĽÚČOVÉ SLOVÁ
+
+4.1 Abstrakt sa preformuloval a skrátil zo 197 na 174 slov pri rovnakom
+    počítaní podľa medzier v LaTeX texte. Aj pôvodný abstrakt už spĺňal
+    hranicu 200 slov; skrátenie nebolo opravou prekročeného limitu.
+
+4.2 Zachované sú výskumná otázka, počet prípadov a rozdelenie dát,
+    rozsah opakovaní, päť seedov, skóre TPE 0.1828, rozdiely
+    0.0509--0.0665, 98.75 % intervaly, štatistický záver, opakovanie
+    konfigurácií, rozhodovacia réžia a záver o neprínose testovaných LLM.
+
+4.3 Úplné názvy štyroch LLM v abstrakte nahradilo označenie štyroch
+    lokálnych open-weight modelov. Konkrétne názvy zostali v tele článku.
+
+4.4 Číselná horná hranica upraveného p z pôvodného abstraktu bola
+    vypustená; nový abstrakt uvádza významnosť po Bonferroniho korekcii.
+    Presné p-hodnoty ostali v tabuľke a v texte článku.
+
+4.5 Označenie p99 sa v abstrakte rozpísalo na 99th-percentile.
+    Nový abstrakt výslovne uvádza NVIDIA H200 a celé polia 64^3;
+    pôvodné výslovné slovo GPU-resident je v abstrakte vypustené.
+    Hranice merania zostali podrobne opísané v Methods.
+
+4.6 Pôvodné prostredie abstract sa zmenilo na makro abstract novej triedy.
+    Pôvodných šesť kľúčových slov sa bez zmeny obsahu prenieslo
+    z prostredia keywords do makra keywords.
+
+
+5. ZMENA ŠTRUKTÚRY A PRESUNY TEXTU
+
+5.1 Nové poradie štyroch hlavných častí:
+    Introduction -> Results -> Discussion -> Methods.
+    V IEEE verzii boli Methods a štatistické vyhodnotenie pred Results.
+
+5.2 Background and Related Work sa začlenilo do Introduction.
+    Odstránili sa jeho samostatné nadpisy:
+    - From Reduced Fluid Models to Learned CFD;
+    - Physics-Informed Learning and Neural Operators;
+    - LLMs as Sequential Hyperparameter Optimizers.
+    Obsah odsekov a ich citácie sa zachovali.
+
+5.3 Úvodné ozdobné PARstart sa zmenilo na obyčajné slovo Repeated.
+    Veta The contributions are: sa zmenila na The study contributes:.
+    Obsah štyroch položiek zoznamu prínosov zostal zachovaný.
+
+5.4 Schéma experimentu sa presunula zo záveru metodiky na koniec úvodu.
+    Pribudla veta:
+    Figure 1 outlines the common experimental protocol.
+    Existujúci odkaz na tú istú schému v metodike zostal zachovaný.
+
+5.5 Materials and Methods sa premenovalo na Methods a presunulo
+    za Discussion. Jeho štyri pôvodné podčasti zostali zachované.
+
+5.6 Zrušil sa samostatný hlavný nadpis Evaluation and Statistical Analysis.
+    Podčasti Predictive Metrics, Prespecified Paired Inference
+    a Cost and Latency sa začlenili pod Methods.
+
+5.7 Limitations and Threats to Validity sa začlenilo do Discussion
+    bez vlastného nadpisu. Text obmedzení sa zachoval.
+
+5.8 Conclusion sa začlenilo na koniec Discussion bez vlastného nadpisu.
+    Záverečný odsek a jeho vedecký záver zostali zachované.
+
+5.9 Pôvodná príloha Main Experiment Record Integrity sa stala podčasťou
+    Main experiment record integrity v Methods. Zrušilo sa appendices.
+    Text o pilotoch, uzamknutí modelov, archíve a prevádzkových obnovách
+    zostal zachovaný.
+
+5.10 Reproducibility and Data Availability už netvorí jeden hlavný oddiel.
+     Jeho obsah sa prepracoval na Data availability a Code availability
+     v závere rukopisu; podrobnosti sú v bode 8.
+
+
+6. PRESNÉ PREČÍSLOVANIE OBRÁZKOV A TABULIEK
+
+OBRÁZKY
+  Pôvodný IEEE Fig. 1  -> hlavný Figure 1: schéma experimentu.
+  Pôvodný IEEE Fig. 2  -> Supplementary Figure S1: presnosť metód.
+  Pôvodný IEEE Fig. 3  -> hlavný Figure 2: párové rozdiely oproti TPE.
+  Pôvodný IEEE Fig. 4  -> hlavný Figure 3: priebeh hľadania.
+  Pôvodný IEEE Fig. 5  -> hlavný Figure 4: tréningové diagnostiky.
+  Pôvodný IEEE Fig. 6  -> hlavný Figure 5: vizualizácia prúdenia.
+  Pôvodný IEEE Fig. 7  -> Supplementary Figure S2: časové náklady.
+  Pôvodný IEEE Fig. 8  -> Supplementary Figure S3: latencia.
+
+TABUĽKY
+  Pôvodná IEEE Table I   -> Supplementary Table S1: nastavenia metód.
+  Pôvodná IEEE Table II  -> hlavná Table 1: presnosť a zložky chyby.
+  Pôvodná IEEE Table III -> hlavná Table 2: primárne štatistické kontrasty.
+  Pôvodná IEEE Table IV  -> hlavná Table 3: diverzita a náklady hľadania.
+  Pôvodná IEEE Table V   -> Supplementary Table S2: audit návrhov LLM.
+
+6.1 Pôvodných 13 položiek zostalo zachovaných: v hlavnom texte je
+    päť obrázkov a tri tabuľky, v prílohe tri obrázky a dve tabuľky.
+    Hlavný článok tak používa osem zobrazovacích položiek.
+
+6.2 Odkazy v texte sa aktualizovali podľa nových umiestnení.
+    Skratka Fig. sa v autorskom texte nahradila slovom Figure.
+    Automatický popis obrázkov novej triedy môže naďalej tlačiť Fig.
+
+6.3 Pri odkazoch na relatívne chyby sa doplnilo slovo equations:
+    All norms in equations (3)--(4) are ...
+    Rovnice ani ich číslovanie sa nezmenili.
+
+6.4 Dvojstĺpcové prostredia figure*/table* sa nahradili jednostĺpcovými
+    figure/table; umiestnenie [t] sa zmenilo na [tbp].
+    Upravili sa šírky obrázkov, veľkosť a zalamovanie hlavičiek tabuliek
+    a rozostupy stĺpcov. Pribudli bariéry proti presunu plávajúcich objektov.
+
+
+7. KONKRÉTNE ÚPRAVY POPISOV A BUNIEK TABULIEK
+
+7.1 K hlavnej Table 1 pribudlo vysvetlenie, že adaptívne metódy sú
+    priemery z 15 hľadaní po piatich záverečných seedoch, manuálna
+    referencia je priemer z piatich seedov a každý model sa vyhodnotil
+    na 15 geometriách po 10 prípadoch. Hodnoty tabuľky sa nemenili.
+
+7.2 K hlavnej Table 3 pribudlo vysvetlenie, že priemery vychádzajú
+    z 15 hľadaní a počty návrhov a víťazov sú agregované za tieto behy.
+    Hodnoty tabuľky sa nemenili.
+
+7.3 V Supplementary Table S1 sa veta o generation seed zmenila
+    z listed in the supplement na in the executed run configuration.
+    Nepridalo sa nové číselné tvrdenie o tomto seede. Ide o zmenu odkazu
+    na miesto jeho záznamu, nie o zmenu vykonaného generovania.
+
+7.4 Ostatné tri popisy tabuliek sú textovo rovnaké po zjednotení medzier.
+    Popisy všetkých ôsmich obrázkov zostali obsahovo nezmenené.
+
+
+8. DOSTUPNOSŤ DÁT, KÓDU A NOVÉ VYHLÁSENIA
+
+8.1 Data availability po novom obsahuje priamy odkaz
+    https://huggingface.co/datasets/BGLab/FlowBench
+    a presnú revíziu 937c672604d4c9f39aceedf1fa2f0a603695264b.
+    Revízia už bola v existujúcej reprodukčnej dokumentácii;
+    jej explicitný výskyt v hlavnom texte je nový.
+
+8.2 Výslovne sa uvádza dostupnosť zmrazených skóre, aliasov, tabuliek,
+    zdrojových dát ku grafom a štatistických reportov. Doplnené je,
+    že sa nešíria originálne váhy jazykových modelov. Nešírenie
+    FlowBench polí a ich licencia CC BY-NC 4.0 zostali zachované.
+
+8.3 Code availability zachováva rozlíšenie medzi reprodukciou štatistiky
+    a kompletným opakovaním hľadania, tréningu a merania. Zachované je
+    upozornenie, že do verejného archívu treba doplniť vykonané zdroje
+    s overenými kontrolnými súčtami. Zachované sú požiadavky
+    na FlowBench, Linux/Slurm, H200 a údaj 176.68 GPU-hodín.
+
+8.4 Nová podčasť Software preparation v Methods uvádza:
+    Software preparation included AI-assisted code development as disclosed
+    in the Acknowledgements. The authors verified the executed implementation,
+    numerical outputs, and statistical analysis.
+    Konkrétny názov OpenAI Codex zostal iba v poďakovaní.
+
+8.5 Nadpis Acknowledgment sa zmenil na Acknowledgements.
+    K poďakovaniu Perunu sa doplnilo under project perun2601449.
+    Identifikátor už bol v pôvodnej IEEE poznámke na titulnej strane;
+    nejde o nový projekt. Znenie podpory ITMS21+: 401101C360
+    aj pôvodný krátky AI disclaimer zostali zachované.
+
+8.6 Pribudlo Author contributions podľa potvrdenia zadávateľa:
+    - L.T.: návrh experimentov, softvér, vykonanie experimentov,
+      správa a analýza dát, vizualizácie a prvý rukopis.
+    - N.Á.: teoretické východiská, prístup k HPC, odborná revízia
+      a editácia rukopisu.
+    - N.T.: analýza a interpretácia výsledkov, príprava, revízia
+      a editácia rukopisu.
+
+8.7 Pribudlo Additional information s potvrdeným vyhlásením
+    The authors declare no competing interests.
+    Nasleduje informácia o Supplementary Information a o korešpondencii
+    smerovanej Nikole Tomaščíkovej.
+
+
+9. NOVÉ SUPPLEMENTARY INFORMATION
+
+9.1 Vytvoril sa samostatný dokument supplementary.tex s názvom článku,
+    úplným zoznamom autorov, afiliáciami a kontaktmi na prvej strane.
+
+9.2 Okrem piatich presunutých obrázkov/tabuliek obsahuje Supplementary
+    Methods: prostredie Python/NumPy/PyTorch/CUDA/Optuna, presnosť výpočtov,
+    seedy, rozsah fyzických a logických behov, kontrakt promptu,
+    pravidlá odpovede a opravy formátu, štatistickú reprodukciu,
+    SHA-256 vstupov a rozsah dostupného archívu.
+
+9.3 Tieto detaily sa prevzali z predchádzajúcich REPRODUCIBILITY.md
+    a EXECUTED_SOURCE_MANIFEST.md a z už existujúceho metodického textu.
+    Ich sústredenie v jednom PDF je nové; nepredstavujú nové meranie.
+    Dlhé kontrolné súčty sa zalomili do samostatných riadkov.
+
+
+10. REFERENCIE A OPRAVA DODANÉHO ŠTÝLU
+
+10.1 Zobrazovanie referencií sa zmenilo z IEEEtran na sn-nature.
+     Nový štýl mení poradie a interpunkciu prvkov záznamu,
+     typografiu názvov/ročníkov, mená autorov a použitie et al.
+     Tieto výstupné zmeny nie sú editáciou BibTeX údajov.
+
+10.2 Dodaný sn-nature.bst mal pri konferenčných záznamoch bez editora
+     chybu zásobníka a vynechával názov konferencie. V lokálnej kópii
+     sa opravila funkcia format.in.ed.booktitle tak, aby spoľahlivo
+     vracala názov konferencie aj bez zadaných editorov.
+
+10.3 Z funkcie format.inpro.title sa odstránilo emphasize, aby názov
+     konferenčného príspevku zostal v bežnom reze. Názov zborníka
+     zostáva odlíšený samostatne. Pôvodný dodaný súbor v bst/ sa nemenil.
+
+
+11. SÚBORY A OVERENIE
+
+11.1 Vytvorené sú nové article.tex, supplementary.tex a ich PDF,
+     kópia nezmenenej databázy referencií, kópie pôvodných obrázkov,
+     lokálny štýl, autorské metadáta, migračný manifest a dokumentácia.
+     Dodané vzory sn-article.tex, sn-bibliography.bib a sn-jnl.cls
+     sa neprepisovali. Pôvodný IEEE priečinok zostal zachovaný.
+
+11.2 Pre migráciu vznikli prepare_migration.py, check_migration.py
+     a package_article.py. ZIP obsahuje prenositeľné zdroje článku,
+     prílohy, triedu, štýl, referencie a použité obrázky.
+
+11.3 Overilo sa zostavenie hlavného PDF aj prílohy vrátane zostavenia
+     v samostatnom priečinku z rozbaleného zdrojového balíka.
+     Skontrolovali sa všetky výsledné strany, citácie a odkazy.
+     Logy neobsahujú nezadefinované odkazy ani pretečené boxy;
+     šablóna vypisuje diagnostiky nedoplnených medzier underfull.
+
+11.4 Pri migrácii sa nespustili nové výpočty na Perune,
+     nepretrénovali sa modely a neprepočítali inferenčné výsledky.
+     Nevytvorilo sa nové verejné vydanie a článok sa neodoslal časopisu.
+
+11.5 Sprievodný list a tento zoznam vznikli až na následnú požiadavku.
+     List je adresovaný Scientific Reports, podpísaný menom
+     korespondenčnej autorky ako pripravený návrh na odoslanie.
+     Neobsahuje návrhy ani vylúčenia konkrétnych recenzentov.
+
+
+12. KONTROLNÉ SÚČTY POROVNÁVANÝCH ZDROJOV (SHA-256)
+
+Pôvodný IEEE article.tex:
+fadd1576bdd71db5ff013d7cb74d763e06d9c4b1b7890b8021b5834d7f0a5d1f
+
+Nový Scientific Reports article.tex:
+ad46ea0ecf0d4aad5a53711b97f6dfcbd3bf85dd0cbb01ece5b39a68df6f2f6a
+
+Nový supplementary.tex:
+86f068f333248917a4b89d7e1d3cc400a8f313f183caa4d82847fab30f260005
+
+Pôvodný aj nový article_references.bib:
+32e36c279dee303722ba63603e47f10ffde0fcd3506eb41ecd8504c869173ccd
+
+Za presné znenie každej zdrojovej úpravy slúži priložený unified diff.
+Riadkové presuny v ňom môžu vyzerať ako vymazanie a opätovné vloženie;
+preto tento čitateľný zoznam rozlišuje presuny od obsahových zmien.

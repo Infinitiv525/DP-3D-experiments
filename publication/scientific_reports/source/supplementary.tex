@@ -1,0 +1,174 @@
+% Migrated manuscript for Scientific Reports; publisher template v3.1.
+\documentclass[pdflatex,sn-nature]{sn-jnl}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{graphicx}
+\usepackage{amsmath,amssymb,amsfonts}
+\usepackage{textcomp}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{array}
+\usepackage{multirow}
+\usepackage{bm}
+\usepackage{placeins}
+\usepackage{ragged2e}
+\newcommand{\score}{\ensuremath{S}}
+\newcommand{\velerr}{\ensuremath{E_U}}
+\newcommand{\presserr}{\ensuremath{E_p}}
+\unnumbered
+\raggedbottom
+\begin{document}
+\title{Supplementary Information}
+\subtitle{Local Large Language Models for Fourier Neural Operator Hyperparameter Selection: A Controlled Study of Steady 3D Flow}
+
+\author[1]{\fnm{Luk{\'a}{\v{s}}} \sur{Toma{\v{s}}{\v{c}}{\'i}k}}\email{lukas.tomascik@tuke.sk}
+\author[1]{\fnm{Norbert} \sur{{\'A}d{\'a}m}}\email{norbert.adam@tuke.sk}
+\author*[2]{\fnm{Nikola} \sur{Toma{\v{s}}{\v{c}}{\'i}kov{\'a}}}\email{nikola.tomascikova@tuke.sk}
+\affil[1]{\orgdiv{Department of Computers and Informatics, Faculty of Electrical Engineering and Informatics}, \orgname{Technical University of Ko{\v{s}}ice}, \orgaddress{\city{Ko{\v{s}}ice}, \postcode{042 00}, \country{Slovakia}}}
+\affil[2]{\orgdiv{Department of Mathematics and Theoretical Informatics, Faculty of Electrical Engineering and Informatics}, \orgname{Technical University of Ko{\v{s}}ice}, \orgaddress{\city{Ko{\v{s}}ice}, \postcode{042 00}, \country{Slovakia}}}
+\maketitle
+\raggedright
+\raggedbottom
+\renewcommand{\thefigure}{S\arabic{figure}}
+\renewcommand{\thetable}{S\arabic{table}}
+\section*{Supplementary Methods}
+\subsection*{Computational environment and random seeds}
+The executed environment used Python 3.12.15, NumPy 2.5.4,
+PyTorch 2.12.0+cu130, CUDA 13.0, Optuna 5.0.0, and four PyTorch CPU threads.
+FNO training and inference used FP32 with TF32 disabled; language-model
+checkpoints used BF16 loading on one NVIDIA H200. Table~\ref{tab:configurators}
+records method-specific settings. Model revisions are specified in the main
+article references.
+
+The 15 search-repeat seeds were the consecutive integers from 20261211 to
+20261225. The trial-training seed base was 620000 with stride 100; the five
+common final-training seeds were 710001--710005. These integers are
+reproducibility identifiers rather than physical quantities or execution
+dates. All six adaptive methods used three shared starting configurations
+within a repeat and nine method-selected slots. The complete design contains
+90 searches, 455 logical final references, 235 distinct physical final
+networks, and 35,250 saved held-out model--case rows. Exact
+configuration--seed duplicates were aliases, not additional trainings.
+
+\subsection*{Language-model prompt contract}
+Each call used the same model-independent contract: select the next FNO
+training configuration to minimise validation score, without changing
+architecture, data, optimizer family, epoch budget, or code. The input supplied
+the four bounded hyperparameter domains, the remaining counted-trial budget,
+and the completed trial history with trial identifiers, configurations,
+validation scores, and failures. Learning rate and weight decay used the
+continuous bounds stated in Methods; pressure and divergence weights used
+the same finite candidate sets for every selector.
+
+The response schema required one learning rate, weight decay, pressure weight,
+and divergence weight within the allowed domains, plus a short public
+rationale, cited completed-trial identifiers, an expected effect, and a risk.
+Generation was deterministic. One formatting repair was allowed; invalid
+replies, timeouts, and repeated configurations consumed a counted slot.
+Hidden chain-of-thought was not requested. This describes the experimental
+contract; the byte-for-byte executed template is identified by the protocol
+source SHA-256 below and is not reconstructed from the public rationales.
+
+\subsection*{Statistical reproduction and archive scope}
+Primary statistics use only the 15 main-experiment search repeats. The
+three preliminary repeats per method are excluded. The paired score tensor
+has dimensions six adaptive methods by 15 geometries by 15 search repeats
+by five final-training seeds. The reproduction script enumerates all
+32,768 sign assignments for each primary contrast and repeats the
+prespecified 10,000-replicate bootstrap with seed 520001. It verifies the
+following frozen input hashes before analysis:
+\noindent Paired scores:\par
+\noindent\path{634dffa34b8f7fc73cc17536993e0a9232af109d4bdb2101abc7b72de693c331}.\par
+\noindent Predeclared statistics:\par
+\noindent\path{9059f3df621bca71ca3eddba7f49a3a9446ebf10fd75dd222416e8ee869319ad}.
+The executed protocol source is identified by SHA-256
+\path{71ce39c0dfc56c25ca4c5d40b9dc4dca49aa38273c10ae53c727f60cc34bb87a}.
+The source manifest is an integrity record, not a substitute for the files.
+Statistical reproduction from frozen aggregates is supported by the public
+archive. End-to-end reproduction additionally requires restoration and hash
+verification of all executed sources listed in that manifest, the external
+FlowBench arrays, and the original compute environment.
+
+The machine-readable records and reproduction scripts are available from
+\url{https://github.com/Infinitiv525/DP-3D-experiments/releases/tag/fno-llm-confirmatory-v1}.
+Preliminary flow-field and latency audits are identified in the main article
+and do not enter the primary accuracy inference.
+
+\FloatBarrier
+\section*{Supplementary tables}
+The following implementation settings and proposal audit support the main
+article. The architecture, data split, trial budgets, and reported numerical
+results are identical to the preserved experiment record.
+\begin{table}[tbp]
+\caption{Frozen configuration-method settings.}
+\label{tab:configurators}
+\centering
+\begin{tabularx}{\textwidth}{@{}p{0.17\textwidth}X@{}}
+\toprule
+Method & Setting \\
+\midrule
+TPE & Optuna 5.0.0; seed = search-repeat seed + 1,000,000;
+\texttt{n\_startup\_trials=3}, \texttt{n\_ei\_candidates=24},
+\texttt{multivariate=False}, \texttt{constant\_liar=False}, no pruning. \\
+All LLMs & Local checkpoint pinned by revision; BF16 loading on one H200;
+deterministic generation (\texttt{do\_sample=False}); fixed generation seed
+in the executed run configuration; maximum input 8,192 tokens; maximum output 512 tokens; 90-s
+generation cap; at most one repair. \\
+Qwen / Granite & Chat-template thinking mode disabled. \\
+Ministral & Original FP8 checkpoint loaded with the Transformers
+\texttt{mistral3\_dequantize\_fp8} path and dequantized to BF16. \\
+Random & Independent log-uniform draws for learning rate and weight decay;
+uniform draws from the two categorical weight sets. \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\begin{table}[tbp]
+\caption{Descriptive audit of successful adaptive proposals. A non-best
+duplicate repeats a previously evaluated configuration that was not the best
+visible configuration.}
+\label{tab:rationale}
+\centering
+\begin{tabular}{lrrr}
+\toprule
+LLM & Novel & Best duplicate & Non-best duplicate \\
+\midrule
+Qwen3-8B & 1 & 106 & 27 \\
+Ministral-3-8B & 90 & 5 & 39 \\
+Phi-4-mini & 14 & 46 & 75 \\
+Granite-3.3-8B & 10 & 25 & 90 \\
+\bottomrule
+\end{tabular}
+\end{table}
+\FloatBarrier
+\section*{Supplementary figures}
+
+\begin{figure}[tbp]
+\centering
+\includegraphics[width=0.92\textwidth]{article_figures/fig1_test_accuracy.png}
+\caption{Held-out score after validation-only selection. Bars show method
+means; open points show the 15 search-repeat means, except for the manual
+baseline, where filled points show the five final-training seeds.}
+\label{fig:accuracy}
+\end{figure}
+
+\begin{figure}[tbp]
+\centering
+\includegraphics[width=0.92\textwidth]{article_figures/fig3_search_cost.png}
+\caption{Recorded process time per search repeat. Classical methods did not
+run an LLM process; their lightweight sampler bookkeeping was not separately
+instrumented.}
+\label{fig:cost}
+\end{figure}
+
+\begin{figure}[tbp]
+\centering
+\includegraphics[width=0.92\textwidth]{article_figures/fig5_latency.png}
+\caption{Worst round-level p99 latency across 70 preliminary physical networks
+and three measurement rounds on an NVIDIA H200. The same FNO architecture was
+used in the main experiment.}
+\label{fig:latency}
+\end{figure}
+
+\FloatBarrier
+\end{document}

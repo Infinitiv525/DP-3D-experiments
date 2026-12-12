@@ -1,0 +1,250 @@
+\begin{thebibliography}{10}
+\expandafter\ifx\csname url\endcsname\relax
+  \def\url#1{\burl{#1}}\fi
+\expandafter\ifx\csname urlprefix\endcsname\relax\def\urlprefix{URL }\fi
+\providecommand{\bibinfo}[2]{#2}
+\providecommand{\eprint}[2][]{\url{#2}}
+\providecommand{\doi}[1]{\url{https://doi.org/#1}}
+\bibcommenthead
+
+\bibitem{treuille2006}
+\bibinfo{author}{Treuille, A.}, \bibinfo{author}{Lewis, A.} \&
+  \bibinfo{author}{Popovi{\'c}, Z.}
+\newblock \bibinfo{title}{Model reduction for real-time fluids}.
+\newblock \emph{\bibinfo{journal}{ACM Transactions on Graphics}}
+  \textbf{\bibinfo{volume}{25}}, \bibinfo{pages}{826--834}
+  (\bibinfo{year}{2006}).
+
+\bibitem{ladicky2015}
+\bibinfo{author}{Ladick{\'y}, {\v{L}}.}, \bibinfo{author}{Jeong, S.},
+  \bibinfo{author}{Solenthaler, B.}, \bibinfo{author}{Pollefeys, M.} \&
+  \bibinfo{author}{Gross, M.}
+\newblock \bibinfo{title}{Data-driven fluid simulations using regression
+  forests}.
+\newblock \emph{\bibinfo{journal}{ACM Transactions on Graphics}}
+  \textbf{\bibinfo{volume}{34}}, \bibinfo{pages}{1--9} (\bibinfo{year}{2015}).
+
+\bibitem{yang2016}
+\bibinfo{author}{Yang, C.}, \bibinfo{author}{Yang, X.} \&
+  \bibinfo{author}{Xiao, X.}
+\newblock \bibinfo{title}{Data-driven projection method in fluid simulation}.
+\newblock \emph{\bibinfo{journal}{Computer Animation and Virtual Worlds}}
+  \textbf{\bibinfo{volume}{27}}, \bibinfo{pages}{415--424}
+  (\bibinfo{year}{2016}).
+
+\bibitem{tompson17a}
+\bibinfo{author}{Tompson, J.}, \bibinfo{author}{Schlachter, K.},
+  \bibinfo{author}{Sprechmann, P.} \& \bibinfo{author}{Perlin, K.}
+  \bibinfo{title}{Accelerating {E}ulerian fluid simulation with convolutional
+  networks}.
+\newblock In \emph{\bibinfo{booktitle}{Proceedings of the 34th International
+  Conference on Machine Learning}}, Vol.~\bibinfo{volume}{70} of
+  \emph{\bibinfo{series}{Proceedings of Machine Learning Research}},
+  \bibinfo{pages}{3424--3433} (\bibinfo{publisher}{PMLR},
+  \bibinfo{year}{2017}).
+\newblock \urlprefix\url{https://proceedings.mlr.press/v70/tompson17a.html}.
+
+\bibitem{karniadakis2021physics}
+\bibinfo{author}{Karniadakis, G.~E.} \emph{et~al.}
+\newblock \bibinfo{title}{Physics-informed machine learning}.
+\newblock \emph{\bibinfo{journal}{Nature Reviews Physics}}
+  \textbf{\bibinfo{volume}{3}}, \bibinfo{pages}{422--440}
+  (\bibinfo{year}{2021}).
+
+\bibitem{kochkov2021machine}
+\bibinfo{author}{Kochkov, D.} \emph{et~al.}
+\newblock \bibinfo{title}{Machine learning--accelerated computational fluid
+  dynamics}.
+\newblock \emph{\bibinfo{journal}{Proceedings of the National Academy of
+  Sciences}} \textbf{\bibinfo{volume}{118}}, \bibinfo{pages}{e2101784118}
+  (\bibinfo{year}{2021}).
+
+\bibitem{vinuesa2022enhancing}
+\bibinfo{author}{Vinuesa, R.} \& \bibinfo{author}{Brunton, S.~L.}
+\newblock \bibinfo{title}{Enhancing computational fluid dynamics with machine
+  learning}.
+\newblock \emph{\bibinfo{journal}{Nature Computational Science}}
+  \textbf{\bibinfo{volume}{2}}, \bibinfo{pages}{358--366}
+  (\bibinfo{year}{2022}).
+
+\bibitem{li2021fourier}
+\bibinfo{author}{Li, Z.} \emph{et~al.} \bibinfo{title}{Fourier neural operator
+  for parametric partial differential equations}.
+\newblock In \emph{\bibinfo{booktitle}{International Conference on Learning
+  Representations}} (\bibinfo{year}{2021}).
+\newblock \urlprefix\url{https://openreview.net/forum?id=c8P9NQVtmnO}.
+
+\bibitem{tali2024flowbench}
+\bibinfo{author}{Tali, R.} \emph{et~al.}
+\newblock \bibinfo{title}{Flowbench: A large scale benchmark for flow
+  simulation over complex geometries} (\bibinfo{year}{2024}).
+\newblock \urlprefix\url{https://arxiv.org/abs/2409.18032}.
+\newblock
+  \bibinfo{eprint}{{\href{https://arxiv.org/abs/2409.18032}{{arXiv:2409.18032}}}}.
+
+\bibitem{morimoto2021convolutional}
+\bibinfo{author}{Morimoto, M.}, \bibinfo{author}{Fukami, K.},
+  \bibinfo{author}{Zhang, K.}, \bibinfo{author}{Nair, A.~G.} \&
+  \bibinfo{author}{Fukagata, K.}
+\newblock \bibinfo{title}{Convolutional neural networks for fluid flow
+  analysis: Toward effective metamodeling and low-dimensionalization}.
+\newblock \emph{\bibinfo{journal}{Theoretical and Computational Fluid
+  Dynamics}} \textbf{\bibinfo{volume}{35}}, \bibinfo{pages}{633--658}
+  (\bibinfo{year}{2021}).
+
+\bibitem{bergstra2012random}
+\bibinfo{author}{Bergstra, J.} \& \bibinfo{author}{Bengio, Y.}
+\newblock \bibinfo{title}{Random search for hyper-parameter optimization}.
+\newblock \emph{\bibinfo{journal}{Journal of Machine Learning Research}}
+  \textbf{\bibinfo{volume}{13}}, \bibinfo{pages}{281--305}
+  (\bibinfo{year}{2012}).
+\newblock \urlprefix\url{https://jmlr.org/papers/v13/bergstra12a.html}.
+
+\bibitem{bergstra2011algorithms}
+\bibinfo{author}{Bergstra, J.}, \bibinfo{author}{Bardenet, R.},
+  \bibinfo{author}{Bengio, Y.} \& \bibinfo{author}{K{\'e}gl, B.}
+  \bibinfo{title}{Algorithms for hyper-parameter optimization}.
+\newblock In \emph{\bibinfo{booktitle}{Advances in Neural Information
+  Processing Systems}}, Vol.~\bibinfo{volume}{24} (\bibinfo{year}{2011}).
+\newblock
+  \urlprefix\url{https://proceedings.neurips.cc/paper/2011/hash/86e8f7ab32cfd12577bc2619bc635690-Abstract.html}.
+
+\bibitem{akiba2019optuna}
+\bibinfo{author}{Akiba, T.}, \bibinfo{author}{Sano, S.},
+  \bibinfo{author}{Yanase, T.}, \bibinfo{author}{Ohta, T.} \&
+  \bibinfo{author}{Koyama, M.} \bibinfo{title}{Optuna: A next-generation
+  hyperparameter optimization framework}.
+\newblock In \emph{\bibinfo{booktitle}{Proceedings of the 25th ACM SIGKDD
+  International Conference on Knowledge Discovery \& Data Mining}},
+  \bibinfo{pages}{2623--2631} (\bibinfo{year}{2019}).
+\newblock \urlprefix\url{https://doi.org/10.1145/3292500.3330701}.
+
+\bibitem{liu2024agenthpo}
+\bibinfo{author}{Liu, S.}, \bibinfo{author}{Gao, C.} \& \bibinfo{author}{Li,
+  Y.} \bibinfo{title}{{AgentHPO}: Large language model agent for
+  hyper-parameter optimization}.
+\newblock In \emph{\bibinfo{booktitle}{Proceedings of the Conference on
+  Parsimony and Learning}}, Vol. \bibinfo{volume}{280} of
+  \emph{\bibinfo{series}{Proceedings of Machine Learning Research}},
+  \bibinfo{pages}{1146--1169} (\bibinfo{publisher}{PMLR},
+  \bibinfo{year}{2025}).
+\newblock \urlprefix\url{https://proceedings.mlr.press/v280/liu25c.html}.
+
+\bibitem{liu2024llambo}
+\bibinfo{author}{Liu, T.}, \bibinfo{author}{Astorga, N.},
+  \bibinfo{author}{Seedat, N.} \& \bibinfo{author}{van~der Schaar, M.}
+  \bibinfo{title}{Large language models to enhance bayesian optimization}.
+\newblock In \emph{\bibinfo{booktitle}{International Conference on Learning
+  Representations}} (\bibinfo{year}{2024}).
+\newblock \urlprefix\url{https://openreview.net/forum?id=OOxotBmGol}.
+\newblock
+  \bibinfo{eprint}{{\href{https://arxiv.org/abs/2402.03921}{{arXiv:2402.03921}}}}.
+
+\bibitem{mahammadli2024sllmbo}
+\bibinfo{author}{Mahammadli, K.} \& \bibinfo{author}{Ertekin, S.}
+\newblock \bibinfo{title}{Sequential large language model-based hyper-parameter
+  optimization}.
+\newblock \bibinfo{howpublished}{SSRN preprint} (\bibinfo{year}{2025}).
+\newblock \urlprefix\url{https://doi.org/10.2139/ssrn.5362197}.
+
+\bibitem{ferreira2026llmshpo}
+\bibinfo{author}{Ferreira, F.}, \bibinfo{author}{Wobbe, L.},
+  \bibinfo{author}{Krishnakumar, A.}, \bibinfo{author}{Hutter, F.} \&
+  \bibinfo{author}{Zela, A.}
+\newblock \bibinfo{title}{Can {LLM}s beat classical hyperparameter optimization
+  algorithms? a study on autoresearch} (\bibinfo{year}{2026}).
+\newblock \urlprefix\url{https://arxiv.org/abs/2603.24647}.
+\newblock
+  \bibinfo{eprint}{{\href{https://arxiv.org/abs/2603.24647}{{arXiv:2603.24647}}}}.
+
+\bibitem{huai2026agenthpobench}
+\bibinfo{author}{Huai, T.} \emph{et~al.}
+\newblock \bibinfo{title}{{AgentHPOBench}: A benchmark for evaluating {LLM}
+  agents as sequential hyperparameter optimizers} (\bibinfo{year}{2026}).
+\newblock \urlprefix\url{https://arxiv.org/abs/2607.29626}.
+\newblock
+  \bibinfo{eprint}{{\href{https://arxiv.org/abs/2607.29626}{{arXiv:2607.29626}}}}.
+
+\bibitem{li2022graph}
+\bibinfo{author}{Li, Z.} \& \bibinfo{author}{Barati~Farimani, A.}
+\newblock \bibinfo{title}{Graph neural network-accelerated lagrangian fluid
+  simulation}.
+\newblock \emph{\bibinfo{journal}{Computers \& Graphics}}
+  \textbf{\bibinfo{volume}{103}}, \bibinfo{pages}{201--211}
+  (\bibinfo{year}{2022}).
+
+\bibitem{rabeh2025flow}
+\bibinfo{author}{Rabeh, A.}, \bibinfo{author}{Krishnamurthy, A.} \&
+  \bibinfo{author}{Ganapathysubramanian, B.}
+\newblock \bibinfo{title}{3d neural operator-based flow surrogates around 3d
+  geometries: Signed distance functions and derivative constraints}
+  (\bibinfo{year}{2025}).
+\newblock \urlprefix\url{https://arxiv.org/abs/2503.17289}.
+\newblock
+  \bibinfo{eprint}{{\href{https://arxiv.org/abs/2503.17289}{{arXiv:2503.17289}}}}.
+
+\bibitem{qwen3model}
+\bibinfo{author}{{Qwen Team}}.
+\newblock \bibinfo{title}{Qwen3-8b model card}.
+\newblock \bibinfo{howpublished}{Hugging Face model repository, revision
+  b968826d9c46dd6066d109eabc6255188de91218} (\bibinfo{year}{2025}).
+\newblock \urlprefix\url{https://huggingface.co/Qwen/Qwen3-8B}.
+
+\bibitem{ministral3model}
+\bibinfo{author}{{Mistral AI}}.
+\newblock \bibinfo{title}{Ministral-3-8b-instruct-2512 model card}.
+\newblock \bibinfo{howpublished}{Hugging Face model repository, revision
+  5b26027e7b19eeb4b7352e1fed3926375dd2cb4d} (\bibinfo{year}{2025}).
+\newblock
+  \urlprefix\url{https://huggingface.co/mistralai/Ministral-3-8B-Instruct-2512}.
+
+\bibitem{phi4minimodel}
+\bibinfo{author}{{Microsoft}}.
+\newblock \bibinfo{title}{Phi-4-mini-instruct model card}.
+\newblock \bibinfo{howpublished}{Hugging Face model repository, revision
+  cfbefacb99257ffa30c83adab238a50856ac3083} (\bibinfo{year}{2025}).
+\newblock \urlprefix\url{https://huggingface.co/microsoft/Phi-4-mini-instruct}.
+
+\bibitem{granite33model}
+\bibinfo{author}{{IBM Granite Team}}.
+\newblock \bibinfo{title}{Granite-3.3-8b-instruct model card}.
+\newblock \bibinfo{howpublished}{Hugging Face model repository, revision
+  51dd4bc2ade4059a6bd87649d68aa11e4fb2529b} (\bibinfo{year}{2025}).
+\newblock
+  \urlprefix\url{https://huggingface.co/ibm-granite/granite-3.3-8b-instruct}.
+
+\bibitem{owen2012bootstrapping}
+\bibinfo{author}{Owen, A.~B.} \& \bibinfo{author}{Eckles, D.}
+\newblock \bibinfo{title}{Bootstrapping data arrays of arbitrary order}.
+\newblock \emph{\bibinfo{journal}{The Annals of Applied Statistics}}
+  \textbf{\bibinfo{volume}{6}}, \bibinfo{pages}{895--927}
+  (\bibinfo{year}{2012}).
+
+\bibitem{hesterberg2015}
+\bibinfo{author}{Hesterberg, T.~C.}
+\newblock \bibinfo{title}{What teachers should know about the bootstrap:
+  Resampling in the undergraduate statistics curriculum}.
+\newblock \emph{\bibinfo{journal}{The American Statistician}}
+  \textbf{\bibinfo{volume}{69}}, \bibinfo{pages}{371--386}
+  (\bibinfo{year}{2015}).
+
+\bibitem{tomascik2026repository}
+\bibinfo{author}{Toma{\v{s}}{\v{c}}{\'i}k, L.}
+\newblock \bibinfo{title}{Three-dimensional {FNO} and local-{LLM} flow
+  experiments}.
+\newblock \bibinfo{howpublished}{GitHub research repository}
+  (\bibinfo{year}{2026}).
+\newblock
+  \urlprefix\url{https://github.com/Infinitiv525/DP-3D-experiments/tree/09e1ac014dd12a2a2c53aacbc204f9f53c652803}.
+\newblock \bibinfo{note}{Commit 09e1ac014dd12a2a2c53aacbc204f9f53c652803}.
+
+\bibitem{tomascik2026artifacts}
+\bibinfo{author}{Toma{\v{s}}{\v{c}}{\'i}k, L.}
+\newblock \bibinfo{title}{Confirmatory research artifacts for local large
+  language model selection of three-dimensional fourier neural operators}.
+\newblock \bibinfo{howpublished}{GitHub release fno-llm-confirmatory-v1}
+  (\bibinfo{year}{2026}).
+\newblock
+  \urlprefix\url{https://github.com/Infinitiv525/DP-3D-experiments/releases/tag/fno-llm-confirmatory-v1}.
+
+\end{thebibliography}

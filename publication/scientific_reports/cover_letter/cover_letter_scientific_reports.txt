@@ -1,0 +1,28 @@
+12 December 2026
+
+Editors of Scientific Reports
+
+Re: Local Large Language Models for Fourier Neural Operator Hyperparameter Selection: A Controlled Study of Steady 3D Flow
+
+Dear Editors,
+
+On behalf of my coauthors, Lukáš Tomaščík and Norbert Ádám, I am submitting the above manuscript for consideration as an Article in Scientific Reports.
+
+The study tests whether locally deployed, open-weight language models improve hyperparameter selection for a Fourier neural operator predicting steady three-dimensional cavity flow. Four language-model families are compared with random search, a tree-structured Parzen estimator (TPE), and a manual configuration under a fixed training and trial budget. The protocol uses 1,000 FlowBench cases separated by obstacle geometry, 15 independent searches per adaptive method, and five common final-training seeds for each selected configuration.
+
+TPE achieved the lowest held-out geometry-macro score, 0.1828. The four language-model means exceeded TPE by 0.0509–0.0665, and all four prespecified paired comparisons remained significant after Bonferroni correction (adjusted P < 0.001). Proposal histories revealed repeated configurations and measurable decision overhead. These findings are conditional on the tested task, model revisions, prompt, search space, architecture, and short training budget.
+
+We believe the manuscript is appropriate for Scientific Reports because it connects scientific machine learning, computational fluid dynamics, and the empirical evaluation of language-model automation. It provides a controlled negative result that helps researchers decide when dedicated numerical optimization remains preferable to direct language-model configuration. The manuscript and Supplementary Information document predictive accuracy, search behavior, computational cost, and the scope of statistical reproducibility.
+
+All three authors approve the manuscript and its submission to Scientific Reports. The work has not been published in a journal and is not under consideration elsewhere. An earlier manuscript version and supporting research materials are publicly archived in the repository identified in the manuscript. The authors declare no competing interests. We have had no prior discussions with a Scientific Reports Editor about this work and leave reviewer selection to the Editors.
+
+Thank you for considering our manuscript.
+
+Yours sincerely,
+
+Nikola Tomaščíková
+Corresponding author, on behalf of all authors
+Department of Mathematics and Theoretical Informatics
+Faculty of Electrical Engineering and Informatics
+Technical University of Košice, 042 00 Košice, Slovakia
+nikola.tomascikova@tuke.sk

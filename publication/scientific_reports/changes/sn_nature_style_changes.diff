@@ -1,0 +1,54 @@
+--- sn-article-template/bst/sn-nature.bst
++++ sn-article-template/sn-nature.bst
+@@ -807,11 +807,11 @@
+ { title
+   duplicate$ empty$ 'skip$
+     { "t" change.case$ }
+   if$
+   "title" bibinfo.check
+- emphasize}
++}
+ 
+ FUNCTION {format.version}
+ { version
+   duplicate$ empty$ 'skip$
+     { "t" change.case$ }
+@@ -1046,20 +1046,21 @@
+ {
+   booktitle "booktitle" bibinfo.check
+   emphasize
+ }
+ FUNCTION {format.in.ed.booktitle}
+-{  duplicate$ empty$ 'skip$
+-    { 
+-editor "editor" format.names.ed duplicate$ empty$ 'pop$
+-        {  
+-format.booktitle swap$
+-"(" editor num.names$ #1 > 'bbl.in.editors 'bbl.editor if$  * swap$   ") " *
+-          * swap$
+-          * }
+-      if$ 
+-    }  
++% Local compatibility fix: the supplied v1.1 routine consumes an empty stack
++% for proceedings without editors and omits the conference title. Return one
++% formatted booktitle string independently of whether editors are recorded.
++{ booktitle empty$
++    { "" }
++    { "In " format.booktitle *
++      editor empty$
++        'skip$
++        { " (" * editor "editor" format.names.ed * ")" * }
++      if$
++    }
+   if$
+ }
+ FUNCTION {empty.misc.check}
+ { author empty$ title empty$ howpublished empty$
+   month empty$ year empty$ note empty$
+@@ -1719,6 +1720,6 @@
+   "\end{thebibliography}" write$ newline$
+ }
+ EXECUTE {end.bib}
+ %% End of customized bst file
+ %%
+-%% End of file `sn-nature.bst'.+%% End of file `sn-nature.bst'.

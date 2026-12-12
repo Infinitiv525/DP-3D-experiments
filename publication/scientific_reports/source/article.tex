@@ -1,0 +1,818 @@
+% Migrated manuscript for Scientific Reports; publisher template v3.1.
+\documentclass[pdflatex,sn-nature]{sn-jnl}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{graphicx}
+\usepackage{amsmath,amssymb,amsfonts}
+\usepackage{textcomp}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{array}
+\usepackage{multirow}
+\usepackage{bm}
+\usepackage{placeins}
+\usepackage{ragged2e}
+\newcommand{\score}{\ensuremath{S}}
+\newcommand{\velerr}{\ensuremath{E_U}}
+\newcommand{\presserr}{\ensuremath{E_p}}
+\unnumbered
+\raggedbottom
+\begin{document}
+
+\title[Local LLMs for FNO hyperparameter selection]{Local Large Language Models for Fourier Neural Operator Hyperparameter Selection: A Controlled Study of Steady 3D Flow}
+
+\author[1]{\fnm{Luk{\'a}{\v{s}}} \sur{Toma{\v{s}}{\v{c}}{\'i}k}}\email{lukas.tomascik@tuke.sk}
+\author[1]{\fnm{Norbert} \sur{{\'A}d{\'a}m}}\email{norbert.adam@tuke.sk}
+\author*[2]{\fnm{Nikola} \sur{Toma{\v{s}}{\v{c}}{\'i}kov{\'a}}}\email{nikola.tomascikova@tuke.sk}
+\affil[1]{\orgdiv{Department of Computers and Informatics, Faculty of Electrical Engineering and Informatics}, \orgname{Technical University of Ko{\v{s}}ice}, \orgaddress{\city{Ko{\v{s}}ice}, \postcode{042 00}, \country{Slovakia}}}
+\affil[2]{\orgdiv{Department of Mathematics and Theoretical Informatics, Faculty of Electrical Engineering and Informatics}, \orgname{Technical University of Ko{\v{s}}ice}, \orgaddress{\city{Ko{\v{s}}ice}, \postcode{042 00}, \country{Slovakia}}}
+
+\abstract{Fourier neural operators approximate fluid-flow fields rapidly, but their accuracy depends on training hyperparameters. We tested whether four local, open-weight language models could select better configurations than random search, a tree-structured Parzen estimator (TPE), and a manual setting under an equal trial budget. A fixed three-dimensional operator used 1,000 steady FlowBench cavity cases, split by obstacle geometry into 700 training, 150 validation, and 150 test cases. Each adaptive method completed 15 independent searches of 12 trials; selected configurations were retrained with five common seeds. TPE achieved the lowest mean geometry-macro test score, 0.1828. Language-model scores exceeded TPE by 0.0509--0.0665. All four paired-repeat 98.75\% bootstrap intervals excluded zero, and exact two-sided sign-flip tests remained significant after Bonferroni correction across four comparisons. Three model families repeatedly proposed a small configuration set, and all added decision overhead. A separate architecture-level audit found sub-millisecond 99th-percentile inference for complete $64^3$ fields on an NVIDIA H200. Under the fixed task, model revisions, prompt, search space, architecture, and short training budget, none of the tested language models improved accuracy over TPE.}
+\keywords{Computational fluid dynamics, Fourier neural operator, hyperparameter optimization, large language model, neural operator, scientific machine learning}
+\maketitle
+\raggedright
+\raggedbottom
+\section{Introduction}
+\label{sec:introduction}
+Repeated numerical solution of partial differential equations is
+central to engineering design, uncertainty quantification, and interactive
+simulation. A high-fidelity computational fluid dynamics (CFD) solve can,
+however, be too expensive for large parameter studies or latency-sensitive
+applications. This tension has motivated a long line of reduced and learned
+fluid models. Reduced-order methods project the dynamics into compact,
+problem-specific spaces \cite{treuille2006}; later data-driven systems learned
+particle accelerations \cite{ladicky2015} or replaced costly components of
+Eulerian solvers, particularly pressure projection \cite{yang2016,tompson17a}.
+These studies established the computational promise of learned components while
+also exposing trade-offs among speed, fidelity, stability, and generalization.
+
+Modern scientific machine learning spans several distinct strategies. A model
+may act as a stand-alone surrogate, provide closures or corrections within a
+conventional solver, or incorporate physical equations into its training
+objective \cite{karniadakis2021physics,kochkov2021machine,vinuesa2022enhancing}.
+Neural operators address the surrogate setting by learning mappings between
+function spaces. The Fourier neural operator (FNO) parameterizes integral
+kernels in Fourier space and is a widely used baseline for parametric partial
+differential equations \cite{li2021fourier}. FlowBench provides a large-scale
+benchmark of flow problems across complex geometries, dimensions, and steady or
+transient regimes \cite{tali2024flowbench}.
+
+The quality of a neural operator depends on its architecture, data, optimizer,
+and loss weighting. Flow metamodel studies report material sensitivity to
+architectural operations and input placement \cite{morimoto2021convolutional}.
+Classical hyperparameter optimization (HPO) includes random search
+\cite{bergstra2012random} and sequential model-based methods such as the
+tree-structured Parzen estimator (TPE) \cite{bergstra2011algorithms}, with
+reproducible implementations available in Optuna \cite{akiba2019optuna}.
+
+Large language models (LLMs) provide a qualitatively different proposal
+mechanism: a model reads a structured history of trials, proposes the next
+configuration, and returns a human-readable rationale. AgentHPO reported
+competitive results on conventional machine-learning tasks \cite{liu2024agenthpo}.
+LLAMBO decomposed possible LLM assistance into warm-starting, surrogate
+modeling, and acquisition-guided candidate generation \cite{liu2024llambo}.
+More recent evidence is mixed. A hybrid LLM--TPE strategy was proposed to
+counter limited exploration in fully LLM-driven search
+\cite{mahammadli2024sllmbo}; a controlled autoresearch study found classical
+methods stronger in a fixed search space \cite{ferreira2026llmshpo}; and
+AgentHPOBench found measurable optimization ability but limited sustained
+iterative progress across executable research tasks \cite{huai2026agenthpobench}.
+These results do not establish whether small, local models are useful for an
+expensive three-dimensional scientific-learning problem.
+
+This work asks whether local open-weight LLMs can select better FNO training
+configurations than TPE under a small, equal trial budget. The LLM is not the
+flow predictor: it operates outside the inference loop and selects four
+training hyperparameters. We test four method-specific directional research
+hypotheses: under the same 12-trial budget, configurations selected by Qwen,
+Ministral, Phi, and Granite, respectively, will achieve a lower held-out
+geometry-macro score than configurations selected by TPE
+($H_{Q},H_{M},H_{P},H_{G}:\Delta S<0$). The corresponding four LLM--TPE
+contrasts were prespecified and evaluated with two-sided tests; proposal
+validity, diversity, decision cost, and inference latency are secondary
+outcomes. The study contributes:
+\begin{enumerate}
+\item a controlled comparison of four local LLM families, random search, TPE,
+and a fixed configuration for steady three-dimensional FNO training;
+\item a leakage-resistant protocol with geometry-level splitting, shared
+initial trials, locked test evaluation, and fresh final-training seeds;
+\item simultaneous reporting of predictive error, proposal validity,
+diversity, rationale audit, decision cost, and inference latency;
+and
+\item a predeclared 15-repeat main experiment using paired randomization tests,
+family-wise error control, and paired-repeat bootstrap intervals.
+\end{enumerate}
+
+Acceleration methods differ in how much of the numerical solver they replace.
+Treuille \emph{et al.} demonstrated real-time fluid simulation in a
+problem-specific reduced basis, including interactions with moving obstacles
+\cite{treuille2006}. Ladick{\'y} \emph{et al.} used regression forests to
+predict particle accelerations and reported one-to-three-order-of-magnitude
+speedups in the examined simulations \cite{ladicky2015}. Yang \emph{et al.}
+introduced a learned pressure-projection method \cite{yang2016}, while Tompson
+\emph{et al.} combined a tailored convolutional network with a standard
+Eulerian splitting scheme and demonstrated real-time two- and
+three-dimensional simulations \cite{tompson17a}. Graph networks have likewise
+been used to accelerate Lagrangian advection, collision handling, and pressure
+projection under changing geometry \cite{li2022graph}.
+
+Hybrid approaches retain a numerical solver and learn corrections that permit
+coarser discretizations. For two-dimensional turbulent flows, Kochkov
+\emph{et al.} reported stable learned corrections and 40--80$\times$ speedups
+relative to conventional baselines at comparable accuracy
+\cite{kochkov2021machine}. Such methods differ from a stand-alone surrogate
+because they retain a time-marching CFD structure. Reviews consequently
+distinguish learned closures, solver acceleration, reduced-order models, and
+direct field surrogates \cite{vinuesa2022enhancing}.
+
+Physics-informed machine learning introduces equations, conservation laws,
+symmetries, or boundary conditions into learning \cite{karniadakis2021physics}.
+A physics-informed neural network in the strict residual-minimization sense
+penalizes partial-differential-equation and boundary residuals at sampled
+coordinates. The present model is instead a supervised neural operator trained
+on CFD reference fields. It contains a divergence penalty, but it is not a
+classical physics-informed neural network and does not embed a complete
+Navier--Stokes solver.
+Within this supervised setting, an FNO lifts input fields to a latent
+representation, alternates spectral
+convolutions with pointwise transformations, and projects the latent field to
+the requested outputs. Retaining finitely many Fourier modes provides global
+spatial interaction in each spectral layer \cite{li2021fourier}. Once trained,
+the full solution field is evaluated in one forward pass. This efficiency does
+not guarantee extrapolation: accuracy still depends on training coverage,
+resolution, normalization, capacity, and the loss.
+
+TPE estimates density models for promising and less promising regions and
+chooses candidates that favor expected improvement
+\cite{bergstra2011algorithms}. An LLM optimizer instead conditions on a textual
+trial history. This permits natural-language task context and auditable public
+rationales, but introduces formatting failures, inference cost, prompt
+sensitivity, and an uncertain exploration--exploitation mechanism. Fully
+LLM-driven search, LLM-assisted Bayesian optimization, hybrid LLM--TPE, and
+agents that modify source code are therefore different interventions
+\cite{liu2024agenthpo,liu2024llambo,mahammadli2024sllmbo,
+ferreira2026llmshpo}. The present study isolates fixed-space sequential
+configuration: each method observes the same validation objective and may only
+select four bounded hyperparameters.
+
+Figure~\ref{fig:workflow} outlines the common experimental protocol.
+
+\begin{figure}[tbp]
+\centering
+\includegraphics[width=0.98\textwidth]{article_figures/fig0_workflow.png}
+\caption{Controlled experimental workflow. Exact geometry groups remain
+separated throughout; the held-out test is opened only after configurations
+and checkpoints are locked.}
+\label{fig:workflow}
+\end{figure}
+
+\section{Results}
+\label{sec:results}
+
+\subsection{Held-Out Predictive Accuracy}
+TPE obtained the lowest mean score and pressure error
+(Table~\ref{tab:accuracy} and Supplementary Figure~S1). Random search ranked
+second by the combined score, and Ministral was the best LLM. Every LLM mean
+was below the manual score but had higher velocity error than the manual
+configuration; the combined improvement over manual was driven by pressure.
+
+\begin{table}[tbp]
+\caption{Held-out geometry-macro performance. Adaptive-method values are
+means over 15 search repeats, each averaged over five final-training seeds;
+the manual reference averages five seeds. Every network was evaluated on
+15 held-out geometries with 10 cases each. Lower values are better.}
+\label{tab:accuracy}
+\centering
+\small
+\begin{tabular}{lrrrr}
+\toprule
+Method & Score $\score$ & Velocity $\velerr$ & Pressure $\presserr$ & \shortstack{Relative $\score$\\vs. TPE} \\
+\midrule
+Manual & 0.2543 & \textbf{0.1172} & 0.3915 & +39.1\% \\
+Random & 0.2127 & 0.1228 & 0.3026 & +16.4\% \\
+TPE & \textbf{0.1828} & 0.1191 & \textbf{0.2465} & --- \\
+Qwen3-8B & 0.2446 & 0.1255 & 0.3636 & +33.8\% \\
+Ministral-3-8B & 0.2337 & 0.1319 & 0.3355 & +27.8\% \\
+Phi-4-mini & 0.2493 & 0.1249 & 0.3738 & +36.4\% \\
+Granite-3.3-8B & 0.2449 & 0.1253 & 0.3644 & +34.0\% \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Primary LLM--TPE Contrasts}
+All four LLM method means had higher final test error than TPE
+(Table~\ref{tab:contrasts} and
+Figure~\ref{fig:contrasts}). Qwen, Phi, and Granite were worse in all 15 paired
+repeats; Ministral was worse in 14 of 15, with one near-zero negative effect
+($-0.00068$). Every 98.75\% paired-repeat interval lay above zero, and every
+exact test remained significant after Bonferroni correction. Thus, for the
+main experiment, TPE outperformed all four LLM selectors under the stated
+conditional inference.
+
+\begin{table}[tbp]
+\caption{Main-experiment paired contrasts
+$\score_{\mathrm{LLM}}-\score_{\mathrm{TPE}}$. Intervals are paired-repeat
+98.75\% percentile bootstrap intervals. Exact two-sided sign-flip $p$ values
+are Bonferroni-adjusted over four contrasts.}
+\label{tab:contrasts}
+\centering
+\small
+\small
+\setlength{\tabcolsep}{3.2pt}
+\begin{tabular}{lrrrrr}
+\toprule
+LLM & Mean $\Delta S$ & 98.75\% interval & \shortstack{Raw exact\\$p$} & \shortstack{Adjusted\\$p$} & \shortstack{Positive\\repeats} \\
+\midrule
+Qwen3-8B & 0.06178 & [0.04916, 0.07492] & 0.0000610 & 0.000244 & 15/15 \\
+Ministral-3-8B & 0.05090 & [0.03319, 0.06772] & 0.0001221 & 0.000488 & 14/15 \\
+Phi-4-mini & 0.06654 & [0.05307, 0.07927] & 0.0000610 & 0.000244 & 15/15 \\
+Granite-3.3-8B & 0.06206 & [0.04819, 0.07602] & 0.0000610 & 0.000244 & 15/15 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[tbp]
+\centering
+\includegraphics[width=0.92\textwidth]{article_figures/fig2_primary_contrasts.png}
+\caption{Prespecified paired effects. Horizontal bars are paired-repeat 98.75\%
+bootstrap intervals; colored points show the 15 paired search-repeat effects.
+Positive differences favor TPE.}
+\label{fig:contrasts}
+\end{figure}
+
+\subsection{Search Behavior}
+Random search and TPE evaluated 12 unique configurations in every repeat.
+Qwen3-8B averaged only 3.07 unique configurations and duplicated 133 of 134
+successful adaptive proposals. Phi-4-mini duplicated 121 of 135 and Granite
+115 of 125; Ministral was more diverse, with 44 duplicates among 134 successful
+proposals (Table~\ref{tab:behavior}). A common starting configuration won 10 of
+15 searches for both Ministral and Granite, five for Phi, two for Qwen and
+random search, and none for TPE.
+
+\begin{table}[tbp]
+\caption{Search diversity and recorded process cost per repeat. Means use
+15 search repeats per method; proposal and winner counts pool those repeats.}
+\label{tab:behavior}
+\centering
+\small
+\setlength{\tabcolsep}{3.2pt}
+\begin{tabular}{lrrrrr}
+\toprule
+Method & \shortstack{Mean unique\\configs.} & \shortstack{Duplicate adaptive\\proposals} & \shortstack{Shared-start\\winners} & \shortstack{Training\\(min)} & \shortstack{LLM decision\\(min)} \\
+\midrule
+Random & 12.00 & 0/135 & 2/15 & 123.86 & 0 \\
+TPE & 12.00 & 0/135 & 0/15 & 124.10 & 0 \\
+Qwen3-8B & 3.07 & 133/134 & 2/15 & 123.42 & 8.69 \\
+Ministral-3-8B & 9.00 & 44/134 & 10/15 & 123.78 & 9.79 \\
+Phi-4-mini & 3.93 & 121/135 & 5/15 & 123.79 & 8.35 \\
+Granite-3.3-8B & 3.67 & 115/125 & 10/15 & 118.06 & 14.62 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[tbp]
+\centering
+\includegraphics[width=0.89\textwidth]{article_figures/fig4_search_trajectories.png}
+\caption{Best validation score observed after each counted trial. Lines show
+the median and shaded bands show the minimum--maximum range over 15 search
+repeats; they are not confidence intervals. The first three trials were common
+starts, and repeated LLM proposals consumed the budget.}
+\label{fig:search}
+\end{figure}
+
+Repeated proposals are a plausible mechanism for poor sample efficiency, but
+the frozen experiment does not establish causality. Each duplicate was trained
+with a new seed, and no ablation enforced uniqueness. The trajectories in
+Figure~\ref{fig:search} show a continuing median improvement for TPE after the
+common starts, whereas several LLM trajectories plateaued.
+
+A post-experiment descriptive audit classified every adaptive LLM proposal
+relative to the history visible at proposal time (Supplementary Table~S2).
+All 528 successful LLM proposals contained nonempty rationale,
+expected-effect, risk, and evidence fields. Nevertheless, Qwen, Phi, and
+Granite frequently repeated a known
+non-best configuration despite receiving its measured score. This establishes
+an auditable behavioral pattern, not its cause: prompt wording, deterministic
+decoding, feedback representation, and model weights remain confounded.
+
+\subsection{Training Horizon and Checkpoint Selection}
+Figure~\ref{fig:training} summarizes all 235 physical final trainings. Median
+training loss and validation $S$ continued to decline through epoch 20. The
+validation-selected checkpoint epoch ranged from 15 to 20 (median 19): 11
+networks selected epoch 15, 27 selected epoch 16, 12 selected epoch 17, 46
+selected epoch 18, 46 selected epoch 19, and 93 selected epoch 20. Thus,
+93/235 networks were still best at the budget boundary. This supports
+interpreting the experiment as a
+fixed short-horizon HPO comparison. It does not show that the same ranking
+would persist after longer training or with a larger FNO.
+
+\begin{figure}[tbp]
+\centering
+\includegraphics[width=0.95\textwidth]{article_figures/fig6_training_diagnostics.png}
+\caption{Training diagnostics over all 235 physical final networks. Left:
+median curves with minimum--maximum bands. Right: epoch selected by minimum
+validation $S$ during the fixed 20-epoch run.}
+\label{fig:training}
+\end{figure}
+
+\subsection{Qualitative Flow-Field Illustration}
+Figure~\ref{fig:flow} shows an actual held-out prediction retained from the
+preliminary run solely to illustrate the learned input--output map. It uses the
+same frozen dataset split, architecture, preprocessing, and evaluation code as
+the main experiment but is excluded from all primary estimates and
+tests. Before opening the field, the median of 15 preliminary TPE networks was
+selected by complete-test $S$; the lowest-index held-out geometry and the case
+closest to that geometry's median score were then chosen by fixed rules. The
+central slice shows that the dominant lid-driven structure is reproduced,
+while errors concentrate near the lid, walls, and obstacle wake. Pressure
+discrepancies are more pronounced, consistent with $E_U=0.101$ and
+$E_p=0.261$ for this example.
+
+\begin{figure}[tbp]
+\centering
+\includegraphics[width=0.99\textwidth]{article_figures/fig8_final_flow_case.png}
+\caption{Central $z$-plane of a rule-selected preliminary TPE prediction on a
+held-out test case. Solid cells are white. Reference and prediction pairs use
+identical color scales. The full-field relative metrics, computed over fluid
+cells, are $E_U=0.101$, $E_p=0.261$, and $S=0.181$. The case is illustrative
+and excluded from primary inference.}
+\label{fig:flow}
+\end{figure}
+
+\subsection{Validity and Decision Overhead}
+Of 540 counted LLM decision slots, 528 produced a valid configuration, nine
+ended as invalid replies, and three reached the decision timeout. Phi produced
+135/135 valid configurations, Ministral and Qwen each produced 134/135, and
+Granite produced 125/135. Failed slots consumed the prespecified budget and
+were not replaced. Every successful proposal retained the requested public
+rationale, expected effect, risk, and evidence fields.
+
+The LLM decision process added a mean 8.35--14.62 min per repeat to roughly
+118--124 min of recorded FNO training-process time (Supplementary Figure~S2). This
+is cold-start measurement; a persistent service could lower overhead but would
+not retroactively alter the proposals or accuracy.
+
+\subsection{Architecture-Level FNO Inference Latency}
+In the separate 70-network preliminary latency audit, the worst
+round-level p99 was 0.7273 ms for the graphics-processor-resident pipeline,
+0.6914 ms for model-only inference, and 1.6263 ms for host-to-host execution
+including transfers. The raw archive contains 630,000 measured timings and
+63,000 warm-up calls.
+
+Because every method used the same architecture, latency did not meaningfully
+distinguish optimizers. The measurement demonstrates that the trained
+surrogates execute rapidly on the tested H200 setup; it does not imply that LLM
+configuration caused the speed or establish application-independent real-time
+suitability.
+
+\section{Discussion}
+\label{sec:discussion}
+The principal empirical finding is that four local LLM families were less
+accurate than TPE when selecting four FNO training hyperparameters in 12
+trials. Across 15 paired searches, the mean deficits were 0.0509--0.0665;
+all adjusted intervals excluded zero, and all exact tests remained significant
+after family-wise correction. TPE also had lower mean velocity and pressure
+errors than every LLM, so its ranking is not an artifact of equal weighting in
+the primary score. This is statistically supported for the predeclared
+main experiment under its fixed test geometries, final seeds, task, model revisions,
+prompt, search space, architecture, and budget; it is not a universal claim
+that TPE must outperform LLM assistance on other tasks.
+
+Operational validity and optimization quality were separate outcomes. The
+local LLM stack generated 528 usable, auditable proposals and preserved public
+rationales and evidence identifiers. Nevertheless, correct formatting and
+plausible explanations did not yield better configurations. Three families
+repeatedly exploited a very small configuration set, whereas TPE explored the
+bounded space without duplicates. This aligns with recent reports that current
+agents can struggle to sustain iterative improvement
+\cite{huai2026agenthpobench} and that classical optimizers remain strong in
+fixed numerical spaces \cite{ferreira2026llmshpo}.
+
+This positioning also distinguishes the present intervention from LLAMBO
+\cite{liu2024llambo}. We tested direct candidate generation by compact local
+models with a frozen history prompt; we did not ask an LLM to construct a
+surrogate response model, generate an acquisition function, or combine its
+semantic prior with a numerical optimizer. The contribution is therefore not a
+claim about all LLM-assisted Bayesian optimization. It is an auditable test of
+a simple automation pattern on an expensive 3-D scientific-learning task,
+including proposal behavior, resource cost, and full-field inference.
+
+Ministral requires a nuanced interpretation. It generated more unique
+configurations than the other LLMs and had the smallest mean deficit to TPE,
+but a common initial trial won 10 of its 15 searches. Even Ministral remained
+significantly worse than TPE in the prespecified test. A future hybrid could use
+an LLM for task interpretation
+or warm starts and retain TPE for numerical exploration, as suggested by prior
+hybrid work \cite{mahammadli2024sllmbo}; that intervention was not tested here.
+
+The results also illustrate why field components should accompany a composite
+metric. All LLMs improved the combined score relative to the manual setting but
+worsened mean velocity error. Their gain over the manual setting was driven by
+pressure. Reporting only the scalar score would conceal that trade-off.
+
+Finally, 93 of 235 physical final networks selected epoch 20. This is
+consistent with optimization for rapid progress under a short horizon and is a
+feature of the stated question, not evidence that the selected configurations
+are globally optimal for longer training. Longer-budget ranking stability is a
+separate experiment.
+
+This study covers one steady three-dimensional task, one small fixed FNO, four
+searchable hyperparameters, 20-epoch training, and 15 main-experiment search
+repeats. The 15
+test geometries came from the same dataset construction, so geometry-family
+out-of-distribution generalization is not established. The $64^3$ fields are
+processed targets; this work neither revalidates the native CFD solver nor
+claims native-resolution accuracy. It does not study transient rollout,
+free-surface flow, equation generation, or LLM modification of architecture
+and code.
+
+The compact network has 74,524 parameter elements (148,252 real scalar degrees
+of freedom when complex spectral parameters are expanded), and 93/235 final
+networks selected epoch 20. Both facts limit claims about attainable accuracy.
+The $64^3$ endpoint-aligned interpolation has no anti-aliasing filter, and the
+working pressure and divergence diagnostics refer to processed fields rather
+than native CFD outputs.
+
+The original CFD domain was $[0,2]^3$, whereas the network used normalized
+coordinate channels on $[0,1]^3$. This affine normalization does not change the
+supervised prediction task. The reference-normalized divergence penalty is
+invariant to the common factor of two while its denominator floor is inactive,
+as it was for retained reference diagnostics; nevertheless, the reported
+divergence is a normalized-coordinate diagnostic rather than a dimensional
+conservation certificate.
+
+Each LLM condition combines weights, prompt, deterministic decoding, transport
+handling, and loader, precluding attribution to model architecture alone. LLMs
+were cold-loaded for individual proposals; persistent serving would reduce
+time but not change the observed search history. Bootstrap interval calibration
+is still finite-sample at 15 repeats, although the primary sign-flip tests
+enumerate all assignments under their exchangeable-sign null. The intervals
+and tests are conditional on the fixed test geometries and five final seeds.
+Duplicate proposals were deliberately
+charged under the frozen protocol, so a forced-uniqueness policy remains an
+untested intervention.
+
+The three preliminary search repeats per method were used only to develop the
+protocol and are excluded from the reported $n=15$ inference. The uncertainty
+estimates therefore describe the main experiment rather than a pooled
+pilot-plus-main analysis.
+
+Four local, open-weight LLM families were evaluated as sequential
+hyperparameter selectors for a steady three-dimensional FNO. Across 15
+paired searches, TPE achieved the lowest held-out error and significantly
+outperformed every LLM after family-wise correction. Ministral was the best
+LLM, but its mean score remained 0.0509 above TPE. None of the four directional
+research hypotheses was supported: every observed $\Delta S$ was positive, so
+each LLM-selected configuration set was less accurate than TPE under the fixed
+budget, and all four two-sided contrasts remained significant after family-wise
+correction. Three LLM families spent most
+successful adaptive trials on repeated configurations, and every LLM added
+measurable decision overhead. The shared FNO architecture predicted a complete
+steady $64^3$ field with sub-millisecond GPU-resident p99 in a separate H200
+latency audit. Under the fixed model revisions, prompt, search space,
+short-training horizon, and 12-trial budget, general-purpose local LLM
+configuration did not improve accuracy over dedicated HPO. The negative result
+supports future tests of hybrid, diversity-constrained, or task-specialized
+LLM--optimizer designs rather than unmodified direct candidate generation.
+
+\section{Methods}
+\label{sec:methods}
+
+\subsection{FlowBench Task and Leakage-Resistant Split}
+This study used the steady three-dimensional lid-driven-cavity Navier--Stokes
+subset of FlowBench \cite{tali2024flowbench,rabeh2025flow}. The physical CFD
+domain is the cubic cavity $[0,2]^3$, which contains one analytically generated
+internal obstacle assembled from
+ellipsoid, toroid, box, or cylinder primitives. The top lid translates in the
+positive $x$ direction at unit nondimensional speed, imposing
+$(u,v,w)=(1,0,0)$ and driving recirculation in the cavity. The other five
+external walls are no-slip, and the
+internal obstacle is represented by the shifted-boundary formulation used by
+the dataset authors. Each of 100 distinct obstacle geometries was solved at 10
+Reynolds numbers: five Sobol-sampled values in $[10,100]$ and five in
+$[100,1000]$, giving 1,000 steady cases.
+
+Exact geometry hashes, not individual Reynolds-number cases, were assigned to
+70 training, 15 validation, and 15 held-out test groups by the frozen split.
+The corresponding case counts were 700, 150, and 150. Thus, every Reynolds
+number for a geometry remained in one split and no exact obstacle appeared in
+more than one split. The held-out set measures generalization to unseen exact
+geometries from the same analytic generator; it does not establish transfer to
+an unseen primitive family or flow regime.
+
+The public target fields were native $128^3$ arrays. The physical cavity and
+obstacle shapes were not reduced; only the number of grid cells used to
+represent the same domain was decreased to $64^3$. This reduced each field from
+2,097,152 to 262,144 cells, making the large set of search and final-training
+runs computationally feasible at the cost of some spatial detail. It does not
+imply that the HPC system could not execute an individual $128^3$ case. We
+constructed the audited $64^3$ working representation as follows. First, the
+native fluid mask
+was defined by signed distance $d>0$. The mean native pressure over fluid cells
+was subtracted, and solid-cell pressure was set to zero. Signed distance,
+Reynolds number, velocity, and the gauge-fixed pressure were then resampled by
+separable trilinear interpolation to the endpoint-aligned coordinates
+$\mathrm{linspace}(0,127,64)$ on each axis, without an anti-aliasing filter.
+Finally, coarse pressure was recentered over coarse fluid cells and set to zero
+in coarse solid cells. The FNO coordinate channels used
+$\boldsymbol{\xi}=\boldsymbol{x}/2\in[0,1]^3$. Dataset SDF values were not
+geometrically rescaled; they were interpolated and then standardized using
+training-only moments. The dataset-provided Reynolds number was likewise used
+as a standardized conditioning scalar rather than recomputed. Inputs were the
+standardized signed distance and Reynolds number together with the three
+normalized coordinates; targets were the three velocity components and
+pressure. The zeroed solid cells remained in the dense training tensors but
+were excluded from every reported held-out relative-error metric; therefore,
+larger obstacles could not improve reported accuracy merely by contributing
+zero-valued cells. All normalization moments were accumulated in float64 over
+the entire training grid only, with standard deviations floored at $10^{-6}$
+as a numerical safeguard for nearly constant channels. The FNO itself remained
+FP32; float64 was used only for normalization-moment accumulation and offline
+metric aggregation.
+
+These operations define the working reference fields used throughout the
+study. In particular, the reported divergence is a discrete diagnostic of the
+processed $64^3$ fields; it is not a revalidation of conservation in the native
+CFD solution.
+
+\subsection{Fixed FNO and Search Space}
+Every method used the same three-dimensional FNO: width 12, two Fourier layers,
+four retained modes, four-cell padding per side, FP32 arithmetic, batch size
+one, a fixed optimizer for updating network weights, and gradient clipping at
+one. Each trial trained for 20 epochs on
+all 700 training cases and was evaluated on all 150 validation cases. No method
+could modify the architecture, data, epoch count, optimizer family, or code.
+The network has 74,524 PyTorch parameter elements; counting each complex
+spectral coefficient as two real scalars gives 148,252 real scalar degrees of
+freedom. The deliberately compact architecture and 20-epoch horizon made the
+main-experiment workload feasible: 1,080 logical trial slots, 843 completed
+physical search trainings, and 235 physically distinct final networks. The
+scientific target is therefore configuration quality under fixed short-budget
+training, not the best accuracy attainable after unconstrained convergence.
+This setting represents allocation-limited HPO, in which every candidate
+requires full-field $64^3$ training and the selector must identify rapid
+progress from only 12 trials. It does not represent long-budget FNO tuning.
+The compact architecture, 20-epoch horizon, and batch size were fixed after
+preliminary feasibility checks to prioritize a controlled method comparison
+within the available compute budget rather than maximum attainable FNO
+accuracy.
+
+Four hyperparameters were searchable: learning rate on the log-uniform interval
+$[10^{-4},3\times10^{-3}]$, weight decay on $[10^{-6},10^{-2}]$, pressure
+weight in $\{0.25,0.5,1,2,4\}$, and divergence weight in
+$\{0,0.001,0.003,0.01,0.03\}$. These bounds were frozen after the preliminary
+feasibility checks. The learning-rate and weight-decay ranges covered values
+that produced stable preliminary training runs, while the categorical sets
+ranged from no added divergence penalty to stronger pressure or divergence
+emphasis. The training objective was
+\begin{equation}
+L_{\mathrm{data}}=\frac{3\,\mathrm{MSE}_{U}+w_p\,\mathrm{MSE}_{p}}{3+w_p},
+\qquad
+L=L_{\mathrm{data}}+w_{\mathrm{div}}L_{\mathrm{div}},
+\label{eq:training_loss}
+\end{equation}
+where both mean-squared errors are computed on standardized target channels
+over the \emph{entire} $64^3$ grid, including solid cells;
+$\mathrm{MSE}_{U}$ is the mean over the three velocity channels. This differs
+from test metrics, which use physical units and fluid cells only. Let
+$\mathcal{M}_7$ contain grid centers whose center and six axial neighbors are
+all fluid. In normalized coordinates, with $h_{\xi}=1/(64-1)$, the executed
+physics regularizer is
+\begin{equation}
+L_{\mathrm{div}}=
+\frac{\frac{1}{|\mathcal{M}_7|}\sum_{i\in\mathcal{M}_7}
+[(\nabla_h\!\cdot U_{\mathrm{pred}})_i]^2}
+{\max\!\left(\frac{1}{|\mathcal{M}_7|}\sum_{i\in\mathcal{M}_7}
+[(\nabla_h\!\cdot U_{\mathrm{ref}})_i]^2,10^{-4}\right)},
+\label{eq:divergence_loss}
+\end{equation}
+where $\nabla_{h_{\xi}}$ uses centered differences
+$(f_{i+1}-f_{i-1})/(2h_{\xi})$. Velocities are first returned to their stored
+dataset scale. Since $\boldsymbol{x}=2\boldsymbol{\xi}$, divergence in physical
+coordinates is one half of the normalized-coordinate value. The same factor
+appears in the numerator and reference denominator and therefore cancels when
+the denominator floor is inactive. The retained reference diagnostics have
+normalized-coordinate RMS divergence above $0.10$, so their squared
+denominators are more than two orders of magnitude above $10^{-4}$. Reported
+divergence values nevertheless remain diagnostics of the processed dataset
+fields, not dimensional physical-unit measurements or guarantees of full
+Navier--Stokes consistency.
+
+\subsection{Hyperparameter-Selection Methods}
+The adaptive methods were random search, Optuna TPE, Qwen3-8B
+\cite{qwen3model}, Ministral-3-8B-Instruct-2512 \cite{ministral3model},
+Phi-4-mini-instruct \cite{phi4minimodel}, and Granite-3.3-8B-Instruct
+\cite{granite33model}. A fixed setting---learning rate 0.001, weight decay
+0.01, pressure weight 1, and divergence weight 0---was a non-adaptive manual
+reference.
+
+All LLMs ran locally and offline without a paid external API. Supplementary Table~S1 records the implementation details. The same
+model-independent prompt supplied the bounded search space, remaining budget,
+and completed trial history. Its complete prompt specification---system role,
+trial-history fields, bounded response schema, and repair rule---is documented
+in the accompanying supplement, while the exact executed source is identified
+by SHA-256 in the reproducibility manifest. The
+required response contained the four values, a short public rationale, cited
+completed-trial identifiers, an expected effect, and a risk. These are stored
+model outputs, not hidden chain-of-thought or causal explanations.
+
+\subsection{Search, Selection, and Final Training}
+Each adaptive method received 15 independent search repeats and 12 counted
+trials per repeat. The first three configurations were common to every method:
+the manual setting and two predetermined random settings. These starts were
+identical across methods \emph{within} a repeat but differed across repeats.
+Method-shared search-repeat seeds and prescribed trial-training seeds were fixed
+before execution and are listed in the supplementary record. Their numeric
+values are arbitrary reproducibility identifiers and encode neither physical
+quantities nor execution dates. The remaining nine slots were selected by the
+assigned method. Repeated adaptive proposals consumed the budget and were
+retrained with the prescribed trial seed. Invalid replies and decision timeouts
+also consumed a counted slot but produced no training.
+
+The minimum geometry-macro validation score selected one configuration per
+method and repeat, with the earlier trial winning an exact tie. During every
+20-epoch training, the stored checkpoint was the epoch with minimum validation
+$S$, again breaking exact ties toward the earlier epoch. Thus, ``20 epochs''
+does not imply that the epoch-20 weights were always evaluated. Each search
+winner was retrained from scratch with five common seeds listed in the
+supplementary record; the manual setting used the same five seeds. This created
+455 logical result
+references but 235 physically distinct networks because exact
+configuration--seed duplicates were stored once and referenced by aliases.
+Aliases were never treated as independent physical trainings. All primary
+analyses used the 15 independent repeats of the main experiment. Before it,
+three preliminary search repeats per method, each followed by five common
+final-training seeds, were used to develop and verify the protocol. Those pilot
+runs were excluded from every reported inferential statistic. For the main
+experiment, the rules, search seeds, final-training seeds, and inferential
+procedure were frozen before the searches, and all 235 physical final networks
+were locked before held-out evaluation. All 90 selected configurations are
+retained in the machine-readable record. Figure~\ref{fig:workflow} summarizes the frozen protocol.
+
+\subsection{Predictive Metrics}
+For each case, relative errors were
+\begin{align}
+e_U &= \frac{\lVert U_{\mathrm{pred}}-U_{\mathrm{ref}}\rVert_2}
+{\max(\lVert U_{\mathrm{ref}}\rVert_2,10^{-12})},\label{eq:velocity_error}\\
+e_p &= \frac{\lVert \widetilde p_{\mathrm{pred}}-\widetilde p_{\mathrm{ref}}\rVert_2}
+{\max(\lVert \widetilde p_{\mathrm{ref}}\rVert_2,10^{-12})},\label{eq:pressure_error}
+\end{align}
+where pressure was centered over fluid cells. The 10 Reynolds-number cases
+were first averaged within each geometry, after which the 15 geometries
+received equal weight. This produced $\velerr$ and $\presserr$. The primary
+score was
+\begin{equation}
+\score=0.5\velerr+0.5\presserr,
+\label{eq:primary_score}
+\end{equation}
+where lower values are better. Component metrics are reported because equal
+weighting is a study choice rather than a disciplinary standard. Equal weights
+were selected to balance the two relative errors without assigning prior
+importance to velocity or pressure; reporting both components exposes any
+trade-off hidden by their average.
+All norms in equations (\ref{eq:velocity_error})--(\ref{eq:pressure_error}) are
+computed in float64 over the coarse fluid mask $d>0$ only. Predicted and
+reference pressure are centered separately over those fluid cells before the
+pressure norm is evaluated; solid cells do not enter either relative error. The
+$10^{-12}$ denominator floors only prevent undefined ratios for a zero-norm
+reference field and are far below the evaluated nonzero norms.
+
+\subsection{Prespecified Paired Inference}
+The four primary contrasts were $\Delta\score=\score_{\mathrm{LLM}}-
+\score_{\mathrm{TPE}}$; negative values would favor an LLM. For each search
+repeat, geometry and the five common final-training seeds were averaged first,
+leaving 15 paired repeat effects per contrast. The primary two-sided test was a
+sign-flip randomization test that enumerated all $2^{15}=32{,}768$ assignments
+of signs to those paired effects. Its exact enumeration is conditional on the
+null assumption that repeat-effect signs are exchangeable while the observed
+magnitudes are held fixed. Family-wise error across the four LLM--TPE contrasts
+was controlled by Bonferroni correction at $\alpha=0.05$.
+
+Effect uncertainty was summarized by paired-repeat percentile bootstrap
+intervals \cite{owen2012bootstrapping}. The 15 repeat effects were resampled
+with replacement using 10,000 replicates and seed 520001. To match the four-test
+family, we report 98.75\% intervals from quantiles 0.00625 and 0.99375. These
+intervals quantify search-repeat variability conditional on the fixed 15 test
+geometries and five final-training seeds. They do not estimate uncertainty
+under a new draw of geometries or final seeds. The randomization test, not the
+bootstrap, supplies the primary $p$ values. Percentile intervals can still have
+finite-sample coverage error \cite{hesterberg2015}.
+
+The complete $6\times15\times15\times5$ logical score tensor was reconstructed
+from physical-model geometry rows and aliases. The archived statistical
+reproduction script distributed with the supplement and versioned repository
+reproduced
+all frozen means, repeat effects, exact $p$ values, and interval endpoints to an
+absolute tolerance of $10^{-14}$. A supplementary two-sided sign test, which
+uses only effect directions, also remained significant after Bonferroni
+correction: adjusted $p=2.44\times10^{-4}$ for each 15/15 comparison and
+$p=3.91\times10^{-3}$ for Ministral's 14/15 comparison. As a descriptive
+robustness check, TPE had
+lower mean velocity and pressure errors than every LLM; consequently, it also
+outperformed every LLM for every convex weighting
+$w\velerr+(1-w)\presserr$, $0\leq w\leq1$. The manual reference had the lowest
+velocity error overall but substantially larger pressure error and combined
+score.
+
+\subsection{Cost and Latency}
+Search-training and LLM decision-process times were recorded separately. LLM
+measurements included loading, generation, optional repair, CPU time, and token
+counts. Random search and TPE did
+not execute an LLM process.
+
+Latency was measured in a separate preliminary architecture-level audit of 70
+physical models on one NVIDIA H200 with
+batch size one, $64^3$ input, FP32, and disabled TF32. Each model underwent
+three rounds of 100 warm-ups and 1,000 synchronized measurements per mode. The
+primary graphics-processor-resident pipeline included input normalization,
+coordinate construction, FNO inference, and output denormalization. We report
+p99 latency without imposing an application-specific pass/fail threshold.
+CUDA events measured device work; synchronized wall time used
+\texttt{time.perf\_counter()} with \texttt{torch.cuda.synchronize()} before and
+after each call. Each call predicts one complete steady $64^3$ field, not a
+time step of a transient simulation. Disk
+input/output, signed-distance-field construction, visualization, and LLM
+decision time were outside this boundary. These latency measurements use the
+same architecture and implementation but are not part of the 15-repeat
+main-experiment accuracy inference.
+All timed FNO and primary GPU-pipeline operations used FP32; the float64
+operations described above were offline preprocessing or metric calculations
+and were not part of the latency measurement.
+
+\subsection{Main experiment record integrity}
+\label{app:audit}
+Three preliminary search repeats per method were used to develop and verify the
+protocol; each preliminary winner was evaluated with five common final-training
+seeds. These pilot results are reported separately and are not part of the main
+statistical analysis. The main experiment used 15 independent search repeats
+per adaptive method. Its search space, prompt, seeds, selection rules, and
+analysis procedure were fixed before execution, and the final models were
+sealed before the held-out evaluation.
+
+The main experiment archive contains 90 searches, 455 logical final references,
+235 unique physical final networks, and 35,250 saved model--case rows from the
+held-out evaluation. Its machine-readable manifest records checksums for all
+frozen reports. The search reports retain all 90
+validation-selected configurations, trial identifiers, seeds, rationales, and
+failure states. Three operational recovery events occurred during measurement:
+one preflight failed before data access, and two groups encountered a lock
+collision before claiming work. The causes and absence of test exposure were
+audited before the unchanged workers were rerun. No metric, model, prompt,
+hyperparameter, or statistical procedure changed during recovery.
+
+\subsection{Software preparation}
+Software preparation included AI-assisted code development as disclosed in the Acknowledgements. The authors verified the executed implementation, numerical outputs, and statistical analysis.
+
+\FloatBarrier
+
+\section*{Data availability}
+FlowBench reference inputs are available from the dataset authors at
+\url{https://huggingface.co/datasets/BGLab/FlowBench}, revision
+\texttt{937c672604d4c9f39aceedf1fa2f0a603695264b}, under their stated
+CC BY-NC 4.0 licence \cite{tali2024flowbench}. The frozen per-repeat scores,
+alias mapping, derived tables, figure source data, and statistical reports
+supporting this study are available in the versioned research repository and
+artifact release \cite{tomascik2026repository,tomascik2026artifacts}. External
+FlowBench arrays and original language-model weights are not redistributed.
+
+\section*{Code availability}
+The versioned repository and accompanying supplement provide the scripts and
+checksums needed to reproduce the reported statistics from frozen inputs
+\cite{tomascik2026repository,tomascik2026artifacts}. The supplement distinguishes
+statistical reproduction from end-to-end search, training, and measurement.
+The executed full-source manifest records the exact protocol, model revisions,
+prompt contract, entry points, and SHA-256 values. The corresponding executed
+sources must be included in the next public archive revision before end-to-end
+reproducibility is claimed. Full retraining requires the external FlowBench
+inputs, a Linux/Slurm environment, and an NVIDIA H200-class GPU. Training and
+evaluation used TUKE Perun; the conservative main-experiment ledger was
+176.68 GPU-hours, including full-reservation accounting rather than pure
+active-kernel time.
+
+\section*{Acknowledgements}
+The authors thank the Technical University of Ko{\v{s}}ice for access to the
+HPC Perun system under project perun2601449. This publication was supported by the Operational Programme
+Slovakia within the project: Research and development of advanced artificial
+intelligence solutions for detection of cyberthreats and defense against
+sophisticated attacks, ITMS21+: 401101C360. OpenAI Codex assisted with code
+preparation, language editing, and LaTeX formatting. The authors verified the
+scientific content and retain full responsibility for the article.
+
+\section*{Author contributions}
+L.T. conceived and designed the experiments, developed the software, performed
+the experiments, curated and analysed the data, prepared the visualisations,
+and wrote the original manuscript. N.{\'A}. contributed the theoretical
+background, provided access to high-performance computing resources, and
+critically reviewed and edited the manuscript. N.T. contributed to the
+analysis and interpretation of the results and to the preparation, review,
+and editing of the manuscript.
+
+\section*{Additional information}
+\textbf{Competing interests.} The authors declare no competing interests.
+
+Supplementary Information accompanies this manuscript. Correspondence and
+requests for materials should be addressed to Nikola
+Toma{\v{s}}{\v{c}}{\'i}kov{\'a} (\texttt{nikola.tomascikova@tuke.sk}).
+
+\bibliography{article_references}
+\end{document}
