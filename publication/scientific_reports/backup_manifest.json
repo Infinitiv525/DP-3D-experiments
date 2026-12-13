@@ -2,13 +2,13 @@
   "repository": "Infinitiv525/DP-3D-experiments",
   "branch": "main",
   "folder": "publication/scientific_reports",
-  "base_commit": "0d55cc9faa7e36163af612c51d60af663f555bea",
-  "scope": "Minimal Scientific Reports adaptation restoring the approved IEEE abstract and scientific body",
+  "base_commit": "149f02fe11f416f91e011e9e223253da8b41e2eb",
+  "scope": "Approved Scientific Reports manuscript and submission materials, including the text-only comparison with the approved IEEE article",
   "approved_abstract_words": 197,
   "approved_scientific_body_restored": true,
   "manifest_excludes_itself": true,
-  "file_count_excluding_manifest": 39,
-  "total_bytes_excluding_manifest": 5437252,
+  "file_count_excluding_manifest": 40,
+  "total_bytes_excluding_manifest": 5438911,
   "files": [
     {
       "path": ".gitattributes",
@@ -24,6 +24,11 @@
       "path": "changes/article_ieee_to_scientific_reports.diff",
       "bytes": 28936,
       "sha256": "08aa37d275c93852ba81d5628176509f5ec503db5caeb3d2574c1cac91a945d1"
+    },
+    {
+      "path": "changes/article_text_only.diff",
+      "bytes": 1505,
+      "sha256": "7b3840b501b2bb58d93a3486d625e3b2cbe1323878108f1669b23f09b948ec52"
     },
     {
       "path": "changes/MIGRATION_REPORT.md",
@@ -67,8 +72,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 4549,
-      "sha256": "d260fca24a2f8d1c69811c4ccc65b8377640d49fbe0607e160392e872337b68c"
+      "bytes": 4703,
+      "sha256": "9ca9df770763484bd8311019e933ca372019599d376897e8611c394ee49f83dd"
     },
     {
       "path": "source/article.bbl",

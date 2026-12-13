@@ -21,6 +21,8 @@ submission or acceptance.
   [plain text](cover_letter/cover_letter_scientific_reports.txt)
 - [Detailed Slovak change list](changes/zmeny_oproti_IEEE.txt)
 - [Full manuscript source comparison](changes/article_ieee_to_scientific_reports.diff)
+- [Article text-only comparison](changes/article_text_only.diff), excluding LaTeX formatting,
+  display renumbering, and relocation of unchanged passages
 - [Bibliography-style compatibility fix](changes/sn_nature_style_changes.diff)
 - [Migration and validation report](changes/MIGRATION_REPORT.md)
 - [Portable LaTeX source ZIP](archives/scientific_reports_source.zip)

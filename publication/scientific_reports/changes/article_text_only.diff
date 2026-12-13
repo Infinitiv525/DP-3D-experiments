@@ -1,0 +1,36 @@
+--- Approved IEEE article - narrative text
++++ Scientific Reports article - narrative text
+@@ -247,2 +247,7 @@
+ 
++Software preparation
++
++Software preparation included AI-assisted code development as disclosed in the Acknowledgements.
++The authors verified the executed implementation, numerical outputs, and statistical analysis.
++
+ Evaluation and Statistical Analysis
+@@ -529,2 +534,8 @@
+ 
++Data availability
++
++FlowBench inputs are available from the dataset authors [9]. The frozen experimental records and
++statistical reproduction materials are available in the versioned research repository and
++artifact release [27, 28]. Access and reproduction details are provided in Section 8.
++
+ Acknowledgment
+@@ -538 +549,16 @@
+ 
++Author contributions
++
++L.T. conceived and designed the experiments, developed the software, performed the experiments,
++curated and analysed the data, prepared the visualisations, and wrote the original manuscript.
++N.Á. contributed the theoretical background, provided access to high-performance computing
++resources, and critically reviewed and edited the manuscript. N.T. contributed to the analysis
++and interpretation of the results and to the preparation, review, and editing of the manuscript.
++
++Additional information
++
++Competing interests. The authors declare no competing interests.
++
++Supplementary Information accompanies this manuscript. Correspondence and requests for materials
++should be addressed to Nikola Tomaščíková (nikola.tomascikova@tuke.sk).
++
