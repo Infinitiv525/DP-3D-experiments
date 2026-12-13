@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "locked_date": "2026-12-02",
+  "status": "LOCKED_BEFORE_CONFIRMATORY_SEARCH",
+  "historical_pilot_repeats": 3,
+  "historical_pilot_role": "sample-size motivation and descriptive context only",
+  "historical_pilot_in_primary_test": false,
+  "new_confirmatory_repeats": 15,
+  "primary_methods": ["qwen3_8b", "ministral3_8b", "phi4_mini", "granite33_8b"],
+  "comparator": "tpe",
+  "descriptive_method": "random",
+  "final_training_seeds_per_selected_configuration": 5,
+  "primary_test": "exact two-sided paired sign-flip test over 32768 assignments",
+  "multiplicity": "Bonferroni familywise alpha 0.05 over four contrasts",
+  "effect_interval": "paired-repeat percentile bootstrap at nominal 98.75% per contrast",
+  "interim_testing": false,
+  "significance_based_stopping": false,
+  "post_lock_sample_size_change_allowed": false,
+  "rationale": "Fifteen new independent repeats substantially reduce repeat-level uncertainty while keeping the full balanced experiment within the available allocation. The sample size is fixed prospectively; significance is not guaranteed."
+}

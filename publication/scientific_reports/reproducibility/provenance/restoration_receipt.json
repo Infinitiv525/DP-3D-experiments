@@ -1,0 +1,13 @@
+{
+  "compressed_transfer_bytes": 168958,
+  "downloaded_bytes": 826209,
+  "field_arrays_downloaded": false,
+  "frozen_sources_verified": 49,
+  "full_pipeline_rerun": false,
+  "historical_manifest_files_verified": 12,
+  "model_weights_downloaded": false,
+  "remote_jobs_started": false,
+  "retrieval_utc": "2026-12-13T23:30:26.935955+00:00",
+  "status": "PASS",
+  "transport": "Read-only SSH, binary tar stream; no remote files changed"
+}

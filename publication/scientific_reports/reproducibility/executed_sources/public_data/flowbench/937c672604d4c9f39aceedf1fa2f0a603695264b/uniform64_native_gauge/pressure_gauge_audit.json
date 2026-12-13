@@ -1,0 +1,5037 @@
+{
+  "status": "FLOWBENCH_NATIVE_GAUGE64_CACHE_COMPLETE",
+  "source_revision": "937c672604d4c9f39aceedf1fa2f0a603695264b",
+  "method": "Native SDF>0 fluid pressure mean removed and solid pressure set to zero BEFORE endpoint-aligned interpolation; coarse training gauge-centers again. Velocities and X unchanged.",
+  "channels": {
+    "X": {
+      "shape": [
+        1000,
+        2,
+        64,
+        64,
+        64
+      ],
+      "corner_max_absolute_error": 0.0,
+      "sha256": "4f72d19a1a2236d216923c3a7c7663bc26ea1c3c04f20197de9ffd1092bcd0ef"
+    },
+    "Y": {
+      "shape": [
+        1000,
+        4,
+        64,
+        64,
+        64
+      ],
+      "sha256": "8ce0cfc9a869b2ea8a1b81a93a19af4f72d096b4d4898817e3477de49b7d5a2a"
+    }
+  },
+  "split_sha256": "778d3631a4094f7a24e317e047bd3ddb31545ea46aad38a70d3ed918ebee49f5",
+  "velocity_max_absolute_change": 0.0,
+  "max_pressure_shift37_invariance_error": 1.1641532182693481e-10,
+  "sample_count": 1000,
+  "samples": [
+    {
+      "sample": 0,
+      "centered_coarse_pressure_rms": 0.06592849781231166,
+      "native_fluid_pressure_mean_removed": -1.2874261503129623
+    },
+    {
+      "sample": 1,
+      "centered_coarse_pressure_rms": 0.5778003613604002,
+      "native_fluid_pressure_mean_removed": 0.9837847575013885
+    },
+    {
+      "sample": 2,
+      "centered_coarse_pressure_rms": 0.051827463742857155,
+      "native_fluid_pressure_mean_removed": -1.6803303676777648
+    },
+    {
+      "sample": 3,
+      "centered_coarse_pressure_rms": 0.4132165713968038,
+      "native_fluid_pressure_mean_removed": 0.745960977878652
+    },
+    {
+      "sample": 4,
+      "centered_coarse_pressure_rms": 0.041158536980991485,
+      "native_fluid_pressure_mean_removed": -1.1936798966777762
+    },
+    {
+      "sample": 5,
+      "centered_coarse_pressure_rms": 0.27633446487273194,
+      "native_fluid_pressure_mean_removed": 0.49792644731528585
+    },
+    {
+      "sample": 6,
+      "centered_coarse_pressure_rms": 0.03147016528973277,
+      "native_fluid_pressure_mean_removed": 0.07153863089574783
+    },
+    {
+      "sample": 7,
+      "centered_coarse_pressure_rms": 0.16080052267766168,
+      "native_fluid_pressure_mean_removed": 0.10458449809290829
+    },
+    {
+      "sample": 8,
+      "centered_coarse_pressure_rms": 0.02893901276397919,
+      "native_fluid_pressure_mean_removed": 0.07596720182149445
+    },
+    {
+      "sample": 9,
+      "centered_coarse_pressure_rms": 0.13442564335877485,
+      "native_fluid_pressure_mean_removed": -0.07658709918384934
+    },
+    {
+      "sample": 10,
+      "centered_coarse_pressure_rms": 0.07280262192272377,
+      "native_fluid_pressure_mean_removed": -6.1735775100490455
+    },
+    {
+      "sample": 11,
+      "centered_coarse_pressure_rms": 0.6268020114438915,
+      "native_fluid_pressure_mean_removed": -3.9015854382565376
+    },
+    {
+      "sample": 12,
+      "centered_coarse_pressure_rms": 0.04024109024982418,
+      "native_fluid_pressure_mean_removed": -3.348216119587693
+    },
+    {
+      "sample": 13,
+      "centered_coarse_pressure_rms": 0.2356982712255766,
+      "native_fluid_pressure_mean_removed": -5.7256590714759
+    },
+    {
+      "sample": 14,
+      "centered_coarse_pressure_rms": 0.03781364861038891,
+      "native_fluid_pressure_mean_removed": -2.8033460862926685
+    },
+    {
+      "sample": 15,
+      "centered_coarse_pressure_rms": 0.21178436201918446,
+      "native_fluid_pressure_mean_removed": -5.840913666042616
+    },
+    {
+      "sample": 16,
+      "centered_coarse_pressure_rms": 0.03527855831180979,
+      "native_fluid_pressure_mean_removed": -2.170940081026668
+    },
+    {
+      "sample": 17,
+      "centered_coarse_pressure_rms": 0.1857132725662274,
+      "native_fluid_pressure_mean_removed": -5.967275676800853
+    },
+    {
+      "sample": 18,
+      "centered_coarse_pressure_rms": 0.02651056970620413,
+      "native_fluid_pressure_mean_removed": -0.186396963446481
+    },
+    {
+      "sample": 19,
+      "centered_coarse_pressure_rms": 0.10774660732488363,
+      "native_fluid_pressure_mean_removed": -6.311242289902578
+    },
+    {
+      "sample": 20,
+      "centered_coarse_pressure_rms": 0.0771559616142389,
+      "native_fluid_pressure_mean_removed": 2.89353028898643
+    },
+    {
+      "sample": 21,
+      "centered_coarse_pressure_rms": 0.6777405451198044,
+      "native_fluid_pressure_mean_removed": 33.87220884089891
+    },
+    {
+      "sample": 22,
+      "centered_coarse_pressure_rms": 0.03784586072894036,
+      "native_fluid_pressure_mean_removed": -0.7035874344309287
+    },
+    {
+      "sample": 23,
+      "centered_coarse_pressure_rms": 0.2188253917394173,
+      "native_fluid_pressure_mean_removed": 11.672935694544101
+    },
+    {
+      "sample": 24,
+      "centered_coarse_pressure_rms": 0.03297652136262758,
+      "native_fluid_pressure_mean_removed": -0.3003330428598511
+    },
+    {
+      "sample": 25,
+      "centered_coarse_pressure_rms": 0.16483621291331568,
+      "native_fluid_pressure_mean_removed": 8.810498930198513
+    },
+    {
+      "sample": 26,
+      "centered_coarse_pressure_rms": 0.028537529246521563,
+      "native_fluid_pressure_mean_removed": 0.0074628014447075935
+    },
+    {
+      "sample": 27,
+      "centered_coarse_pressure_rms": 0.12297316588819446,
+      "native_fluid_pressure_mean_removed": 6.34796949059136
+    },
+    {
+      "sample": 28,
+      "centered_coarse_pressure_rms": 0.027134892331660665,
+      "native_fluid_pressure_mean_removed": 0.05330435648722335
+    },
+    {
+      "sample": 29,
+      "centered_coarse_pressure_rms": 0.11226923150661403,
+      "native_fluid_pressure_mean_removed": 5.646723745449265
+    },
+    {
+      "sample": 30,
+      "centered_coarse_pressure_rms": 0.0811696523995215,
+      "native_fluid_pressure_mean_removed": 1.3753432431661048
+    },
+    {
+      "sample": 31,
+      "centered_coarse_pressure_rms": 0.7108986385132757,
+      "native_fluid_pressure_mean_removed": 20.454867738035187
+    },
+    {
+      "sample": 32,
+      "centered_coarse_pressure_rms": 0.04974239178654156,
+      "native_fluid_pressure_mean_removed": 0.6568497257939563
+    },
+    {
+      "sample": 33,
+      "centered_coarse_pressure_rms": 0.35675901340983096,
+      "native_fluid_pressure_mean_removed": 10.041908063949107
+    },
+    {
+      "sample": 34,
+      "centered_coarse_pressure_rms": 0.03557773229059818,
+      "native_fluid_pressure_mean_removed": 1.0403906546682469
+    },
+    {
+      "sample": 35,
+      "centered_coarse_pressure_rms": 0.19083732746948895,
+      "native_fluid_pressure_mean_removed": 5.0012014995607075
+    },
+    {
+      "sample": 36,
+      "centered_coarse_pressure_rms": 0.03396246507537709,
+      "native_fluid_pressure_mean_removed": 1.127849032270494
+    },
+    {
+      "sample": 37,
+      "centered_coarse_pressure_rms": 0.17497290839079893,
+      "native_fluid_pressure_mean_removed": 4.499087481619388
+    },
+    {
+      "sample": 38,
+      "centered_coarse_pressure_rms": 0.02937018746462666,
+      "native_fluid_pressure_mean_removed": 1.1919638849712482
+    },
+    {
+      "sample": 39,
+      "centered_coarse_pressure_rms": 0.1322298989400257,
+      "native_fluid_pressure_mean_removed": 3.1079760912836805
+    },
+    {
+      "sample": 40,
+      "centered_coarse_pressure_rms": 0.07946755908003032,
+      "native_fluid_pressure_mean_removed": -2.9429887122385208
+    },
+    {
+      "sample": 41,
+      "centered_coarse_pressure_rms": 0.709155765389299,
+      "native_fluid_pressure_mean_removed": -18.306598316666364
+    },
+    {
+      "sample": 42,
+      "centered_coarse_pressure_rms": 0.05125540785626087,
+      "native_fluid_pressure_mean_removed": -3.6938430192675638
+    },
+    {
+      "sample": 43,
+      "centered_coarse_pressure_rms": 0.3689769883520739,
+      "native_fluid_pressure_mean_removed": -9.423626767738568
+    },
+    {
+      "sample": 44,
+      "centered_coarse_pressure_rms": 0.03625738744718541,
+      "native_fluid_pressure_mean_removed": -3.311426051460164
+    },
+    {
+      "sample": 45,
+      "centered_coarse_pressure_rms": 0.1904824059914527,
+      "native_fluid_pressure_mean_removed": -4.8027318019638
+    },
+    {
+      "sample": 46,
+      "centered_coarse_pressure_rms": 0.033756454335658305,
+      "native_fluid_pressure_mean_removed": -2.9730226871419885
+    },
+    {
+      "sample": 47,
+      "centered_coarse_pressure_rms": 0.16645324817741886,
+      "native_fluid_pressure_mean_removed": -4.214623523190222
+    },
+    {
+      "sample": 48,
+      "centered_coarse_pressure_rms": 0.02967345506730409,
+      "native_fluid_pressure_mean_removed": -2.2507234532665654
+    },
+    {
+      "sample": 49,
+      "centered_coarse_pressure_rms": 0.1305438689851282,
+      "native_fluid_pressure_mean_removed": -3.4173331962043583
+    },
+    {
+      "sample": 50,
+      "centered_coarse_pressure_rms": 0.0537241306970348,
+      "native_fluid_pressure_mean_removed": -1.5527712832051392
+    },
+    {
+      "sample": 51,
+      "centered_coarse_pressure_rms": 0.4188487434147095,
+      "native_fluid_pressure_mean_removed": -14.278742891047166
+    },
+    {
+      "sample": 52,
+      "centered_coarse_pressure_rms": 0.03668951445259796,
+      "native_fluid_pressure_mean_removed": 0.10638702058416286
+    },
+    {
+      "sample": 53,
+      "centered_coarse_pressure_rms": 0.2074069226675239,
+      "native_fluid_pressure_mean_removed": -7.699966457778277
+    },
+    {
+      "sample": 54,
+      "centered_coarse_pressure_rms": 0.0312672581413018,
+      "native_fluid_pressure_mean_removed": 0.4322008664797462
+    },
+    {
+      "sample": 55,
+      "centered_coarse_pressure_rms": 0.14933199272574108,
+      "native_fluid_pressure_mean_removed": -5.803536358369702
+    },
+    {
+      "sample": 56,
+      "centered_coarse_pressure_rms": 0.028827621482773003,
+      "native_fluid_pressure_mean_removed": 0.43412088800248744
+    },
+    {
+      "sample": 57,
+      "centered_coarse_pressure_rms": 0.1285244020316703,
+      "native_fluid_pressure_mean_removed": -5.086360812587509
+    },
+    {
+      "sample": 58,
+      "centered_coarse_pressure_rms": 0.027621688173664064,
+      "native_fluid_pressure_mean_removed": 0.4008880645486917
+    },
+    {
+      "sample": 59,
+      "centered_coarse_pressure_rms": 0.11787046925301992,
+      "native_fluid_pressure_mean_removed": -4.703822403246859
+    },
+    {
+      "sample": 60,
+      "centered_coarse_pressure_rms": 0.0813196422114236,
+      "native_fluid_pressure_mean_removed": 3.587221196610877
+    },
+    {
+      "sample": 61,
+      "centered_coarse_pressure_rms": 0.7236087580784966,
+      "native_fluid_pressure_mean_removed": 66.75436799853402
+    },
+    {
+      "sample": 62,
+      "centered_coarse_pressure_rms": 0.0440557519840604,
+      "native_fluid_pressure_mean_removed": 0.8055012155077084
+    },
+    {
+      "sample": 63,
+      "centered_coarse_pressure_rms": 0.2910152688439583,
+      "native_fluid_pressure_mean_removed": 25.03309945522766
+    },
+    {
+      "sample": 64,
+      "centered_coarse_pressure_rms": 0.03447106604793365,
+      "native_fluid_pressure_mean_removed": 1.0581855117436962
+    },
+    {
+      "sample": 65,
+      "centered_coarse_pressure_rms": 0.180601928217228,
+      "native_fluid_pressure_mean_removed": 14.029956230846318
+    },
+    {
+      "sample": 66,
+      "centered_coarse_pressure_rms": 0.02983090657039493,
+      "native_fluid_pressure_mean_removed": 1.1165218408185669
+    },
+    {
+      "sample": 67,
+      "centered_coarse_pressure_rms": 0.13558598328006757,
+      "native_fluid_pressure_mean_removed": 9.370718421256827
+    },
+    {
+      "sample": 68,
+      "centered_coarse_pressure_rms": 0.02683791641587601,
+      "native_fluid_pressure_mean_removed": 0.975311972214685
+    },
+    {
+      "sample": 69,
+      "centered_coarse_pressure_rms": 0.11168319406713767,
+      "native_fluid_pressure_mean_removed": 6.829324659794502
+    },
+    {
+      "sample": 70,
+      "centered_coarse_pressure_rms": 0.10640372853741369,
+      "native_fluid_pressure_mean_removed": -3.9726933436985234
+    },
+    {
+      "sample": 71,
+      "centered_coarse_pressure_rms": 0.10367047996707734,
+      "native_fluid_pressure_mean_removed": -4.011036556167731
+    },
+    {
+      "sample": 72,
+      "centered_coarse_pressure_rms": 1.0030627281801894,
+      "native_fluid_pressure_mean_removed": 11.239727073927005
+    },
+    {
+      "sample": 73,
+      "centered_coarse_pressure_rms": 0.03547134122587931,
+      "native_fluid_pressure_mean_removed": -2.356872988649629
+    },
+    {
+      "sample": 74,
+      "centered_coarse_pressure_rms": 0.03531109918744859,
+      "native_fluid_pressure_mean_removed": -2.3183361280636525
+    },
+    {
+      "sample": 75,
+      "centered_coarse_pressure_rms": 0.18555126906193936,
+      "native_fluid_pressure_mean_removed": -2.7205259614609787
+    },
+    {
+      "sample": 76,
+      "centered_coarse_pressure_rms": 0.03388694718552252,
+      "native_fluid_pressure_mean_removed": -1.9772550938689677
+    },
+    {
+      "sample": 77,
+      "centered_coarse_pressure_rms": 0.03127951830976623,
+      "native_fluid_pressure_mean_removed": -1.295570935515681
+    },
+    {
+      "sample": 78,
+      "centered_coarse_pressure_rms": 0.14550845408941937,
+      "native_fluid_pressure_mean_removed": -3.373403767244993
+    },
+    {
+      "sample": 79,
+      "centered_coarse_pressure_rms": 0.026517869082957255,
+      "native_fluid_pressure_mean_removed": -0.2442880694668667
+    },
+    {
+      "sample": 80,
+      "centered_coarse_pressure_rms": 0.08361850357959798,
+      "native_fluid_pressure_mean_removed": 2.505609803766119
+    },
+    {
+      "sample": 81,
+      "centered_coarse_pressure_rms": 0.7674150472177814,
+      "native_fluid_pressure_mean_removed": 21.446306393743413
+    },
+    {
+      "sample": 82,
+      "centered_coarse_pressure_rms": 0.041876639909417986,
+      "native_fluid_pressure_mean_removed": 1.8420243020504439
+    },
+    {
+      "sample": 83,
+      "centered_coarse_pressure_rms": 0.2644076571260695,
+      "native_fluid_pressure_mean_removed": 7.824864820355748
+    },
+    {
+      "sample": 84,
+      "centered_coarse_pressure_rms": 0.03440802961557546,
+      "native_fluid_pressure_mean_removed": 1.9408542549894567
+    },
+    {
+      "sample": 85,
+      "centered_coarse_pressure_rms": 0.17810160671595257,
+      "native_fluid_pressure_mean_removed": 5.3692293959719875
+    },
+    {
+      "sample": 86,
+      "centered_coarse_pressure_rms": 0.03169797341434355,
+      "native_fluid_pressure_mean_removed": 1.8004423105937437
+    },
+    {
+      "sample": 87,
+      "centered_coarse_pressure_rms": 0.15259701036016182,
+      "native_fluid_pressure_mean_removed": 4.617498472500636
+    },
+    {
+      "sample": 88,
+      "centered_coarse_pressure_rms": 0.027273907529272733,
+      "native_fluid_pressure_mean_removed": 1.223834281823816
+    },
+    {
+      "sample": 89,
+      "centered_coarse_pressure_rms": 0.11478105521821666,
+      "native_fluid_pressure_mean_removed": 3.46853636862159
+    },
+    {
+      "sample": 90,
+      "centered_coarse_pressure_rms": 0.05198904936313618,
+      "native_fluid_pressure_mean_removed": 0.6570245171618424
+    },
+    {
+      "sample": 91,
+      "centered_coarse_pressure_rms": 0.39974963205119,
+      "native_fluid_pressure_mean_removed": 3.771897236181714
+    },
+    {
+      "sample": 92,
+      "centered_coarse_pressure_rms": 0.04390971256024777,
+      "native_fluid_pressure_mean_removed": -0.17807047917046903
+    },
+    {
+      "sample": 93,
+      "centered_coarse_pressure_rms": 0.2978003430705964,
+      "native_fluid_pressure_mean_removed": 3.7812576943191725
+    },
+    {
+      "sample": 94,
+      "centered_coarse_pressure_rms": 0.03273991847602948,
+      "native_fluid_pressure_mean_removed": -0.6304095427362149
+    },
+    {
+      "sample": 95,
+      "centered_coarse_pressure_rms": 0.1652794858590664,
+      "native_fluid_pressure_mean_removed": 3.623984959744892
+    },
+    {
+      "sample": 96,
+      "centered_coarse_pressure_rms": 0.0319654510059617,
+      "native_fluid_pressure_mean_removed": -0.6267489543676528
+    },
+    {
+      "sample": 97,
+      "centered_coarse_pressure_rms": 0.1581955777585127,
+      "native_fluid_pressure_mean_removed": 3.597080644419642
+    },
+    {
+      "sample": 98,
+      "centered_coarse_pressure_rms": 0.028968675371024932,
+      "native_fluid_pressure_mean_removed": -0.6060528752619369
+    },
+    {
+      "sample": 99,
+      "centered_coarse_pressure_rms": 0.13072713686779383,
+      "native_fluid_pressure_mean_removed": 3.4398856200834333
+    },
+    {
+      "sample": 100,
+      "centered_coarse_pressure_rms": 0.06301661052327649,
+      "native_fluid_pressure_mean_removed": -1.974606204634995
+    },
+    {
+      "sample": 101,
+      "centered_coarse_pressure_rms": 0.5255717436578642,
+      "native_fluid_pressure_mean_removed": -3.406099171472134
+    },
+    {
+      "sample": 102,
+      "centered_coarse_pressure_rms": 0.04652024596268871,
+      "native_fluid_pressure_mean_removed": -3.051799588560107
+    },
+    {
+      "sample": 103,
+      "centered_coarse_pressure_rms": 0.3294124681698686,
+      "native_fluid_pressure_mean_removed": -1.5391670874687489
+    },
+    {
+      "sample": 104,
+      "centered_coarse_pressure_rms": 0.04077456413570198,
+      "native_fluid_pressure_mean_removed": -2.734518612467921
+    },
+    {
+      "sample": 105,
+      "centered_coarse_pressure_rms": 0.2518327777987911,
+      "native_fluid_pressure_mean_removed": -0.8474192697886986
+    },
+    {
+      "sample": 106,
+      "centered_coarse_pressure_rms": 0.030648844752275223,
+      "native_fluid_pressure_mean_removed": -0.5736052997018999
+    },
+    {
+      "sample": 107,
+      "centered_coarse_pressure_rms": 0.1435654976082974,
+      "native_fluid_pressure_mean_removed": -0.19361120378950575
+    },
+    {
+      "sample": 108,
+      "centered_coarse_pressure_rms": 0.026916143112934915,
+      "native_fluid_pressure_mean_removed": -0.17229545964351325
+    },
+    {
+      "sample": 109,
+      "centered_coarse_pressure_rms": 0.11191000472803117,
+      "native_fluid_pressure_mean_removed": -0.308047192698405
+    },
+    {
+      "sample": 110,
+      "centered_coarse_pressure_rms": 0.07282248189166753,
+      "native_fluid_pressure_mean_removed": 1.21296420015905
+    },
+    {
+      "sample": 111,
+      "centered_coarse_pressure_rms": 0.660682486583797,
+      "native_fluid_pressure_mean_removed": 37.12635983553997
+    },
+    {
+      "sample": 112,
+      "centered_coarse_pressure_rms": 0.04469261491532867,
+      "native_fluid_pressure_mean_removed": -2.008755983446302
+    },
+    {
+      "sample": 113,
+      "centered_coarse_pressure_rms": 0.31206956731186514,
+      "native_fluid_pressure_mean_removed": 17.004354734177017
+    },
+    {
+      "sample": 114,
+      "centered_coarse_pressure_rms": 0.03605907096722213,
+      "native_fluid_pressure_mean_removed": -1.8145623183199973
+    },
+    {
+      "sample": 115,
+      "centered_coarse_pressure_rms": 0.2016058597291329,
+      "native_fluid_pressure_mean_removed": 10.432000460534246
+    },
+    {
+      "sample": 116,
+      "centered_coarse_pressure_rms": 0.03387227546152589,
+      "native_fluid_pressure_mean_removed": -1.4279353037708509
+    },
+    {
+      "sample": 117,
+      "centered_coarse_pressure_rms": 0.17585147242307547,
+      "native_fluid_pressure_mean_removed": 8.83928253416836
+    },
+    {
+      "sample": 118,
+      "centered_coarse_pressure_rms": 0.027975705061366533,
+      "native_fluid_pressure_mean_removed": -0.25101049964271543
+    },
+    {
+      "sample": 119,
+      "centered_coarse_pressure_rms": 0.12146015197708229,
+      "native_fluid_pressure_mean_removed": 5.249833488476539
+    },
+    {
+      "sample": 120,
+      "centered_coarse_pressure_rms": 0.048528767381419806,
+      "native_fluid_pressure_mean_removed": -3.099777312897775
+    },
+    {
+      "sample": 121,
+      "centered_coarse_pressure_rms": 0.3403550579302185,
+      "native_fluid_pressure_mean_removed": -0.8511924141964643
+    },
+    {
+      "sample": 122,
+      "centered_coarse_pressure_rms": 0.04244788890686959,
+      "native_fluid_pressure_mean_removed": -3.247246423605495
+    },
+    {
+      "sample": 123,
+      "centered_coarse_pressure_rms": 0.26271620099509424,
+      "native_fluid_pressure_mean_removed": -0.8402283679511501
+    },
+    {
+      "sample": 124,
+      "centered_coarse_pressure_rms": 0.039484393771451326,
+      "native_fluid_pressure_mean_removed": -3.1987093338967965
+    },
+    {
+      "sample": 125,
+      "centered_coarse_pressure_rms": 0.2283246802375357,
+      "native_fluid_pressure_mean_removed": -0.8514184833788324
+    },
+    {
+      "sample": 126,
+      "centered_coarse_pressure_rms": 0.035313194206756944,
+      "native_fluid_pressure_mean_removed": -2.9383015778683323
+    },
+    {
+      "sample": 127,
+      "centered_coarse_pressure_rms": 0.18148089967722025,
+      "native_fluid_pressure_mean_removed": -0.9040777995792411
+    },
+    {
+      "sample": 128,
+      "centered_coarse_pressure_rms": 0.027263446343405443,
+      "native_fluid_pressure_mean_removed": -1.7543691820308516
+    },
+    {
+      "sample": 129,
+      "centered_coarse_pressure_rms": 0.11455076070680023,
+      "native_fluid_pressure_mean_removed": -1.2122395901398528
+    },
+    {
+      "sample": 130,
+      "centered_coarse_pressure_rms": 0.06025058571482145,
+      "native_fluid_pressure_mean_removed": 5.465882490737171
+    },
+    {
+      "sample": 131,
+      "centered_coarse_pressure_rms": 0.5025959091740885,
+      "native_fluid_pressure_mean_removed": 26.00526699913979
+    },
+    {
+      "sample": 132,
+      "centered_coarse_pressure_rms": 0.039274585035110235,
+      "native_fluid_pressure_mean_removed": 2.460223415068278
+    },
+    {
+      "sample": 133,
+      "centered_coarse_pressure_rms": 0.2370605660211851,
+      "native_fluid_pressure_mean_removed": 15.563862580577737
+    },
+    {
+      "sample": 134,
+      "centered_coarse_pressure_rms": 0.03376562191652601,
+      "native_fluid_pressure_mean_removed": 1.8511438116948093
+    },
+    {
+      "sample": 135,
+      "centered_coarse_pressure_rms": 0.1766584216915291,
+      "native_fluid_pressure_mean_removed": 12.992359022727726
+    },
+    {
+      "sample": 136,
+      "centered_coarse_pressure_rms": 0.031898405748974935,
+      "native_fluid_pressure_mean_removed": 1.609811425988978
+    },
+    {
+      "sample": 137,
+      "centered_coarse_pressure_rms": 0.15928873411151812,
+      "native_fluid_pressure_mean_removed": 12.202882094352557
+    },
+    {
+      "sample": 138,
+      "centered_coarse_pressure_rms": 0.029057016068456877,
+      "native_fluid_pressure_mean_removed": 1.133820936773834
+    },
+    {
+      "sample": 139,
+      "centered_coarse_pressure_rms": 0.13361994609998565,
+      "native_fluid_pressure_mean_removed": 10.95519048652834
+    },
+    {
+      "sample": 140,
+      "centered_coarse_pressure_rms": 0.05804226860691721,
+      "native_fluid_pressure_mean_removed": 3.54703016941639
+    },
+    {
+      "sample": 141,
+      "centered_coarse_pressure_rms": 0.4718088145401778,
+      "native_fluid_pressure_mean_removed": 27.390927484220203
+    },
+    {
+      "sample": 142,
+      "centered_coarse_pressure_rms": 0.045823883185683756,
+      "native_fluid_pressure_mean_removed": 2.6818041346578014
+    },
+    {
+      "sample": 143,
+      "centered_coarse_pressure_rms": 0.31568819824982125,
+      "native_fluid_pressure_mean_removed": 18.717684322575614
+    },
+    {
+      "sample": 144,
+      "centered_coarse_pressure_rms": 0.03683282275790056,
+      "native_fluid_pressure_mean_removed": 1.9545565528131803
+    },
+    {
+      "sample": 145,
+      "centered_coarse_pressure_rms": 0.21003136349685114,
+      "native_fluid_pressure_mean_removed": 12.75388374677955
+    },
+    {
+      "sample": 146,
+      "centered_coarse_pressure_rms": 0.03109852405389163,
+      "native_fluid_pressure_mean_removed": 1.6788415875409468
+    },
+    {
+      "sample": 147,
+      "centered_coarse_pressure_rms": 0.1499561695602574,
+      "native_fluid_pressure_mean_removed": 9.268239706212494
+    },
+    {
+      "sample": 148,
+      "centered_coarse_pressure_rms": 0.02881363396104015,
+      "native_fluid_pressure_mean_removed": 1.6098451455945029
+    },
+    {
+      "sample": 149,
+      "centered_coarse_pressure_rms": 0.12952069269281025,
+      "native_fluid_pressure_mean_removed": 8.04908626931248
+    },
+    {
+      "sample": 150,
+      "centered_coarse_pressure_rms": 0.04820629129647583,
+      "native_fluid_pressure_mean_removed": -3.14474901618789
+    },
+    {
+      "sample": 151,
+      "centered_coarse_pressure_rms": 0.35192186218155175,
+      "native_fluid_pressure_mean_removed": -1.3323749367748865
+    },
+    {
+      "sample": 152,
+      "centered_coarse_pressure_rms": 0.04356399635935262,
+      "native_fluid_pressure_mean_removed": -3.096161554044306
+    },
+    {
+      "sample": 153,
+      "centered_coarse_pressure_rms": 0.2859480776079932,
+      "native_fluid_pressure_mean_removed": -0.7467955540339983
+    },
+    {
+      "sample": 154,
+      "centered_coarse_pressure_rms": 0.03837836150399635,
+      "native_fluid_pressure_mean_removed": -2.3605191456534746
+    },
+    {
+      "sample": 155,
+      "centered_coarse_pressure_rms": 0.2259701523594504,
+      "native_fluid_pressure_mean_removed": -0.27272971602769414
+    },
+    {
+      "sample": 156,
+      "centered_coarse_pressure_rms": 0.033408960780243364,
+      "native_fluid_pressure_mean_removed": -1.0599133433857884
+    },
+    {
+      "sample": 157,
+      "centered_coarse_pressure_rms": 0.17258530511899758,
+      "native_fluid_pressure_mean_removed": 0.02594075918438276
+    },
+    {
+      "sample": 158,
+      "centered_coarse_pressure_rms": 0.029735440471938435,
+      "native_fluid_pressure_mean_removed": -0.2916660540202993
+    },
+    {
+      "sample": 159,
+      "centered_coarse_pressure_rms": 0.13532858591171312,
+      "native_fluid_pressure_mean_removed": 0.04847793471784892
+    },
+    {
+      "sample": 160,
+      "centered_coarse_pressure_rms": 0.054389854971252795,
+      "native_fluid_pressure_mean_removed": 3.518020242941621
+    },
+    {
+      "sample": 161,
+      "centered_coarse_pressure_rms": 0.43176176818765094,
+      "native_fluid_pressure_mean_removed": 22.823323261985717
+    },
+    {
+      "sample": 162,
+      "centered_coarse_pressure_rms": 0.04083523763187596,
+      "native_fluid_pressure_mean_removed": 2.6441074636723347
+    },
+    {
+      "sample": 163,
+      "centered_coarse_pressure_rms": 0.25438254774231966,
+      "native_fluid_pressure_mean_removed": 13.809887116512717
+    },
+    {
+      "sample": 164,
+      "centered_coarse_pressure_rms": 0.03612701561111258,
+      "native_fluid_pressure_mean_removed": 2.1947688321353813
+    },
+    {
+      "sample": 165,
+      "centered_coarse_pressure_rms": 0.19804547645400744,
+      "native_fluid_pressure_mean_removed": 10.916724549569166
+    },
+    {
+      "sample": 166,
+      "centered_coarse_pressure_rms": 0.03005873268859376,
+      "native_fluid_pressure_mean_removed": 1.7309684080488614
+    },
+    {
+      "sample": 167,
+      "centered_coarse_pressure_rms": 0.1403631593062886,
+      "native_fluid_pressure_mean_removed": 7.922419291658598
+    },
+    {
+      "sample": 168,
+      "centered_coarse_pressure_rms": 0.02899059716992984,
+      "native_fluid_pressure_mean_removed": 1.6687492323988753
+    },
+    {
+      "sample": 169,
+      "centered_coarse_pressure_rms": 0.13074894801054204,
+      "native_fluid_pressure_mean_removed": 7.419828932746903
+    },
+    {
+      "sample": 170,
+      "centered_coarse_pressure_rms": 0.10308021290239831,
+      "native_fluid_pressure_mean_removed": 20.620655134924906
+    },
+    {
+      "sample": 171,
+      "centered_coarse_pressure_rms": 1.0481169789096636,
+      "native_fluid_pressure_mean_removed": 272.644725557266
+    },
+    {
+      "sample": 172,
+      "centered_coarse_pressure_rms": 0.03645899281652749,
+      "native_fluid_pressure_mean_removed": 2.670344313101135
+    },
+    {
+      "sample": 173,
+      "centered_coarse_pressure_rms": 0.23554323269494007,
+      "native_fluid_pressure_mean_removed": 57.27274320456629
+    },
+    {
+      "sample": 174,
+      "centered_coarse_pressure_rms": 0.03424203441399336,
+      "native_fluid_pressure_mean_removed": 2.4787976364504467
+    },
+    {
+      "sample": 175,
+      "centered_coarse_pressure_rms": 0.2079374066055329,
+      "native_fluid_pressure_mean_removed": 49.79959101706455
+    },
+    {
+      "sample": 176,
+      "centered_coarse_pressure_rms": 0.030047220645614648,
+      "native_fluid_pressure_mean_removed": 2.343038461159655
+    },
+    {
+      "sample": 177,
+      "centered_coarse_pressure_rms": 0.1578765397925877,
+      "native_fluid_pressure_mean_removed": 36.0882656394198
+    },
+    {
+      "sample": 178,
+      "centered_coarse_pressure_rms": 0.02722474935375034,
+      "native_fluid_pressure_mean_removed": 2.3209106999864493
+    },
+    {
+      "sample": 179,
+      "centered_coarse_pressure_rms": 0.13012955963905815,
+      "native_fluid_pressure_mean_removed": 28.340563325629052
+    },
+    {
+      "sample": 180,
+      "centered_coarse_pressure_rms": 0.07269203588233947,
+      "native_fluid_pressure_mean_removed": -3.1965472462587576
+    },
+    {
+      "sample": 181,
+      "centered_coarse_pressure_rms": 0.6236123162668159,
+      "native_fluid_pressure_mean_removed": -3.4079628182955886
+    },
+    {
+      "sample": 182,
+      "centered_coarse_pressure_rms": 0.03778640727641478,
+      "native_fluid_pressure_mean_removed": -3.4463556831533237
+    },
+    {
+      "sample": 183,
+      "centered_coarse_pressure_rms": 0.2102012025130855,
+      "native_fluid_pressure_mean_removed": -2.61799957650147
+    },
+    {
+      "sample": 184,
+      "centered_coarse_pressure_rms": 0.03550973253502093,
+      "native_fluid_pressure_mean_removed": -3.2305434894485257
+    },
+    {
+      "sample": 185,
+      "centered_coarse_pressure_rms": 0.18551196389820118,
+      "native_fluid_pressure_mean_removed": -2.5969391786565934
+    },
+    {
+      "sample": 186,
+      "centered_coarse_pressure_rms": 0.03187971306351227,
+      "native_fluid_pressure_mean_removed": -2.7725569280816575
+    },
+    {
+      "sample": 187,
+      "centered_coarse_pressure_rms": 0.15075181385056935,
+      "native_fluid_pressure_mean_removed": -2.5993686225317165
+    },
+    {
+      "sample": 188,
+      "centered_coarse_pressure_rms": 0.027545407179867972,
+      "native_fluid_pressure_mean_removed": -2.040090036418057
+    },
+    {
+      "sample": 189,
+      "centered_coarse_pressure_rms": 0.11749650745071442,
+      "native_fluid_pressure_mean_removed": -2.6806837198931976
+    },
+    {
+      "sample": 190,
+      "centered_coarse_pressure_rms": 0.06139894226680291,
+      "native_fluid_pressure_mean_removed": -1.9603702895035127
+    },
+    {
+      "sample": 191,
+      "centered_coarse_pressure_rms": 0.5163899345800899,
+      "native_fluid_pressure_mean_removed": -14.19510267167889
+    },
+    {
+      "sample": 192,
+      "centered_coarse_pressure_rms": 0.04265834555788438,
+      "native_fluid_pressure_mean_removed": -0.9534920765176207
+    },
+    {
+      "sample": 193,
+      "centered_coarse_pressure_rms": 0.29399071821930334,
+      "native_fluid_pressure_mean_removed": -8.744428125457908
+    },
+    {
+      "sample": 194,
+      "centered_coarse_pressure_rms": 0.03810069995157642,
+      "native_fluid_pressure_mean_removed": -0.7151443218272405
+    },
+    {
+      "sample": 195,
+      "centered_coarse_pressure_rms": 0.23214122088728162,
+      "native_fluid_pressure_mean_removed": -7.187276713573584
+    },
+    {
+      "sample": 196,
+      "centered_coarse_pressure_rms": 0.029952622168847073,
+      "native_fluid_pressure_mean_removed": -0.5633421228211883
+    },
+    {
+      "sample": 197,
+      "centered_coarse_pressure_rms": 0.1437139612269669,
+      "native_fluid_pressure_mean_removed": -4.833582768793891
+    },
+    {
+      "sample": 198,
+      "centered_coarse_pressure_rms": 0.02732821622622181,
+      "native_fluid_pressure_mean_removed": -0.602983391916186
+    },
+    {
+      "sample": 199,
+      "centered_coarse_pressure_rms": 0.12025489974774779,
+      "native_fluid_pressure_mean_removed": -4.142942024044723
+    },
+    {
+      "sample": 200,
+      "centered_coarse_pressure_rms": 0.08278595012886031,
+      "native_fluid_pressure_mean_removed": -2.1998447810787343
+    },
+    {
+      "sample": 201,
+      "centered_coarse_pressure_rms": 0.7643298112440936,
+      "native_fluid_pressure_mean_removed": -0.5810426601855418
+    },
+    {
+      "sample": 202,
+      "centered_coarse_pressure_rms": 0.04122605869781684,
+      "native_fluid_pressure_mean_removed": -2.331256697268391
+    },
+    {
+      "sample": 203,
+      "centered_coarse_pressure_rms": 0.2628017070153301,
+      "native_fluid_pressure_mean_removed": -1.1792205972020515
+    },
+    {
+      "sample": 204,
+      "centered_coarse_pressure_rms": 0.03962750631107273,
+      "native_fluid_pressure_mean_removed": -2.2429151919591646
+    },
+    {
+      "sample": 205,
+      "centered_coarse_pressure_rms": 0.2451714626016573,
+      "native_fluid_pressure_mean_removed": -1.2172005341992378
+    },
+    {
+      "sample": 206,
+      "centered_coarse_pressure_rms": 0.034336779077670444,
+      "native_fluid_pressure_mean_removed": -1.8172172934776314
+    },
+    {
+      "sample": 207,
+      "centered_coarse_pressure_rms": 0.1811692139616335,
+      "native_fluid_pressure_mean_removed": -1.4027005623358275
+    },
+    {
+      "sample": 208,
+      "centered_coarse_pressure_rms": 0.028084290928336458,
+      "native_fluid_pressure_mean_removed": -0.9396221484745487
+    },
+    {
+      "sample": 209,
+      "centered_coarse_pressure_rms": 0.1245452095926255,
+      "native_fluid_pressure_mean_removed": -1.712449056513018
+    },
+    {
+      "sample": 210,
+      "centered_coarse_pressure_rms": 0.05176638251721948,
+      "native_fluid_pressure_mean_removed": -0.41828212524790437
+    },
+    {
+      "sample": 211,
+      "centered_coarse_pressure_rms": 0.4005951453253192,
+      "native_fluid_pressure_mean_removed": 7.528784666890176
+    },
+    {
+      "sample": 212,
+      "centered_coarse_pressure_rms": 0.044725754273777604,
+      "native_fluid_pressure_mean_removed": -0.30203939299692817
+    },
+    {
+      "sample": 213,
+      "centered_coarse_pressure_rms": 0.3187271218640031,
+      "native_fluid_pressure_mean_removed": 5.6989176315892385
+    },
+    {
+      "sample": 214,
+      "centered_coarse_pressure_rms": 0.03790924775215566,
+      "native_fluid_pressure_mean_removed": -0.011307217484060631
+    },
+    {
+      "sample": 215,
+      "centered_coarse_pressure_rms": 0.23163392771159372,
+      "native_fluid_pressure_mean_removed": 3.705822773328398
+    },
+    {
+      "sample": 216,
+      "centered_coarse_pressure_rms": 0.03353375049016678,
+      "native_fluid_pressure_mean_removed": 0.2797403459132932
+    },
+    {
+      "sample": 217,
+      "centered_coarse_pressure_rms": 0.1796377359717446,
+      "native_fluid_pressure_mean_removed": 2.4707349708848185
+    },
+    {
+      "sample": 218,
+      "centered_coarse_pressure_rms": 0.028485122243852034,
+      "native_fluid_pressure_mean_removed": 0.5618819063462697
+    },
+    {
+      "sample": 219,
+      "centered_coarse_pressure_rms": 0.13084366879384526,
+      "native_fluid_pressure_mean_removed": 1.255877621062014
+    },
+    {
+      "sample": 220,
+      "centered_coarse_pressure_rms": 0.07645411978880387,
+      "native_fluid_pressure_mean_removed": 8.624345741584566
+    },
+    {
+      "sample": 221,
+      "centered_coarse_pressure_rms": 0.6886405137740157,
+      "native_fluid_pressure_mean_removed": 65.92523676624101
+    },
+    {
+      "sample": 222,
+      "centered_coarse_pressure_rms": 0.040950499901613494,
+      "native_fluid_pressure_mean_removed": 4.428279575937564
+    },
+    {
+      "sample": 223,
+      "centered_coarse_pressure_rms": 0.25840285715660705,
+      "native_fluid_pressure_mean_removed": 26.644011121042343
+    },
+    {
+      "sample": 224,
+      "centered_coarse_pressure_rms": 0.03858236914196581,
+      "native_fluid_pressure_mean_removed": 4.119141309116659
+    },
+    {
+      "sample": 225,
+      "centered_coarse_pressure_rms": 0.2319849728472107,
+      "native_fluid_pressure_mean_removed": 24.17124235514606
+    },
+    {
+      "sample": 226,
+      "centered_coarse_pressure_rms": 0.03608886894133156,
+      "native_fluid_pressure_mean_removed": 3.7704968327773565
+    },
+    {
+      "sample": 227,
+      "centered_coarse_pressure_rms": 0.20313385435691142,
+      "native_fluid_pressure_mean_removed": 21.44465245542641
+    },
+    {
+      "sample": 228,
+      "centered_coarse_pressure_rms": 0.026724791729964118,
+      "native_fluid_pressure_mean_removed": 2.0023100422830864
+    },
+    {
+      "sample": 229,
+      "centered_coarse_pressure_rms": 0.11617986411300393,
+      "native_fluid_pressure_mean_removed": 12.903559135064837
+    },
+    {
+      "sample": 230,
+      "centered_coarse_pressure_rms": 0.05332009734115885,
+      "native_fluid_pressure_mean_removed": 4.411296930780004
+    },
+    {
+      "sample": 231,
+      "centered_coarse_pressure_rms": 0.4354348616363408,
+      "native_fluid_pressure_mean_removed": 54.7102814251524
+    },
+    {
+      "sample": 232,
+      "centered_coarse_pressure_rms": 0.04444938498996658,
+      "native_fluid_pressure_mean_removed": 2.563445591898636
+    },
+    {
+      "sample": 233,
+      "centered_coarse_pressure_rms": 0.32428587473034187,
+      "native_fluid_pressure_mean_removed": 41.07412972042168
+    },
+    {
+      "sample": 234,
+      "centered_coarse_pressure_rms": 0.033033098133192926,
+      "native_fluid_pressure_mean_removed": 0.982359040670112
+    },
+    {
+      "sample": 235,
+      "centered_coarse_pressure_rms": 0.17940542772469842,
+      "native_fluid_pressure_mean_removed": 23.017717008180227
+    },
+    {
+      "sample": 236,
+      "centered_coarse_pressure_rms": 0.03226560846185833,
+      "native_fluid_pressure_mean_removed": 0.9493719215406332
+    },
+    {
+      "sample": 237,
+      "centered_coarse_pressure_rms": 0.17162756678642135,
+      "native_fluid_pressure_mean_removed": 22.02314459589223
+    },
+    {
+      "sample": 238,
+      "centered_coarse_pressure_rms": 0.02934638029475777,
+      "native_fluid_pressure_mean_removed": 0.8219684459211871
+    },
+    {
+      "sample": 239,
+      "centered_coarse_pressure_rms": 0.1413941314336824,
+      "native_fluid_pressure_mean_removed": 18.09436191351031
+    },
+    {
+      "sample": 240,
+      "centered_coarse_pressure_rms": 0.0640298741203241,
+      "native_fluid_pressure_mean_removed": -2.7390179828159407
+    },
+    {
+      "sample": 241,
+      "centered_coarse_pressure_rms": 0.5384614054507075,
+      "native_fluid_pressure_mean_removed": -16.297303382176537
+    },
+    {
+      "sample": 242,
+      "centered_coarse_pressure_rms": 0.047105664960224156,
+      "native_fluid_pressure_mean_removed": -3.346510476534564
+    },
+    {
+      "sample": 243,
+      "centered_coarse_pressure_rms": 0.3374358788885575,
+      "native_fluid_pressure_mean_removed": -9.688659266180734
+    },
+    {
+      "sample": 244,
+      "centered_coarse_pressure_rms": 0.04149585066863008,
+      "native_fluid_pressure_mean_removed": -3.3741904951821757
+    },
+    {
+      "sample": 245,
+      "centered_coarse_pressure_rms": 0.2579313332256488,
+      "native_fluid_pressure_mean_removed": -7.083390688059268
+    },
+    {
+      "sample": 246,
+      "centered_coarse_pressure_rms": 0.0313523971898832,
+      "native_fluid_pressure_mean_removed": -3.0231037837451837
+    },
+    {
+      "sample": 247,
+      "centered_coarse_pressure_rms": 0.14695317186624,
+      "native_fluid_pressure_mean_removed": -3.587525775657834
+    },
+    {
+      "sample": 248,
+      "centered_coarse_pressure_rms": 0.027197839703364566,
+      "native_fluid_pressure_mean_removed": -2.552940627389261
+    },
+    {
+      "sample": 249,
+      "centered_coarse_pressure_rms": 0.11446549474226415,
+      "native_fluid_pressure_mean_removed": -2.759342018606345
+    },
+    {
+      "sample": 250,
+      "centered_coarse_pressure_rms": 0.047538678117068904,
+      "native_fluid_pressure_mean_removed": 0.04400711802868549
+    },
+    {
+      "sample": 251,
+      "centered_coarse_pressure_rms": 0.3233137496497249,
+      "native_fluid_pressure_mean_removed": 5.169150850223565
+    },
+    {
+      "sample": 252,
+      "centered_coarse_pressure_rms": 0.0415315984242171,
+      "native_fluid_pressure_mean_removed": -0.13601443658531606
+    },
+    {
+      "sample": 253,
+      "centered_coarse_pressure_rms": 0.2498847552095809,
+      "native_fluid_pressure_mean_removed": 4.090025583667519
+    },
+    {
+      "sample": 254,
+      "centered_coarse_pressure_rms": 0.038590410865321924,
+      "native_fluid_pressure_mean_removed": -0.16428143578686125
+    },
+    {
+      "sample": 255,
+      "centered_coarse_pressure_rms": 0.2173795187783743,
+      "native_fluid_pressure_mean_removed": 3.5986158917220026
+    },
+    {
+      "sample": 256,
+      "centered_coarse_pressure_rms": 0.034508029876889994,
+      "native_fluid_pressure_mean_removed": -0.12983380529352975
+    },
+    {
+      "sample": 257,
+      "centered_coarse_pressure_rms": 0.1731404686131192,
+      "native_fluid_pressure_mean_removed": 2.90573415114021
+    },
+    {
+      "sample": 258,
+      "centered_coarse_pressure_rms": 0.027091036125041185,
+      "native_fluid_pressure_mean_removed": 0.04689429270268556
+    },
+    {
+      "sample": 259,
+      "centered_coarse_pressure_rms": 0.1100539305962058,
+      "native_fluid_pressure_mean_removed": 1.8142447411369909
+    },
+    {
+      "sample": 260,
+      "centered_coarse_pressure_rms": 0.11937334257536991,
+      "native_fluid_pressure_mean_removed": 6.354427675005086
+    },
+    {
+      "sample": 261,
+      "centered_coarse_pressure_rms": 1.228690510044485,
+      "native_fluid_pressure_mean_removed": 141.49993741982195
+    },
+    {
+      "sample": 262,
+      "centered_coarse_pressure_rms": 0.04198420238654026,
+      "native_fluid_pressure_mean_removed": -2.2877790922454686
+    },
+    {
+      "sample": 263,
+      "centered_coarse_pressure_rms": 0.3054790772070048,
+      "native_fluid_pressure_mean_removed": 30.03864346425646
+    },
+    {
+      "sample": 264,
+      "centered_coarse_pressure_rms": 0.03345896012887741,
+      "native_fluid_pressure_mean_removed": -1.0366712611469602
+    },
+    {
+      "sample": 265,
+      "centered_coarse_pressure_rms": 0.19687832290722024,
+      "native_fluid_pressure_mean_removed": 16.481088777611124
+    },
+    {
+      "sample": 266,
+      "centered_coarse_pressure_rms": 0.032034886971903986,
+      "native_fluid_pressure_mean_removed": -0.7714507421930022
+    },
+    {
+      "sample": 267,
+      "centered_coarse_pressure_rms": 0.1795536375813676,
+      "native_fluid_pressure_mean_removed": 14.266885790214426
+    },
+    {
+      "sample": 268,
+      "centered_coarse_pressure_rms": 0.029515386598805694,
+      "native_fluid_pressure_mean_removed": -0.33795934760449053
+    },
+    {
+      "sample": 269,
+      "centered_coarse_pressure_rms": 0.15282042435897755,
+      "native_fluid_pressure_mean_removed": 10.801827534076546
+    },
+    {
+      "sample": 270,
+      "centered_coarse_pressure_rms": 0.048229108375914334,
+      "native_fluid_pressure_mean_removed": 1.757000170325254
+    },
+    {
+      "sample": 271,
+      "centered_coarse_pressure_rms": 0.3858240718797967,
+      "native_fluid_pressure_mean_removed": 28.37147173285702
+    },
+    {
+      "sample": 272,
+      "centered_coarse_pressure_rms": 0.04154361076864287,
+      "native_fluid_pressure_mean_removed": 1.246789900929522
+    },
+    {
+      "sample": 273,
+      "centered_coarse_pressure_rms": 0.2994922480127241,
+      "native_fluid_pressure_mean_removed": 21.786087318602313
+    },
+    {
+      "sample": 274,
+      "centered_coarse_pressure_rms": 0.03757990459245292,
+      "native_fluid_pressure_mean_removed": 0.8693267486993512
+    },
+    {
+      "sample": 275,
+      "centered_coarse_pressure_rms": 0.2449678818175361,
+      "native_fluid_pressure_mean_removed": 17.592664196828196
+    },
+    {
+      "sample": 276,
+      "centered_coarse_pressure_rms": 0.034776423291200106,
+      "native_fluid_pressure_mean_removed": 0.5357230374632779
+    },
+    {
+      "sample": 277,
+      "centered_coarse_pressure_rms": 0.21102622634505327,
+      "native_fluid_pressure_mean_removed": 14.958406993191819
+    },
+    {
+      "sample": 278,
+      "centered_coarse_pressure_rms": 0.02876871590240527,
+      "native_fluid_pressure_mean_removed": -0.22547403168958097
+    },
+    {
+      "sample": 279,
+      "centered_coarse_pressure_rms": 0.1429121773133778,
+      "native_fluid_pressure_mean_removed": 9.566025879441524
+    },
+    {
+      "sample": 280,
+      "centered_coarse_pressure_rms": 0.07506592886361386,
+      "native_fluid_pressure_mean_removed": 2.642159782202328
+    },
+    {
+      "sample": 281,
+      "centered_coarse_pressure_rms": 0.669020187761623,
+      "native_fluid_pressure_mean_removed": 36.55126955414822
+    },
+    {
+      "sample": 282,
+      "centered_coarse_pressure_rms": 0.04327914991345866,
+      "native_fluid_pressure_mean_removed": 0.23252750308528053
+    },
+    {
+      "sample": 283,
+      "centered_coarse_pressure_rms": 0.300469123543041,
+      "native_fluid_pressure_mean_removed": 16.120995347631982
+    },
+    {
+      "sample": 284,
+      "centered_coarse_pressure_rms": 0.03742696146560556,
+      "native_fluid_pressure_mean_removed": -0.11497343247567736
+    },
+    {
+      "sample": 285,
+      "centered_coarse_pressure_rms": 0.2291796748745375,
+      "native_fluid_pressure_mean_removed": 12.121805706401927
+    },
+    {
+      "sample": 286,
+      "centered_coarse_pressure_rms": 0.03398709825856696,
+      "native_fluid_pressure_mean_removed": -0.3927850596234635
+    },
+    {
+      "sample": 287,
+      "centered_coarse_pressure_rms": 0.18567271979069785,
+      "native_fluid_pressure_mean_removed": 9.645389837413713
+    },
+    {
+      "sample": 288,
+      "centered_coarse_pressure_rms": 0.027419301119451678,
+      "native_fluid_pressure_mean_removed": -0.9738303859003653
+    },
+    {
+      "sample": 289,
+      "centered_coarse_pressure_rms": 0.12333973067214987,
+      "native_fluid_pressure_mean_removed": 5.947482681025067
+    },
+    {
+      "sample": 290,
+      "centered_coarse_pressure_rms": 0.08345764094475917,
+      "native_fluid_pressure_mean_removed": 10.628802166716975
+    },
+    {
+      "sample": 291,
+      "centered_coarse_pressure_rms": 0.7582192553598459,
+      "native_fluid_pressure_mean_removed": 67.64815098293558
+    },
+    {
+      "sample": 292,
+      "centered_coarse_pressure_rms": 0.05350855252520045,
+      "native_fluid_pressure_mean_removed": 6.233683044389228
+    },
+    {
+      "sample": 293,
+      "centered_coarse_pressure_rms": 0.45068719371419935,
+      "native_fluid_pressure_mean_removed": 42.71795371625709
+    },
+    {
+      "sample": 294,
+      "centered_coarse_pressure_rms": 0.04513281422878661,
+      "native_fluid_pressure_mean_removed": 4.7246733373920735
+    },
+    {
+      "sample": 295,
+      "centered_coarse_pressure_rms": 0.3390010469355013,
+      "native_fluid_pressure_mean_removed": 33.58160955004154
+    },
+    {
+      "sample": 296,
+      "centered_coarse_pressure_rms": 0.030132538534166066,
+      "native_fluid_pressure_mean_removed": 1.6814350168595071
+    },
+    {
+      "sample": 297,
+      "centered_coarse_pressure_rms": 0.1613250411939372,
+      "native_fluid_pressure_mean_removed": 18.550099317106277
+    },
+    {
+      "sample": 298,
+      "centered_coarse_pressure_rms": 0.02778733362841091,
+      "native_fluid_pressure_mean_removed": 1.2207724205769976
+    },
+    {
+      "sample": 299,
+      "centered_coarse_pressure_rms": 0.13754792330557372,
+      "native_fluid_pressure_mean_removed": 16.35986063472689
+    },
+    {
+      "sample": 300,
+      "centered_coarse_pressure_rms": 0.05692184499714077,
+      "native_fluid_pressure_mean_removed": -11.444379872746667
+    },
+    {
+      "sample": 301,
+      "centered_coarse_pressure_rms": 0.4560822070207305,
+      "native_fluid_pressure_mean_removed": -73.82188871805283
+    },
+    {
+      "sample": 302,
+      "centered_coarse_pressure_rms": 0.04816803017582632,
+      "native_fluid_pressure_mean_removed": -9.906574261377504
+    },
+    {
+      "sample": 303,
+      "centered_coarse_pressure_rms": 0.3338181568095238,
+      "native_fluid_pressure_mean_removed": -55.07466114711073
+    },
+    {
+      "sample": 304,
+      "centered_coarse_pressure_rms": 0.03882132855954579,
+      "native_fluid_pressure_mean_removed": -7.556351057504529
+    },
+    {
+      "sample": 305,
+      "centered_coarse_pressure_rms": 0.22211126660167396,
+      "native_fluid_pressure_mean_removed": -37.78894925186026
+    },
+    {
+      "sample": 306,
+      "centered_coarse_pressure_rms": 0.030669317332361543,
+      "native_fluid_pressure_mean_removed": -4.469781041114793
+    },
+    {
+      "sample": 307,
+      "centered_coarse_pressure_rms": 0.14845890933613348,
+      "native_fluid_pressure_mean_removed": -26.184825668172863
+    },
+    {
+      "sample": 308,
+      "centered_coarse_pressure_rms": 0.028270057250404202,
+      "native_fluid_pressure_mean_removed": -3.4230020446248757
+    },
+    {
+      "sample": 309,
+      "centered_coarse_pressure_rms": 0.13106564024454317,
+      "native_fluid_pressure_mean_removed": -23.40031349964742
+    },
+    {
+      "sample": 310,
+      "centered_coarse_pressure_rms": 0.06473679899980808,
+      "native_fluid_pressure_mean_removed": 1.8667108141950315
+    },
+    {
+      "sample": 311,
+      "centered_coarse_pressure_rms": 0.578361207803058,
+      "native_fluid_pressure_mean_removed": 47.196303550420794
+    },
+    {
+      "sample": 312,
+      "centered_coarse_pressure_rms": 0.05756755012790694,
+      "native_fluid_pressure_mean_removed": 1.1225922116721867
+    },
+    {
+      "sample": 313,
+      "centered_coarse_pressure_rms": 0.48212101925500706,
+      "native_fluid_pressure_mean_removed": 38.803409746796326
+    },
+    {
+      "sample": 314,
+      "centered_coarse_pressure_rms": 0.03789178789182357,
+      "native_fluid_pressure_mean_removed": -1.0038106090496406
+    },
+    {
+      "sample": 315,
+      "centered_coarse_pressure_rms": 0.23721979970198623,
+      "native_fluid_pressure_mean_removed": 17.408479760971016
+    },
+    {
+      "sample": 316,
+      "centered_coarse_pressure_rms": 0.03245681764498037,
+      "native_fluid_pressure_mean_removed": -1.1377128295541605
+    },
+    {
+      "sample": 317,
+      "centered_coarse_pressure_rms": 0.17453891096634405,
+      "native_fluid_pressure_mean_removed": 11.897555716237585
+    },
+    {
+      "sample": 318,
+      "centered_coarse_pressure_rms": 0.029119648392263373,
+      "native_fluid_pressure_mean_removed": -0.8890808982411256
+    },
+    {
+      "sample": 319,
+      "centered_coarse_pressure_rms": 0.14030683929990417,
+      "native_fluid_pressure_mean_removed": 8.86278413761524
+    },
+    {
+      "sample": 320,
+      "centered_coarse_pressure_rms": 0.08087794173141276,
+      "native_fluid_pressure_mean_removed": -4.099599790652414
+    },
+    {
+      "sample": 321,
+      "centered_coarse_pressure_rms": 0.7300084779361915,
+      "native_fluid_pressure_mean_removed": 10.654090630370629
+    },
+    {
+      "sample": 322,
+      "centered_coarse_pressure_rms": 0.057707621564694875,
+      "native_fluid_pressure_mean_removed": -4.777213668634754
+    },
+    {
+      "sample": 323,
+      "centered_coarse_pressure_rms": 0.4869505246415133,
+      "native_fluid_pressure_mean_removed": 5.323419275255046
+    },
+    {
+      "sample": 324,
+      "centered_coarse_pressure_rms": 0.043547542012332546,
+      "native_fluid_pressure_mean_removed": -4.386773191869698
+    },
+    {
+      "sample": 325,
+      "centered_coarse_pressure_rms": 0.30035641924792694,
+      "native_fluid_pressure_mean_removed": 1.1945126752140445
+    },
+    {
+      "sample": 326,
+      "centered_coarse_pressure_rms": 0.031788980759770845,
+      "native_fluid_pressure_mean_removed": -2.927242711891978
+    },
+    {
+      "sample": 327,
+      "centered_coarse_pressure_rms": 0.16229775677432254,
+      "native_fluid_pressure_mean_removed": -1.953046777258768
+    },
+    {
+      "sample": 328,
+      "centered_coarse_pressure_rms": 0.027917265657221073,
+      "native_fluid_pressure_mean_removed": -2.3557695373840426
+    },
+    {
+      "sample": 329,
+      "centered_coarse_pressure_rms": 0.12747224624930464,
+      "native_fluid_pressure_mean_removed": -2.8014209056228014
+    },
+    {
+      "sample": 330,
+      "centered_coarse_pressure_rms": 0.0641426522382623,
+      "native_fluid_pressure_mean_removed": -2.6532599379842483
+    },
+    {
+      "sample": 331,
+      "centered_coarse_pressure_rms": 0.568998740921786,
+      "native_fluid_pressure_mean_removed": -39.37485432083119
+    },
+    {
+      "sample": 332,
+      "centered_coarse_pressure_rms": 0.03631272090009811,
+      "native_fluid_pressure_mean_removed": -1.262501019797414
+    },
+    {
+      "sample": 333,
+      "centered_coarse_pressure_rms": 0.22710051129053307,
+      "native_fluid_pressure_mean_removed": -14.611132911864003
+    },
+    {
+      "sample": 334,
+      "centered_coarse_pressure_rms": 0.032630422385263945,
+      "native_fluid_pressure_mean_removed": -1.0957327631553193
+    },
+    {
+      "sample": 335,
+      "centered_coarse_pressure_rms": 0.18318506549015512,
+      "native_fluid_pressure_mean_removed": -11.388188088597632
+    },
+    {
+      "sample": 336,
+      "centered_coarse_pressure_rms": 0.03152928106475606,
+      "native_fluid_pressure_mean_removed": -1.032624381311999
+    },
+    {
+      "sample": 337,
+      "centered_coarse_pressure_rms": 0.1729860834688323,
+      "native_fluid_pressure_mean_removed": -10.636229780600335
+    },
+    {
+      "sample": 338,
+      "centered_coarse_pressure_rms": 0.026857125218034975,
+      "native_fluid_pressure_mean_removed": -0.6913601693890062
+    },
+    {
+      "sample": 339,
+      "centered_coarse_pressure_rms": 0.12643865315166697,
+      "native_fluid_pressure_mean_removed": -7.184739932051047
+    },
+    {
+      "sample": 340,
+      "centered_coarse_pressure_rms": 0.0631084645012116,
+      "native_fluid_pressure_mean_removed": 7.278273544573588
+    },
+    {
+      "sample": 341,
+      "centered_coarse_pressure_rms": 0.5308632891394692,
+      "native_fluid_pressure_mean_removed": 43.2198203615126
+    },
+    {
+      "sample": 342,
+      "centered_coarse_pressure_rms": 0.04157361329726482,
+      "native_fluid_pressure_mean_removed": 4.019793183955342
+    },
+    {
+      "sample": 343,
+      "centered_coarse_pressure_rms": 0.2800546142980038,
+      "native_fluid_pressure_mean_removed": 24.806515044851256
+    },
+    {
+      "sample": 344,
+      "centered_coarse_pressure_rms": 0.033466108693853976,
+      "native_fluid_pressure_mean_removed": 2.363638527740146
+    },
+    {
+      "sample": 345,
+      "centered_coarse_pressure_rms": 0.1823448230088401,
+      "native_fluid_pressure_mean_removed": 17.49600115339819
+    },
+    {
+      "sample": 346,
+      "centered_coarse_pressure_rms": 0.0307576987360799,
+      "native_fluid_pressure_mean_removed": 1.7635961515733236
+    },
+    {
+      "sample": 347,
+      "centered_coarse_pressure_rms": 0.15580177984548427,
+      "native_fluid_pressure_mean_removed": 15.45888972217764
+    },
+    {
+      "sample": 348,
+      "centered_coarse_pressure_rms": 0.026421202635337353,
+      "native_fluid_pressure_mean_removed": 0.8287509753201083
+    },
+    {
+      "sample": 349,
+      "centered_coarse_pressure_rms": 0.11695561333396273,
+      "native_fluid_pressure_mean_removed": 12.369425764975208
+    },
+    {
+      "sample": 350,
+      "centered_coarse_pressure_rms": 0.06827881004147986,
+      "native_fluid_pressure_mean_removed": 9.706107156815621
+    },
+    {
+      "sample": 351,
+      "centered_coarse_pressure_rms": 0.5918414238502113,
+      "native_fluid_pressure_mean_removed": 39.24379448603181
+    },
+    {
+      "sample": 352,
+      "centered_coarse_pressure_rms": 0.03901967095535763,
+      "native_fluid_pressure_mean_removed": 4.981129790193775
+    },
+    {
+      "sample": 353,
+      "centered_coarse_pressure_rms": 0.23782051681365013,
+      "native_fluid_pressure_mean_removed": 20.68800696933033
+    },
+    {
+      "sample": 354,
+      "centered_coarse_pressure_rms": 0.03454902584052203,
+      "native_fluid_pressure_mean_removed": 3.931080160466978
+    },
+    {
+      "sample": 355,
+      "centered_coarse_pressure_rms": 0.19179272307967166,
+      "native_fluid_pressure_mean_removed": 18.15192567666856
+    },
+    {
+      "sample": 356,
+      "centered_coarse_pressure_rms": 0.03166776920954517,
+      "native_fluid_pressure_mean_removed": 3.1779790252398015
+    },
+    {
+      "sample": 357,
+      "centered_coarse_pressure_rms": 0.16341760815544143,
+      "native_fluid_pressure_mean_removed": 16.53298906050473
+    },
+    {
+      "sample": 358,
+      "centered_coarse_pressure_rms": 0.028271519835499425,
+      "native_fluid_pressure_mean_removed": 2.167666744929735
+    },
+    {
+      "sample": 359,
+      "centered_coarse_pressure_rms": 0.1337364130472507,
+      "native_fluid_pressure_mean_removed": 14.75374991881463
+    },
+    {
+      "sample": 360,
+      "centered_coarse_pressure_rms": 0.06461701199769473,
+      "native_fluid_pressure_mean_removed": -10.770159617625017
+    },
+    {
+      "sample": 361,
+      "centered_coarse_pressure_rms": 0.5532260968711207,
+      "native_fluid_pressure_mean_removed": -100.68968833822575
+    },
+    {
+      "sample": 362,
+      "centered_coarse_pressure_rms": 0.04295569557525054,
+      "native_fluid_pressure_mean_removed": -7.215333952463009
+    },
+    {
+      "sample": 363,
+      "centered_coarse_pressure_rms": 0.27074866363140954,
+      "native_fluid_pressure_mean_removed": -48.31195508978971
+    },
+    {
+      "sample": 364,
+      "centered_coarse_pressure_rms": 0.03152637841842149,
+      "native_fluid_pressure_mean_removed": -4.3888293815810036
+    },
+    {
+      "sample": 365,
+      "centered_coarse_pressure_rms": 0.15295665081923746,
+      "native_fluid_pressure_mean_removed": -26.409152268008587
+    },
+    {
+      "sample": 366,
+      "centered_coarse_pressure_rms": 0.02922788770953777,
+      "native_fluid_pressure_mean_removed": -3.830271091183919
+    },
+    {
+      "sample": 367,
+      "centered_coarse_pressure_rms": 0.1332242028006546,
+      "native_fluid_pressure_mean_removed": -22.75801159984519
+    },
+    {
+      "sample": 368,
+      "centered_coarse_pressure_rms": 0.027454985255583268,
+      "native_fluid_pressure_mean_removed": -3.381091856198445
+    },
+    {
+      "sample": 369,
+      "centered_coarse_pressure_rms": 0.12056783834278682,
+      "native_fluid_pressure_mean_removed": -20.430815612520785
+    },
+    {
+      "sample": 370,
+      "centered_coarse_pressure_rms": 0.0898831155260067,
+      "native_fluid_pressure_mean_removed": -13.302381845423266
+    },
+    {
+      "sample": 371,
+      "centered_coarse_pressure_rms": 0.795606152576886,
+      "native_fluid_pressure_mean_removed": -70.8743918317291
+    },
+    {
+      "sample": 372,
+      "centered_coarse_pressure_rms": 0.05240696158208771,
+      "native_fluid_pressure_mean_removed": -7.8001567752195715
+    },
+    {
+      "sample": 373,
+      "centered_coarse_pressure_rms": 0.4001951718329884,
+      "native_fluid_pressure_mean_removed": -39.52655605991892
+    },
+    {
+      "sample": 374,
+      "centered_coarse_pressure_rms": 0.04799827955078875,
+      "native_fluid_pressure_mean_removed": -6.819551974526695
+    },
+    {
+      "sample": 375,
+      "centered_coarse_pressure_rms": 0.340424817097955,
+      "native_fluid_pressure_mean_removed": -34.75037298778037
+    },
+    {
+      "sample": 376,
+      "centered_coarse_pressure_rms": 0.03300481224390022,
+      "native_fluid_pressure_mean_removed": -2.3642835005610423
+    },
+    {
+      "sample": 377,
+      "centered_coarse_pressure_rms": 0.17910884162850407,
+      "native_fluid_pressure_mean_removed": -21.596118336775476
+    },
+    {
+      "sample": 378,
+      "centered_coarse_pressure_rms": 0.02713848217049547,
+      "native_fluid_pressure_mean_removed": -0.45966168019151576
+    },
+    {
+      "sample": 379,
+      "centered_coarse_pressure_rms": 0.12514741778717384,
+      "native_fluid_pressure_mean_removed": -16.854543816237083
+    },
+    {
+      "sample": 380,
+      "centered_coarse_pressure_rms": 0.09381434711483447,
+      "native_fluid_pressure_mean_removed": 5.146417273332463
+    },
+    {
+      "sample": 381,
+      "centered_coarse_pressure_rms": 0.8545684201087201,
+      "native_fluid_pressure_mean_removed": 34.52607163688463
+    },
+    {
+      "sample": 382,
+      "centered_coarse_pressure_rms": 0.03970238138774875,
+      "native_fluid_pressure_mean_removed": 2.128392822039003
+    },
+    {
+      "sample": 383,
+      "centered_coarse_pressure_rms": 0.2543959019043242,
+      "native_fluid_pressure_mean_removed": 11.411650683479554
+    },
+    {
+      "sample": 384,
+      "centered_coarse_pressure_rms": 0.030805036471736772,
+      "native_fluid_pressure_mean_removed": 0.9298421431826385
+    },
+    {
+      "sample": 385,
+      "centered_coarse_pressure_rms": 0.15546211230967522,
+      "native_fluid_pressure_mean_removed": 7.586265448408777
+    },
+    {
+      "sample": 386,
+      "centered_coarse_pressure_rms": 0.028454213931136615,
+      "native_fluid_pressure_mean_removed": 0.6543114937254131
+    },
+    {
+      "sample": 387,
+      "centered_coarse_pressure_rms": 0.1345241922918735,
+      "native_fluid_pressure_mean_removed": 6.770247247585737
+    },
+    {
+      "sample": 388,
+      "centered_coarse_pressure_rms": 0.027130499888307572,
+      "native_fluid_pressure_mean_removed": 0.5265775892013844
+    },
+    {
+      "sample": 389,
+      "centered_coarse_pressure_rms": 0.12364193138164545,
+      "native_fluid_pressure_mean_removed": 6.342969759974079
+    },
+    {
+      "sample": 390,
+      "centered_coarse_pressure_rms": 0.10358850211070579,
+      "native_fluid_pressure_mean_removed": 19.648476491755186
+    },
+    {
+      "sample": 391,
+      "centered_coarse_pressure_rms": 1.0091525187038188,
+      "native_fluid_pressure_mean_removed": 195.35111094821144
+    },
+    {
+      "sample": 392,
+      "centered_coarse_pressure_rms": 0.06160261619520547,
+      "native_fluid_pressure_mean_removed": 10.202095052725268
+    },
+    {
+      "sample": 393,
+      "centered_coarse_pressure_rms": 0.5282322365022643,
+      "native_fluid_pressure_mean_removed": 102.77217633300386
+    },
+    {
+      "sample": 394,
+      "centered_coarse_pressure_rms": 0.04354065799858888,
+      "native_fluid_pressure_mean_removed": 5.248451783500958
+    },
+    {
+      "sample": 395,
+      "centered_coarse_pressure_rms": 0.3133254671426025,
+      "native_fluid_pressure_mean_removed": 61.238140820967295
+    },
+    {
+      "sample": 396,
+      "centered_coarse_pressure_rms": 0.031392970949818,
+      "native_fluid_pressure_mean_removed": 1.8970738170328119
+    },
+    {
+      "sample": 397,
+      "centered_coarse_pressure_rms": 0.17471362138774754,
+      "native_fluid_pressure_mean_removed": 34.11373519388658
+    },
+    {
+      "sample": 398,
+      "centered_coarse_pressure_rms": 0.026985645960016954,
+      "native_fluid_pressure_mean_removed": 1.443909275756818
+    },
+    {
+      "sample": 399,
+      "centered_coarse_pressure_rms": 0.128647193966932,
+      "native_fluid_pressure_mean_removed": 24.848504900023013
+    },
+    {
+      "sample": 400,
+      "centered_coarse_pressure_rms": 0.09405408017459325,
+      "native_fluid_pressure_mean_removed": 1.6411550526517718
+    },
+    {
+      "sample": 401,
+      "centered_coarse_pressure_rms": 0.9176467925717461,
+      "native_fluid_pressure_mean_removed": 46.32081507023104
+    },
+    {
+      "sample": 402,
+      "centered_coarse_pressure_rms": 0.058252160170468775,
+      "native_fluid_pressure_mean_removed": -0.9707140988932991
+    },
+    {
+      "sample": 403,
+      "centered_coarse_pressure_rms": 0.479297301231071,
+      "native_fluid_pressure_mean_removed": 22.94024879839563
+    },
+    {
+      "sample": 404,
+      "centered_coarse_pressure_rms": 0.03724173493741969,
+      "native_fluid_pressure_mean_removed": -1.7851623405253003
+    },
+    {
+      "sample": 405,
+      "centered_coarse_pressure_rms": 0.22201096851846172,
+      "native_fluid_pressure_mean_removed": 9.087550496666264
+    },
+    {
+      "sample": 406,
+      "centered_coarse_pressure_rms": 0.035660545632883546,
+      "native_fluid_pressure_mean_removed": -1.7604068761216949
+    },
+    {
+      "sample": 407,
+      "centered_coarse_pressure_rms": 0.20222144593699554,
+      "native_fluid_pressure_mean_removed": 8.000147212233855
+    },
+    {
+      "sample": 408,
+      "centered_coarse_pressure_rms": 0.0271659659658111,
+      "native_fluid_pressure_mean_removed": -1.1371173367542011
+    },
+    {
+      "sample": 409,
+      "centered_coarse_pressure_rms": 0.11863327698055058,
+      "native_fluid_pressure_mean_removed": 3.2146104088486775
+    },
+    {
+      "sample": 410,
+      "centered_coarse_pressure_rms": 0.09940626895730341,
+      "native_fluid_pressure_mean_removed": -3.851323271260713
+    },
+    {
+      "sample": 411,
+      "centered_coarse_pressure_rms": 0.9269411769260453,
+      "native_fluid_pressure_mean_removed": -62.0898554708331
+    },
+    {
+      "sample": 412,
+      "centered_coarse_pressure_rms": 0.0455386995946915,
+      "native_fluid_pressure_mean_removed": -5.44061160383366
+    },
+    {
+      "sample": 413,
+      "centered_coarse_pressure_rms": 0.3096296774275244,
+      "native_fluid_pressure_mean_removed": -18.266668214694125
+    },
+    {
+      "sample": 414,
+      "centered_coarse_pressure_rms": 0.03582665472968246,
+      "native_fluid_pressure_mean_removed": -4.972046132227971
+    },
+    {
+      "sample": 415,
+      "centered_coarse_pressure_rms": 0.18705109654333552,
+      "native_fluid_pressure_mean_removed": -9.530474242005269
+    },
+    {
+      "sample": 416,
+      "centered_coarse_pressure_rms": 0.03222280513350021,
+      "native_fluid_pressure_mean_removed": -4.4286296274180375
+    },
+    {
+      "sample": 417,
+      "centered_coarse_pressure_rms": 0.15261012742565766,
+      "native_fluid_pressure_mean_removed": -7.121694663354447
+    },
+    {
+      "sample": 418,
+      "centered_coarse_pressure_rms": 0.03129524023883685,
+      "native_fluid_pressure_mean_removed": -4.283556000796943
+    },
+    {
+      "sample": 419,
+      "centered_coarse_pressure_rms": 0.1450862154806307,
+      "native_fluid_pressure_mean_removed": -6.6089163045768915
+    },
+    {
+      "sample": 420,
+      "centered_coarse_pressure_rms": 0.05430808005999255,
+      "native_fluid_pressure_mean_removed": -2.590078996885023
+    },
+    {
+      "sample": 421,
+      "centered_coarse_pressure_rms": 0.4192054002738103,
+      "native_fluid_pressure_mean_removed": -4.639913214244951
+    },
+    {
+      "sample": 422,
+      "centered_coarse_pressure_rms": 0.043247302526627125,
+      "native_fluid_pressure_mean_removed": -3.0678311760625245
+    },
+    {
+      "sample": 423,
+      "centered_coarse_pressure_rms": 0.284316624082018,
+      "native_fluid_pressure_mean_removed": -2.6803052184871294
+    },
+    {
+      "sample": 424,
+      "centered_coarse_pressure_rms": 0.03938694079718787,
+      "native_fluid_pressure_mean_removed": -3.0240758361792293
+    },
+    {
+      "sample": 425,
+      "centered_coarse_pressure_rms": 0.23454532217027632,
+      "native_fluid_pressure_mean_removed": -1.9937693094493005
+    },
+    {
+      "sample": 426,
+      "centered_coarse_pressure_rms": 0.03434388331378629,
+      "native_fluid_pressure_mean_removed": -2.784895001876154
+    },
+    {
+      "sample": 427,
+      "centered_coarse_pressure_rms": 0.18019628470154478,
+      "native_fluid_pressure_mean_removed": -1.311198078055849
+    },
+    {
+      "sample": 428,
+      "centered_coarse_pressure_rms": 0.02713067011635614,
+      "native_fluid_pressure_mean_removed": -2.1240875164964628
+    },
+    {
+      "sample": 429,
+      "centered_coarse_pressure_rms": 0.1160860273500046,
+      "native_fluid_pressure_mean_removed": -0.8353297079368194
+    },
+    {
+      "sample": 430,
+      "centered_coarse_pressure_rms": 0.09254304695563013,
+      "native_fluid_pressure_mean_removed": -6.156641521614759
+    },
+    {
+      "sample": 431,
+      "centered_coarse_pressure_rms": 0.8793876015087463,
+      "native_fluid_pressure_mean_removed": -55.44494803038624
+    },
+    {
+      "sample": 432,
+      "centered_coarse_pressure_rms": 0.03673108618048628,
+      "native_fluid_pressure_mean_removed": -0.9994508639420693
+    },
+    {
+      "sample": 433,
+      "centered_coarse_pressure_rms": 0.21778752438891433,
+      "native_fluid_pressure_mean_removed": -14.58545002400594
+    },
+    {
+      "sample": 434,
+      "centered_coarse_pressure_rms": 0.03415217505332548,
+      "native_fluid_pressure_mean_removed": -0.6774995057444984
+    },
+    {
+      "sample": 435,
+      "centered_coarse_pressure_rms": 0.18797338761590948,
+      "native_fluid_pressure_mean_removed": -12.671842383194809
+    },
+    {
+      "sample": 436,
+      "centered_coarse_pressure_rms": 0.02938549414051048,
+      "native_fluid_pressure_mean_removed": -0.19417873485299944
+    },
+    {
+      "sample": 437,
+      "centered_coarse_pressure_rms": 0.13918466241973473,
+      "native_fluid_pressure_mean_removed": -9.455902339663043
+    },
+    {
+      "sample": 438,
+      "centered_coarse_pressure_rms": 0.026680762775648393,
+      "native_fluid_pressure_mean_removed": -0.08845833687882587
+    },
+    {
+      "sample": 439,
+      "centered_coarse_pressure_rms": 0.11694726342355685,
+      "native_fluid_pressure_mean_removed": -7.926220019827696
+    },
+    {
+      "sample": 440,
+      "centered_coarse_pressure_rms": 0.10336883067124668,
+      "native_fluid_pressure_mean_removed": 1.786279862781771
+    },
+    {
+      "sample": 441,
+      "centered_coarse_pressure_rms": 0.9357918206332018,
+      "native_fluid_pressure_mean_removed": -0.5214030496295093
+    },
+    {
+      "sample": 442,
+      "centered_coarse_pressure_rms": 0.047626314961379174,
+      "native_fluid_pressure_mean_removed": 1.306373168323716
+    },
+    {
+      "sample": 443,
+      "centered_coarse_pressure_rms": 0.3340063848409945,
+      "native_fluid_pressure_mean_removed": 1.1954297328724837
+    },
+    {
+      "sample": 444,
+      "centered_coarse_pressure_rms": 0.04544767434521268,
+      "native_fluid_pressure_mean_removed": 1.226535364747025
+    },
+    {
+      "sample": 445,
+      "centered_coarse_pressure_rms": 0.3140185003475003,
+      "native_fluid_pressure_mean_removed": 1.2561895937185845
+    },
+    {
+      "sample": 446,
+      "centered_coarse_pressure_rms": 0.03160559831537871,
+      "native_fluid_pressure_mean_removed": 0.300058510849576
+    },
+    {
+      "sample": 447,
+      "centered_coarse_pressure_rms": 0.1555706769150222,
+      "native_fluid_pressure_mean_removed": 1.721041505758534
+    },
+    {
+      "sample": 448,
+      "centered_coarse_pressure_rms": 0.02779638070760176,
+      "native_fluid_pressure_mean_removed": 0.17897406991629763
+    },
+    {
+      "sample": 449,
+      "centered_coarse_pressure_rms": 0.12227156692160698,
+      "native_fluid_pressure_mean_removed": 1.7814611596415102
+    },
+    {
+      "sample": 450,
+      "centered_coarse_pressure_rms": 0.0603207836160548,
+      "native_fluid_pressure_mean_removed": 0.39677698971358466
+    },
+    {
+      "sample": 451,
+      "centered_coarse_pressure_rms": 0.5062186809693566,
+      "native_fluid_pressure_mean_removed": 51.60021466556296
+    },
+    {
+      "sample": 452,
+      "centered_coarse_pressure_rms": 0.04441224147015816,
+      "native_fluid_pressure_mean_removed": -0.34714548366815035
+    },
+    {
+      "sample": 453,
+      "centered_coarse_pressure_rms": 0.3128267978820823,
+      "native_fluid_pressure_mean_removed": 29.33296193764664
+    },
+    {
+      "sample": 454,
+      "centered_coarse_pressure_rms": 0.032115782320075795,
+      "native_fluid_pressure_mean_removed": -0.1572190774541984
+    },
+    {
+      "sample": 455,
+      "centered_coarse_pressure_rms": 0.16267778364029564,
+      "native_fluid_pressure_mean_removed": 11.85416964949048
+    },
+    {
+      "sample": 456,
+      "centered_coarse_pressure_rms": 0.0292432522101951,
+      "native_fluid_pressure_mean_removed": -0.049435408241130116
+    },
+    {
+      "sample": 457,
+      "centered_coarse_pressure_rms": 0.13525798973794378,
+      "native_fluid_pressure_mean_removed": 8.627945941600672
+    },
+    {
+      "sample": 458,
+      "centered_coarse_pressure_rms": 0.026505811415230042,
+      "native_fluid_pressure_mean_removed": 0.07259677625611538
+    },
+    {
+      "sample": 459,
+      "centered_coarse_pressure_rms": 0.11293804876409408,
+      "native_fluid_pressure_mean_removed": 6.00649306662361
+    },
+    {
+      "sample": 460,
+      "centered_coarse_pressure_rms": 0.06466021518170839,
+      "native_fluid_pressure_mean_removed": 8.86856432644294
+    },
+    {
+      "sample": 461,
+      "centered_coarse_pressure_rms": 0.5317426719921331,
+      "native_fluid_pressure_mean_removed": 27.743291780105775
+    },
+    {
+      "sample": 462,
+      "centered_coarse_pressure_rms": 0.041788859295407633,
+      "native_fluid_pressure_mean_removed": 5.12316129773297
+    },
+    {
+      "sample": 463,
+      "centered_coarse_pressure_rms": 0.2623029638920289,
+      "native_fluid_pressure_mean_removed": 18.651030189883485
+    },
+    {
+      "sample": 464,
+      "centered_coarse_pressure_rms": 0.033015446271721864,
+      "native_fluid_pressure_mean_removed": 3.179770495969481
+    },
+    {
+      "sample": 465,
+      "centered_coarse_pressure_rms": 0.17098123551678562,
+      "native_fluid_pressure_mean_removed": 15.29648717165125
+    },
+    {
+      "sample": 466,
+      "centered_coarse_pressure_rms": 0.030693316334492488,
+      "native_fluid_pressure_mean_removed": 2.5355816569998675
+    },
+    {
+      "sample": 467,
+      "centered_coarse_pressure_rms": 0.14921433070940368,
+      "native_fluid_pressure_mean_removed": 14.401109808495331
+    },
+    {
+      "sample": 468,
+      "centered_coarse_pressure_rms": 0.026535546805705305,
+      "native_fluid_pressure_mean_removed": 1.2570408934559352
+    },
+    {
+      "sample": 469,
+      "centered_coarse_pressure_rms": 0.11444627754835157,
+      "native_fluid_pressure_mean_removed": 12.753964818836264
+    },
+    {
+      "sample": 470,
+      "centered_coarse_pressure_rms": 0.08038695709613779,
+      "native_fluid_pressure_mean_removed": 0.6853311329500268
+    },
+    {
+      "sample": 471,
+      "centered_coarse_pressure_rms": 0.7477625964815712,
+      "native_fluid_pressure_mean_removed": 43.29665459169425
+    },
+    {
+      "sample": 472,
+      "centered_coarse_pressure_rms": 0.04908882509848498,
+      "native_fluid_pressure_mean_removed": -1.1995627069125236
+    },
+    {
+      "sample": 473,
+      "centered_coarse_pressure_rms": 0.3741602342012208,
+      "native_fluid_pressure_mean_removed": 19.982348047894117
+    },
+    {
+      "sample": 474,
+      "centered_coarse_pressure_rms": 0.03937342126461087,
+      "native_fluid_pressure_mean_removed": -1.2921853274810937
+    },
+    {
+      "sample": 475,
+      "centered_coarse_pressure_rms": 0.2443684338104736,
+      "native_fluid_pressure_mean_removed": 11.74211886685643
+    },
+    {
+      "sample": 476,
+      "centered_coarse_pressure_rms": 0.029712126879230173,
+      "native_fluid_pressure_mean_removed": -0.7066300668089892
+    },
+    {
+      "sample": 477,
+      "centered_coarse_pressure_rms": 0.13859187969186104,
+      "native_fluid_pressure_mean_removed": 4.775662322054528
+    },
+    {
+      "sample": 478,
+      "centered_coarse_pressure_rms": 0.02804698274064261,
+      "native_fluid_pressure_mean_removed": -0.5391309766860316
+    },
+    {
+      "sample": 479,
+      "centered_coarse_pressure_rms": 0.12485020991871505,
+      "native_fluid_pressure_mean_removed": 3.830760209198445
+    },
+    {
+      "sample": 480,
+      "centered_coarse_pressure_rms": 0.07426202350056285,
+      "native_fluid_pressure_mean_removed": 8.768412021236552
+    },
+    {
+      "sample": 481,
+      "centered_coarse_pressure_rms": 0.6782897030552111,
+      "native_fluid_pressure_mean_removed": 68.44983422264312
+    },
+    {
+      "sample": 482,
+      "centered_coarse_pressure_rms": 0.03741992349914995,
+      "native_fluid_pressure_mean_removed": 2.486023386715254
+    },
+    {
+      "sample": 483,
+      "centered_coarse_pressure_rms": 0.22425716063777132,
+      "native_fluid_pressure_mean_removed": 24.725377635950625
+    },
+    {
+      "sample": 484,
+      "centered_coarse_pressure_rms": 0.031795972406326554,
+      "native_fluid_pressure_mean_removed": 1.2863138439428716
+    },
+    {
+      "sample": 485,
+      "centered_coarse_pressure_rms": 0.16110196604215385,
+      "native_fluid_pressure_mean_removed": 18.422070514238218
+    },
+    {
+      "sample": 486,
+      "centered_coarse_pressure_rms": 0.028335514234764953,
+      "native_fluid_pressure_mean_removed": 0.672760013693466
+    },
+    {
+      "sample": 487,
+      "centered_coarse_pressure_rms": 0.12942691063767509,
+      "native_fluid_pressure_mean_removed": 15.141454647652646
+    },
+    {
+      "sample": 488,
+      "centered_coarse_pressure_rms": 0.0276268239214937,
+      "native_fluid_pressure_mean_removed": 0.5719659791579421
+    },
+    {
+      "sample": 489,
+      "centered_coarse_pressure_rms": 0.12288172347082658,
+      "native_fluid_pressure_mean_removed": 14.444183266936454
+    },
+    {
+      "sample": 490,
+      "centered_coarse_pressure_rms": 0.07826458374892027,
+      "native_fluid_pressure_mean_removed": 5.749600361635733
+    },
+    {
+      "sample": 491,
+      "centered_coarse_pressure_rms": 0.6921282552428493,
+      "native_fluid_pressure_mean_removed": 19.757240681181163
+    },
+    {
+      "sample": 492,
+      "centered_coarse_pressure_rms": 0.03840210247980907,
+      "native_fluid_pressure_mean_removed": 2.4484363517486183
+    },
+    {
+      "sample": 493,
+      "centered_coarse_pressure_rms": 0.22368317622005512,
+      "native_fluid_pressure_mean_removed": 9.2362067061508
+    },
+    {
+      "sample": 494,
+      "centered_coarse_pressure_rms": 0.03137675473309288,
+      "native_fluid_pressure_mean_removed": 1.4027297359463342
+    },
+    {
+      "sample": 495,
+      "centered_coarse_pressure_rms": 0.15254253589447475,
+      "native_fluid_pressure_mean_removed": 7.667753062262547
+    },
+    {
+      "sample": 496,
+      "centered_coarse_pressure_rms": 0.02894924733556217,
+      "native_fluid_pressure_mean_removed": 1.0873216014418998
+    },
+    {
+      "sample": 497,
+      "centered_coarse_pressure_rms": 0.13155067382006522,
+      "native_fluid_pressure_mean_removed": 7.193143927702078
+    },
+    {
+      "sample": 498,
+      "centered_coarse_pressure_rms": 0.027652914064419748,
+      "native_fluid_pressure_mean_removed": 0.9319945597126363
+    },
+    {
+      "sample": 499,
+      "centered_coarse_pressure_rms": 0.12200016963030236,
+      "native_fluid_pressure_mean_removed": 6.970692484264508
+    },
+    {
+      "sample": 500,
+      "centered_coarse_pressure_rms": 0.06800080645524603,
+      "native_fluid_pressure_mean_removed": -0.8848575957058485
+    },
+    {
+      "sample": 501,
+      "centered_coarse_pressure_rms": 0.5665235282482259,
+      "native_fluid_pressure_mean_removed": -1.196722301245785
+    },
+    {
+      "sample": 502,
+      "centered_coarse_pressure_rms": 0.04335565605890489,
+      "native_fluid_pressure_mean_removed": -0.48636429938633485
+    },
+    {
+      "sample": 503,
+      "centered_coarse_pressure_rms": 0.2690086295818579,
+      "native_fluid_pressure_mean_removed": -0.8435684346867309
+    },
+    {
+      "sample": 504,
+      "centered_coarse_pressure_rms": 0.034759003094986446,
+      "native_fluid_pressure_mean_removed": -0.13141674314874746
+    },
+    {
+      "sample": 505,
+      "centered_coarse_pressure_rms": 0.17532294458824207,
+      "native_fluid_pressure_mean_removed": -0.7772281042957373
+    },
+    {
+      "sample": 506,
+      "centered_coarse_pressure_rms": 0.032608011391484996,
+      "native_fluid_pressure_mean_removed": -0.0659396913467468
+    },
+    {
+      "sample": 507,
+      "centered_coarse_pressure_rms": 0.15361802809598354,
+      "native_fluid_pressure_mean_removed": -0.775283346085325
+    },
+    {
+      "sample": 508,
+      "centered_coarse_pressure_rms": 0.027011145251088137,
+      "native_fluid_pressure_mean_removed": 0.016819767162987397
+    },
+    {
+      "sample": 509,
+      "centered_coarse_pressure_rms": 0.10813732745127491,
+      "native_fluid_pressure_mean_removed": -0.8124887526787221
+    },
+    {
+      "sample": 510,
+      "centered_coarse_pressure_rms": 0.09476754970464167,
+      "native_fluid_pressure_mean_removed": -0.8755012922845474
+    },
+    {
+      "sample": 511,
+      "centered_coarse_pressure_rms": 0.9078274583370168,
+      "native_fluid_pressure_mean_removed": -2.6269764291660143
+    },
+    {
+      "sample": 512,
+      "centered_coarse_pressure_rms": 0.039641827503659924,
+      "native_fluid_pressure_mean_removed": -0.7917509981827034
+    },
+    {
+      "sample": 513,
+      "centered_coarse_pressure_rms": 0.22998541085540503,
+      "native_fluid_pressure_mean_removed": -1.0730357231935301
+    },
+    {
+      "sample": 514,
+      "centered_coarse_pressure_rms": 0.03453040174385151,
+      "native_fluid_pressure_mean_removed": -0.5254011061455326
+    },
+    {
+      "sample": 515,
+      "centered_coarse_pressure_rms": 0.17546821760350526,
+      "native_fluid_pressure_mean_removed": -0.9587654100437246
+    },
+    {
+      "sample": 516,
+      "centered_coarse_pressure_rms": 0.03333994058104222,
+      "native_fluid_pressure_mean_removed": -0.4517123630657311
+    },
+    {
+      "sample": 517,
+      "centered_coarse_pressure_rms": 0.1637916598647601,
+      "native_fluid_pressure_mean_removed": -0.9367155685129069
+    },
+    {
+      "sample": 518,
+      "centered_coarse_pressure_rms": 0.02566614674639508,
+      "native_fluid_pressure_mean_removed": -0.05958268361666367
+    },
+    {
+      "sample": 519,
+      "centered_coarse_pressure_rms": 0.09957196829307109,
+      "native_fluid_pressure_mean_removed": -0.8722877675052987
+    },
+    {
+      "sample": 520,
+      "centered_coarse_pressure_rms": 0.05653751648677588,
+      "native_fluid_pressure_mean_removed": -1.0803253122504821
+    },
+    {
+      "sample": 521,
+      "centered_coarse_pressure_rms": 0.43397866848961003,
+      "native_fluid_pressure_mean_removed": -2.3525669202961375
+    },
+    {
+      "sample": 522,
+      "centered_coarse_pressure_rms": 0.037724764785463855,
+      "native_fluid_pressure_mean_removed": -0.6486668248865335
+    },
+    {
+      "sample": 523,
+      "centered_coarse_pressure_rms": 0.20548157322707536,
+      "native_fluid_pressure_mean_removed": -1.6396485622449204
+    },
+    {
+      "sample": 524,
+      "centered_coarse_pressure_rms": 0.032336085128223016,
+      "native_fluid_pressure_mean_removed": -0.337244710805112
+    },
+    {
+      "sample": 525,
+      "centered_coarse_pressure_rms": 0.15389761928090673,
+      "native_fluid_pressure_mean_removed": -1.4703340181202973
+    },
+    {
+      "sample": 526,
+      "centered_coarse_pressure_rms": 0.030574861179761152,
+      "native_fluid_pressure_mean_removed": -0.23450419759662502
+    },
+    {
+      "sample": 527,
+      "centered_coarse_pressure_rms": 0.1391447869112281,
+      "native_fluid_pressure_mean_removed": -1.420572028440604
+    },
+    {
+      "sample": 528,
+      "centered_coarse_pressure_rms": 0.027985866499891494,
+      "native_fluid_pressure_mean_removed": -0.10717371610311693
+    },
+    {
+      "sample": 529,
+      "centered_coarse_pressure_rms": 0.11745270327482273,
+      "native_fluid_pressure_mean_removed": -1.3457815817062009
+    },
+    {
+      "sample": 530,
+      "centered_coarse_pressure_rms": 0.0558910548275671,
+      "native_fluid_pressure_mean_removed": -2.1729983470833947
+    },
+    {
+      "sample": 531,
+      "centered_coarse_pressure_rms": 0.4180963245738012,
+      "native_fluid_pressure_mean_removed": -13.67964979396877
+    },
+    {
+      "sample": 532,
+      "centered_coarse_pressure_rms": 0.044654407683589144,
+      "native_fluid_pressure_mean_removed": -1.5770809979753357
+    },
+    {
+      "sample": 533,
+      "centered_coarse_pressure_rms": 0.28046944456226924,
+      "native_fluid_pressure_mean_removed": -9.900810068399482
+    },
+    {
+      "sample": 534,
+      "centered_coarse_pressure_rms": 0.03574058957500973,
+      "native_fluid_pressure_mean_removed": -0.8966713146081831
+    },
+    {
+      "sample": 535,
+      "centered_coarse_pressure_rms": 0.18766477811124835,
+      "native_fluid_pressure_mean_removed": -7.222018247530934
+    },
+    {
+      "sample": 536,
+      "centered_coarse_pressure_rms": 0.030193148156248677,
+      "native_fluid_pressure_mean_removed": -0.4071846061096138
+    },
+    {
+      "sample": 537,
+      "centered_coarse_pressure_rms": 0.13522839750826166,
+      "native_fluid_pressure_mean_removed": -5.546325410267676
+    },
+    {
+      "sample": 538,
+      "centered_coarse_pressure_rms": 0.028082632808983383,
+      "native_fluid_pressure_mean_removed": -0.2569242018364095
+    },
+    {
+      "sample": 539,
+      "centered_coarse_pressure_rms": 0.11750159211006501,
+      "native_fluid_pressure_mean_removed": -4.914531411953938
+    },
+    {
+      "sample": 540,
+      "centered_coarse_pressure_rms": 0.04625305202093663,
+      "native_fluid_pressure_mean_removed": -0.6340795842637369
+    },
+    {
+      "sample": 541,
+      "centered_coarse_pressure_rms": 0.30416843734286425,
+      "native_fluid_pressure_mean_removed": 1.7951442338970907
+    },
+    {
+      "sample": 542,
+      "centered_coarse_pressure_rms": 0.041824158499132735,
+      "native_fluid_pressure_mean_removed": -0.589157665737018
+    },
+    {
+      "sample": 543,
+      "centered_coarse_pressure_rms": 0.24772212991912868,
+      "native_fluid_pressure_mean_removed": 1.3589131828756262
+    },
+    {
+      "sample": 544,
+      "centered_coarse_pressure_rms": 0.036814688957973546,
+      "native_fluid_pressure_mean_removed": -0.4469877314264277
+    },
+    {
+      "sample": 545,
+      "centered_coarse_pressure_rms": 0.1965531651214559,
+      "native_fluid_pressure_mean_removed": 0.9524677314865357
+    },
+    {
+      "sample": 546,
+      "centered_coarse_pressure_rms": 0.032012348528395275,
+      "native_fluid_pressure_mean_removed": -0.24012441379323715
+    },
+    {
+      "sample": 547,
+      "centered_coarse_pressure_rms": 0.15123178171474802,
+      "native_fluid_pressure_mean_removed": 0.5699350029285198
+    },
+    {
+      "sample": 548,
+      "centered_coarse_pressure_rms": 0.028503380725188515,
+      "native_fluid_pressure_mean_removed": -0.10161979722940927
+    },
+    {
+      "sample": 549,
+      "centered_coarse_pressure_rms": 0.11983090212507982,
+      "native_fluid_pressure_mean_removed": 0.27321968032328214
+    },
+    {
+      "sample": 550,
+      "centered_coarse_pressure_rms": 0.05206478816350321,
+      "native_fluid_pressure_mean_removed": -0.6624820629564865
+    },
+    {
+      "sample": 551,
+      "centered_coarse_pressure_rms": 0.3792602150106707,
+      "native_fluid_pressure_mean_removed": 1.00263544085563
+    },
+    {
+      "sample": 552,
+      "centered_coarse_pressure_rms": 0.03920625217958924,
+      "native_fluid_pressure_mean_removed": -0.5540597383640938
+    },
+    {
+      "sample": 553,
+      "centered_coarse_pressure_rms": 0.2242649819838341,
+      "native_fluid_pressure_mean_removed": 0.44705725187125533
+    },
+    {
+      "sample": 554,
+      "centered_coarse_pressure_rms": 0.0345827837997287,
+      "native_fluid_pressure_mean_removed": -0.3497424267485179
+    },
+    {
+      "sample": 555,
+      "centered_coarse_pressure_rms": 0.17526681559684346,
+      "native_fluid_pressure_mean_removed": 0.25579073789513324
+    },
+    {
+      "sample": 556,
+      "centered_coarse_pressure_rms": 0.02897591417234767,
+      "native_fluid_pressure_mean_removed": -0.08642953180625186
+    },
+    {
+      "sample": 557,
+      "centered_coarse_pressure_rms": 0.1254245325223151,
+      "native_fluid_pressure_mean_removed": 0.021800474514136345
+    },
+    {
+      "sample": 558,
+      "centered_coarse_pressure_rms": 0.02802779997259168,
+      "native_fluid_pressure_mean_removed": -0.05403065184187635
+    },
+    {
+      "sample": 559,
+      "centered_coarse_pressure_rms": 0.1171735412662214,
+      "native_fluid_pressure_mean_removed": -0.026064817563481817
+    },
+    {
+      "sample": 560,
+      "centered_coarse_pressure_rms": 0.08391794839351865,
+      "native_fluid_pressure_mean_removed": -0.3403552498455534
+    },
+    {
+      "sample": 561,
+      "centered_coarse_pressure_rms": 0.7544804547888116,
+      "native_fluid_pressure_mean_removed": 1.3030950219623616
+    },
+    {
+      "sample": 562,
+      "centered_coarse_pressure_rms": 0.03465330505054024,
+      "native_fluid_pressure_mean_removed": -0.14530506288221418
+    },
+    {
+      "sample": 563,
+      "centered_coarse_pressure_rms": 0.1752454159409291,
+      "native_fluid_pressure_mean_removed": 0.031850414116497784
+    },
+    {
+      "sample": 564,
+      "centered_coarse_pressure_rms": 0.032530228536485795,
+      "native_fluid_pressure_mean_removed": -0.08652431059486518
+    },
+    {
+      "sample": 565,
+      "centered_coarse_pressure_rms": 0.15592615090553621,
+      "native_fluid_pressure_mean_removed": -0.02488615041861444
+    },
+    {
+      "sample": 566,
+      "centered_coarse_pressure_rms": 0.028674181976465745,
+      "native_fluid_pressure_mean_removed": -0.004947321171274516
+    },
+    {
+      "sample": 567,
+      "centered_coarse_pressure_rms": 0.12120524514162466,
+      "native_fluid_pressure_mean_removed": -0.14808537087318535
+    },
+    {
+      "sample": 568,
+      "centered_coarse_pressure_rms": 0.026232818767684886,
+      "native_fluid_pressure_mean_removed": 0.018832692701889326
+    },
+    {
+      "sample": 569,
+      "centered_coarse_pressure_rms": 0.102213672794231,
+      "native_fluid_pressure_mean_removed": -0.23576590610327547
+    },
+    {
+      "sample": 570,
+      "centered_coarse_pressure_rms": 0.06716970551746376,
+      "native_fluid_pressure_mean_removed": 1.2692631138853645
+    },
+    {
+      "sample": 571,
+      "centered_coarse_pressure_rms": 0.5344203505045771,
+      "native_fluid_pressure_mean_removed": -4.900352664029318
+    },
+    {
+      "sample": 572,
+      "centered_coarse_pressure_rms": 0.03574678455065433,
+      "native_fluid_pressure_mean_removed": 0.19115099719363848
+    },
+    {
+      "sample": 573,
+      "centered_coarse_pressure_rms": 0.18221119837014405,
+      "native_fluid_pressure_mean_removed": -0.3022576923679282
+    },
+    {
+      "sample": 574,
+      "centered_coarse_pressure_rms": 0.03356508144419204,
+      "native_fluid_pressure_mean_removed": 0.06401409985422457
+    },
+    {
+      "sample": 575,
+      "centered_coarse_pressure_rms": 0.16134524051024463,
+      "native_fluid_pressure_mean_removed": 0.003791835575804407
+    },
+    {
+      "sample": 576,
+      "centered_coarse_pressure_rms": 0.03026925139264439,
+      "native_fluid_pressure_mean_removed": -0.07173262259523246
+    },
+    {
+      "sample": 577,
+      "centered_coarse_pressure_rms": 0.13208633520352858,
+      "native_fluid_pressure_mean_removed": 0.4475293941093566
+    },
+    {
+      "sample": 578,
+      "centered_coarse_pressure_rms": 0.0266169589216556,
+      "native_fluid_pressure_mean_removed": -0.1328239512371154
+    },
+    {
+      "sample": 579,
+      "centered_coarse_pressure_rms": 0.10429201256196102,
+      "native_fluid_pressure_mean_removed": 0.8748947663446037
+    },
+    {
+      "sample": 580,
+      "centered_coarse_pressure_rms": 0.05741085436025526,
+      "native_fluid_pressure_mean_removed": 0.7063120165729186
+    },
+    {
+      "sample": 581,
+      "centered_coarse_pressure_rms": 0.4301456950100026,
+      "native_fluid_pressure_mean_removed": 4.921927283703504
+    },
+    {
+      "sample": 582,
+      "centered_coarse_pressure_rms": 0.04102253362851833,
+      "native_fluid_pressure_mean_removed": 0.19894198047141579
+    },
+    {
+      "sample": 583,
+      "centered_coarse_pressure_rms": 0.2461995017637064,
+      "native_fluid_pressure_mean_removed": 3.1092892108508203
+    },
+    {
+      "sample": 584,
+      "centered_coarse_pressure_rms": 0.0365605736176509,
+      "native_fluid_pressure_mean_removed": 0.06378210427211917
+    },
+    {
+      "sample": 585,
+      "centered_coarse_pressure_rms": 0.19529115084015825,
+      "native_fluid_pressure_mean_removed": 2.5778808463185903
+    },
+    {
+      "sample": 586,
+      "centered_coarse_pressure_rms": 0.028776508697098756,
+      "native_fluid_pressure_mean_removed": -0.08299578911363982
+    },
+    {
+      "sample": 587,
+      "centered_coarse_pressure_rms": 0.12312429756762752,
+      "native_fluid_pressure_mean_removed": 1.7518465122886868
+    },
+    {
+      "sample": 588,
+      "centered_coarse_pressure_rms": 0.026412529712800413,
+      "native_fluid_pressure_mean_removed": -0.09670418986895797
+    },
+    {
+      "sample": 589,
+      "centered_coarse_pressure_rms": 0.10423497726858533,
+      "native_fluid_pressure_mean_removed": 1.5049442549535146
+    },
+    {
+      "sample": 590,
+      "centered_coarse_pressure_rms": 0.07543111470295881,
+      "native_fluid_pressure_mean_removed": 1.490919050469023
+    },
+    {
+      "sample": 591,
+      "centered_coarse_pressure_rms": 0.6601017011146733,
+      "native_fluid_pressure_mean_removed": 7.098379092504713
+    },
+    {
+      "sample": 592,
+      "centered_coarse_pressure_rms": 0.03933237881752623,
+      "native_fluid_pressure_mean_removed": 0.05446613521326717
+    },
+    {
+      "sample": 593,
+      "centered_coarse_pressure_rms": 0.2282507080074654,
+      "native_fluid_pressure_mean_removed": 3.6140902580586185
+    },
+    {
+      "sample": 594,
+      "centered_coarse_pressure_rms": 0.03776243007382272,
+      "native_fluid_pressure_mean_removed": 0.027899461405653116
+    },
+    {
+      "sample": 595,
+      "centered_coarse_pressure_rms": 0.21313883537347994,
+      "native_fluid_pressure_mean_removed": 3.477670049452853
+    },
+    {
+      "sample": 596,
+      "centered_coarse_pressure_rms": 0.03260901598486635,
+      "native_fluid_pressure_mean_removed": 0.016049030692456855
+    },
+    {
+      "sample": 597,
+      "centered_coarse_pressure_rms": 0.15843301398209553,
+      "native_fluid_pressure_mean_removed": 2.9357279500898574
+    },
+    {
+      "sample": 598,
+      "centered_coarse_pressure_rms": 0.026924698684539256,
+      "native_fluid_pressure_mean_removed": 0.08161771629654839
+    },
+    {
+      "sample": 599,
+      "centered_coarse_pressure_rms": 0.11040957388123228,
+      "native_fluid_pressure_mean_removed": 2.298028385010712
+    },
+    {
+      "sample": 600,
+      "centered_coarse_pressure_rms": 0.05006565569215222,
+      "native_fluid_pressure_mean_removed": -1.969511122767706
+    },
+    {
+      "sample": 601,
+      "centered_coarse_pressure_rms": 0.3524789926517445,
+      "native_fluid_pressure_mean_removed": -6.9206946518237205
+    },
+    {
+      "sample": 602,
+      "centered_coarse_pressure_rms": 0.04354324042676047,
+      "native_fluid_pressure_mean_removed": -1.4174443076444687
+    },
+    {
+      "sample": 603,
+      "centered_coarse_pressure_rms": 0.2809553685573724,
+      "native_fluid_pressure_mean_removed": -6.015318157658255
+    },
+    {
+      "sample": 604,
+      "centered_coarse_pressure_rms": 0.03681536437024114,
+      "native_fluid_pressure_mean_removed": -0.706617719729356
+    },
+    {
+      "sample": 605,
+      "centered_coarse_pressure_rms": 0.20504387528777462,
+      "native_fluid_pressure_mean_removed": -5.042104703983674
+    },
+    {
+      "sample": 606,
+      "centered_coarse_pressure_rms": 0.032436246490969885,
+      "native_fluid_pressure_mean_removed": -0.28197148774063435
+    },
+    {
+      "sample": 607,
+      "centered_coarse_pressure_rms": 0.15990307136995163,
+      "native_fluid_pressure_mean_removed": -4.443689475290534
+    },
+    {
+      "sample": 608,
+      "centered_coarse_pressure_rms": 0.027639295561929296,
+      "native_fluid_pressure_mean_removed": 0.018079069110561015
+    },
+    {
+      "sample": 609,
+      "centered_coarse_pressure_rms": 0.11779726112638803,
+      "native_fluid_pressure_mean_removed": -3.8389666582422
+    },
+    {
+      "sample": 610,
+      "centered_coarse_pressure_rms": 0.06961201289348458,
+      "native_fluid_pressure_mean_removed": -2.0282819643777565
+    },
+    {
+      "sample": 611,
+      "centered_coarse_pressure_rms": 0.5911763590560801,
+      "native_fluid_pressure_mean_removed": -4.514152433933244
+    },
+    {
+      "sample": 612,
+      "centered_coarse_pressure_rms": 0.03868035978804847,
+      "native_fluid_pressure_mean_removed": -1.084371116241011
+    },
+    {
+      "sample": 613,
+      "centered_coarse_pressure_rms": 0.2227997630535121,
+      "native_fluid_pressure_mean_removed": -3.186796332219262
+    },
+    {
+      "sample": 614,
+      "centered_coarse_pressure_rms": 0.03632807134724152,
+      "native_fluid_pressure_mean_removed": -0.934134117751204
+    },
+    {
+      "sample": 615,
+      "centered_coarse_pressure_rms": 0.20030202589908128,
+      "native_fluid_pressure_mean_removed": -3.088902432807157
+    },
+    {
+      "sample": 616,
+      "centered_coarse_pressure_rms": 0.03387347288886019,
+      "native_fluid_pressure_mean_removed": -0.7509554421509972
+    },
+    {
+      "sample": 617,
+      "centered_coarse_pressure_rms": 0.1757833333742989,
+      "native_fluid_pressure_mean_removed": -2.9729040497646926
+    },
+    {
+      "sample": 618,
+      "centered_coarse_pressure_rms": 0.025639409837931608,
+      "native_fluid_pressure_mean_removed": -0.12373501394740588
+    },
+    {
+      "sample": 619,
+      "centered_coarse_pressure_rms": 0.10250910151700318,
+      "native_fluid_pressure_mean_removed": -2.477809650261975
+    },
+    {
+      "sample": 620,
+      "centered_coarse_pressure_rms": 0.05048970279841973,
+      "native_fluid_pressure_mean_removed": -1.3800407413033176
+    },
+    {
+      "sample": 621,
+      "centered_coarse_pressure_rms": 0.3628363961734299,
+      "native_fluid_pressure_mean_removed": -1.9658635694973887
+    },
+    {
+      "sample": 622,
+      "centered_coarse_pressure_rms": 0.04278320223312975,
+      "native_fluid_pressure_mean_removed": -1.0031667773887571
+    },
+    {
+      "sample": 623,
+      "centered_coarse_pressure_rms": 0.27078816409329715,
+      "native_fluid_pressure_mean_removed": -1.8812752317232677
+    },
+    {
+      "sample": 624,
+      "centered_coarse_pressure_rms": 0.03165026897505431,
+      "native_fluid_pressure_mean_removed": -0.19703942519420087
+    },
+    {
+      "sample": 625,
+      "centered_coarse_pressure_rms": 0.15152258219306236,
+      "native_fluid_pressure_mean_removed": -1.7905312314281059
+    },
+    {
+      "sample": 626,
+      "centered_coarse_pressure_rms": 0.030907808301313382,
+      "native_fluid_pressure_mean_removed": -0.15044202888765462
+    },
+    {
+      "sample": 627,
+      "centered_coarse_pressure_rms": 0.14517482592181352,
+      "native_fluid_pressure_mean_removed": -1.7869928384181866
+    },
+    {
+      "sample": 628,
+      "centered_coarse_pressure_rms": 0.028135613352159115,
+      "native_fluid_pressure_mean_removed": -0.0070184170220205944
+    },
+    {
+      "sample": 629,
+      "centered_coarse_pressure_rms": 0.12061179622763522,
+      "native_fluid_pressure_mean_removed": -1.775251618962818
+    },
+    {
+      "sample": 630,
+      "centered_coarse_pressure_rms": 0.059518582402427224,
+      "native_fluid_pressure_mean_removed": 0.509968854285091
+    },
+    {
+      "sample": 631,
+      "centered_coarse_pressure_rms": 0.4647330316072321,
+      "native_fluid_pressure_mean_removed": 1.4330124743784523
+    },
+    {
+      "sample": 632,
+      "centered_coarse_pressure_rms": 0.04443335535534033,
+      "native_fluid_pressure_mean_removed": -0.12526333744656332
+    },
+    {
+      "sample": 633,
+      "centered_coarse_pressure_rms": 0.2920169565136771,
+      "native_fluid_pressure_mean_removed": 1.5050345166080072
+    },
+    {
+      "sample": 634,
+      "centered_coarse_pressure_rms": 0.038930097680176946,
+      "native_fluid_pressure_mean_removed": -0.2658488939838856
+    },
+    {
+      "sample": 635,
+      "centered_coarse_pressure_rms": 0.22386363965479272,
+      "native_fluid_pressure_mean_removed": 1.518225733968206
+    },
+    {
+      "sample": 636,
+      "centered_coarse_pressure_rms": 0.02923069305059072,
+      "native_fluid_pressure_mean_removed": -0.1126188603315079
+    },
+    {
+      "sample": 637,
+      "centered_coarse_pressure_rms": 0.12922527453210061,
+      "native_fluid_pressure_mean_removed": 1.429544832971231
+    },
+    {
+      "sample": 638,
+      "centered_coarse_pressure_rms": 0.025735254041325144,
+      "native_fluid_pressure_mean_removed": -0.002488836314990836
+    },
+    {
+      "sample": 639,
+      "centered_coarse_pressure_rms": 0.101794516231535,
+      "native_fluid_pressure_mean_removed": 1.2942956172163425
+    },
+    {
+      "sample": 640,
+      "centered_coarse_pressure_rms": 0.046218160528346194,
+      "native_fluid_pressure_mean_removed": 1.1570141966794334
+    },
+    {
+      "sample": 641,
+      "centered_coarse_pressure_rms": 0.31165947709391684,
+      "native_fluid_pressure_mean_removed": -7.6330682837721735
+    },
+    {
+      "sample": 642,
+      "centered_coarse_pressure_rms": 0.04014232658865018,
+      "native_fluid_pressure_mean_removed": 0.6654739530099346
+    },
+    {
+      "sample": 643,
+      "centered_coarse_pressure_rms": 0.24093374513779664,
+      "native_fluid_pressure_mean_removed": -5.16921576647632
+    },
+    {
+      "sample": 644,
+      "centered_coarse_pressure_rms": 0.03721823683023401,
+      "native_fluid_pressure_mean_removed": 0.3609228648342844
+    },
+    {
+      "sample": 645,
+      "centered_coarse_pressure_rms": 0.20963990705648164,
+      "native_fluid_pressure_mean_removed": -4.058166206070747
+    },
+    {
+      "sample": 646,
+      "centered_coarse_pressure_rms": 0.033303903268518995,
+      "native_fluid_pressure_mean_removed": -0.03566833409316185
+    },
+    {
+      "sample": 647,
+      "centered_coarse_pressure_rms": 0.1670781381207978,
+      "native_fluid_pressure_mean_removed": -2.511807833642161
+    },
+    {
+      "sample": 648,
+      "centered_coarse_pressure_rms": 0.026441865662689197,
+      "native_fluid_pressure_mean_removed": -0.3499860801148495
+    },
+    {
+      "sample": 649,
+      "centered_coarse_pressure_rms": 0.106515760299405,
+      "native_fluid_pressure_mean_removed": -0.19313855304242705
+    },
+    {
+      "sample": 650,
+      "centered_coarse_pressure_rms": 0.09745565472680053,
+      "native_fluid_pressure_mean_removed": 0.46053444595377013
+    },
+    {
+      "sample": 651,
+      "centered_coarse_pressure_rms": 0.9278506926400905,
+      "native_fluid_pressure_mean_removed": -19.259969600677735
+    },
+    {
+      "sample": 652,
+      "centered_coarse_pressure_rms": 0.03966984783086372,
+      "native_fluid_pressure_mean_removed": 0.24305490440334607
+    },
+    {
+      "sample": 653,
+      "centered_coarse_pressure_rms": 0.23488042400733164,
+      "native_fluid_pressure_mean_removed": -3.015187562091224
+    },
+    {
+      "sample": 654,
+      "centered_coarse_pressure_rms": 0.031970864244177576,
+      "native_fluid_pressure_mean_removed": -0.24394649078723407
+    },
+    {
+      "sample": 655,
+      "centered_coarse_pressure_rms": 0.15421655241228419,
+      "native_fluid_pressure_mean_removed": -1.003078021822434
+    },
+    {
+      "sample": 656,
+      "centered_coarse_pressure_rms": 0.03065388033901534,
+      "native_fluid_pressure_mean_removed": -0.2913087543573326
+    },
+    {
+      "sample": 657,
+      "centered_coarse_pressure_rms": 0.14144268262891938,
+      "native_fluid_pressure_mean_removed": -0.6748075964283525
+    },
+    {
+      "sample": 658,
+      "centered_coarse_pressure_rms": 0.028310006664873075,
+      "native_fluid_pressure_mean_removed": -0.3352627313260714
+    },
+    {
+      "sample": 659,
+      "centered_coarse_pressure_rms": 0.12181773134220149,
+      "native_fluid_pressure_mean_removed": -0.16587570932377205
+    },
+    {
+      "sample": 660,
+      "centered_coarse_pressure_rms": 0.04534704067788913,
+      "native_fluid_pressure_mean_removed": -0.41641404809934196
+    },
+    {
+      "sample": 661,
+      "centered_coarse_pressure_rms": 0.3058648047132572,
+      "native_fluid_pressure_mean_removed": 1.4512445280451087
+    },
+    {
+      "sample": 662,
+      "centered_coarse_pressure_rms": 0.03943707185253856,
+      "native_fluid_pressure_mean_removed": -0.46715151320123127
+    },
+    {
+      "sample": 663,
+      "centered_coarse_pressure_rms": 0.23804373468006287,
+      "native_fluid_pressure_mean_removed": 1.072837837474238
+    },
+    {
+      "sample": 664,
+      "centered_coarse_pressure_rms": 0.03565987971011201,
+      "native_fluid_pressure_mean_removed": -0.4341635384970432
+    },
+    {
+      "sample": 665,
+      "centered_coarse_pressure_rms": 0.19538190681180148,
+      "native_fluid_pressure_mean_removed": 0.8284758667800171
+    },
+    {
+      "sample": 666,
+      "centered_coarse_pressure_rms": 0.03293968672945425,
+      "native_fluid_pressure_mean_removed": -0.3718020926991314
+    },
+    {
+      "sample": 667,
+      "centered_coarse_pressure_rms": 0.16894593270158834,
+      "native_fluid_pressure_mean_removed": 0.6718280970793186
+    },
+    {
+      "sample": 668,
+      "centered_coarse_pressure_rms": 0.027328548887706652,
+      "native_fluid_pressure_mean_removed": -0.16825964029127036
+    },
+    {
+      "sample": 669,
+      "centered_coarse_pressure_rms": 0.11645157442657537,
+      "native_fluid_pressure_mean_removed": 0.33279719708984773
+    },
+    {
+      "sample": 670,
+      "centered_coarse_pressure_rms": 0.06775403323116835,
+      "native_fluid_pressure_mean_removed": 1.108270484794844
+    },
+    {
+      "sample": 671,
+      "centered_coarse_pressure_rms": 0.5686363022325795,
+      "native_fluid_pressure_mean_removed": 4.78061296922457
+    },
+    {
+      "sample": 672,
+      "centered_coarse_pressure_rms": 0.041048915025864746,
+      "native_fluid_pressure_mean_removed": 0.19948617974302546
+    },
+    {
+      "sample": 673,
+      "centered_coarse_pressure_rms": 0.25594715069142954,
+      "native_fluid_pressure_mean_removed": 3.0366309312745905
+    },
+    {
+      "sample": 674,
+      "centered_coarse_pressure_rms": 0.03530191039483456,
+      "native_fluid_pressure_mean_removed": 0.05197303743965368
+    },
+    {
+      "sample": 675,
+      "centered_coarse_pressure_rms": 0.1957332649490553,
+      "native_fluid_pressure_mean_removed": 2.6562366029850035
+    },
+    {
+      "sample": 676,
+      "centered_coarse_pressure_rms": 0.03185623974079063,
+      "native_fluid_pressure_mean_removed": -0.022969238261333954
+    },
+    {
+      "sample": 677,
+      "centered_coarse_pressure_rms": 0.15913926693149,
+      "native_fluid_pressure_mean_removed": 2.390844319751256
+    },
+    {
+      "sample": 678,
+      "centered_coarse_pressure_rms": 0.02576785680461404,
+      "native_fluid_pressure_mean_removed": -0.06097082769538331
+    },
+    {
+      "sample": 679,
+      "centered_coarse_pressure_rms": 0.10717525963941774,
+      "native_fluid_pressure_mean_removed": 1.8769370727430208
+    },
+    {
+      "sample": 680,
+      "centered_coarse_pressure_rms": 0.07361344874476511,
+      "native_fluid_pressure_mean_removed": -5.055776216795146
+    },
+    {
+      "sample": 681,
+      "centered_coarse_pressure_rms": 0.6284761948439744,
+      "native_fluid_pressure_mean_removed": -25.162531290244043
+    },
+    {
+      "sample": 682,
+      "centered_coarse_pressure_rms": 0.04998882089973367,
+      "native_fluid_pressure_mean_removed": -2.8710168575855732
+    },
+    {
+      "sample": 683,
+      "centered_coarse_pressure_rms": 0.37413978584614765,
+      "native_fluid_pressure_mean_removed": -16.505973599733778
+    },
+    {
+      "sample": 684,
+      "centered_coarse_pressure_rms": 0.04299149255055136,
+      "native_fluid_pressure_mean_removed": -1.9478247135953206
+    },
+    {
+      "sample": 685,
+      "centered_coarse_pressure_rms": 0.2819475379847673,
+      "native_fluid_pressure_mean_removed": -13.3566566732706
+    },
+    {
+      "sample": 686,
+      "centered_coarse_pressure_rms": 0.029013359307665076,
+      "native_fluid_pressure_mean_removed": -0.06219264842664363
+    },
+    {
+      "sample": 687,
+      "centered_coarse_pressure_rms": 0.1361290362048814,
+      "native_fluid_pressure_mean_removed": -8.164826536634203
+    },
+    {
+      "sample": 688,
+      "centered_coarse_pressure_rms": 0.02685739627869642,
+      "native_fluid_pressure_mean_removed": 0.08500238051159181
+    },
+    {
+      "sample": 689,
+      "centered_coarse_pressure_rms": 0.1168495115628645,
+      "native_fluid_pressure_mean_removed": -7.371589025550439
+    },
+    {
+      "sample": 690,
+      "centered_coarse_pressure_rms": 0.04919189519744723,
+      "native_fluid_pressure_mean_removed": 0.19456613992455496
+    },
+    {
+      "sample": 691,
+      "centered_coarse_pressure_rms": 0.3580273742894319,
+      "native_fluid_pressure_mean_removed": -0.5247984712495919
+    },
+    {
+      "sample": 692,
+      "centered_coarse_pressure_rms": 0.04180884555884556,
+      "native_fluid_pressure_mean_removed": -0.13450354309094475
+    },
+    {
+      "sample": 693,
+      "centered_coarse_pressure_rms": 0.26256622923976775,
+      "native_fluid_pressure_mean_removed": 0.2214030541732291
+    },
+    {
+      "sample": 694,
+      "centered_coarse_pressure_rms": 0.03372427722748997,
+      "native_fluid_pressure_mean_removed": -0.33877050945597065
+    },
+    {
+      "sample": 695,
+      "centered_coarse_pressure_rms": 0.17574316369529702,
+      "native_fluid_pressure_mean_removed": 0.8499704855581289
+    },
+    {
+      "sample": 696,
+      "centered_coarse_pressure_rms": 0.027500346384380578,
+      "native_fluid_pressure_mean_removed": -0.206768470526138
+    },
+    {
+      "sample": 697,
+      "centered_coarse_pressure_rms": 0.11903780114460094,
+      "native_fluid_pressure_mean_removed": 1.1341837840818385
+    },
+    {
+      "sample": 698,
+      "centered_coarse_pressure_rms": 0.02580682939332893,
+      "native_fluid_pressure_mean_removed": -0.13742573134797753
+    },
+    {
+      "sample": 699,
+      "centered_coarse_pressure_rms": 0.105770562161376,
+      "native_fluid_pressure_mean_removed": 1.1502508829421483
+    },
+    {
+      "sample": 700,
+      "centered_coarse_pressure_rms": 0.059216996383496034,
+      "native_fluid_pressure_mean_removed": 0.40625572759504164
+    },
+    {
+      "sample": 701,
+      "centered_coarse_pressure_rms": 0.48606255363487516,
+      "native_fluid_pressure_mean_removed": 8.845958516945013
+    },
+    {
+      "sample": 702,
+      "centered_coarse_pressure_rms": 0.053410081945675016,
+      "native_fluid_pressure_mean_removed": 0.14978159828737206
+    },
+    {
+      "sample": 703,
+      "centered_coarse_pressure_rms": 0.40543823807280344,
+      "native_fluid_pressure_mean_removed": 7.403160010136815
+    },
+    {
+      "sample": 704,
+      "centered_coarse_pressure_rms": 0.035997228924508254,
+      "native_fluid_pressure_mean_removed": -0.48205828998778877
+    },
+    {
+      "sample": 705,
+      "centered_coarse_pressure_rms": 0.2007398358752389,
+      "native_fluid_pressure_mean_removed": 3.721026842911689
+    },
+    {
+      "sample": 706,
+      "centered_coarse_pressure_rms": 0.030654187587438472,
+      "native_fluid_pressure_mean_removed": -0.4942226581305884
+    },
+    {
+      "sample": 707,
+      "centered_coarse_pressure_rms": 0.14869564500455826,
+      "native_fluid_pressure_mean_removed": 2.7476760113546868
+    },
+    {
+      "sample": 708,
+      "centered_coarse_pressure_rms": 0.02753663215125397,
+      "native_fluid_pressure_mean_removed": -0.4091098560623949
+    },
+    {
+      "sample": 709,
+      "centered_coarse_pressure_rms": 0.12046357085744705,
+      "native_fluid_pressure_mean_removed": 2.1792909717200457
+    },
+    {
+      "sample": 710,
+      "centered_coarse_pressure_rms": 0.07170789664975956,
+      "native_fluid_pressure_mean_removed": 2.8753652926989894
+    },
+    {
+      "sample": 711,
+      "centered_coarse_pressure_rms": 0.6184210627606385,
+      "native_fluid_pressure_mean_removed": 15.251918709109768
+    },
+    {
+      "sample": 712,
+      "centered_coarse_pressure_rms": 0.05288635214980446,
+      "native_fluid_pressure_mean_removed": 2.3593269540378587
+    },
+    {
+      "sample": 713,
+      "centered_coarse_pressure_rms": 0.41249179566013067,
+      "native_fluid_pressure_mean_removed": 10.835603017668502
+    },
+    {
+      "sample": 714,
+      "centered_coarse_pressure_rms": 0.04036333616057453,
+      "native_fluid_pressure_mean_removed": 1.7315224409713306
+    },
+    {
+      "sample": 715,
+      "centered_coarse_pressure_rms": 0.25465169989114084,
+      "native_fluid_pressure_mean_removed": 7.378757336013788
+    },
+    {
+      "sample": 716,
+      "centered_coarse_pressure_rms": 0.02903389122289237,
+      "native_fluid_pressure_mean_removed": 0.3301211967736787
+    },
+    {
+      "sample": 717,
+      "centered_coarse_pressure_rms": 0.13857659496876187,
+      "native_fluid_pressure_mean_removed": 4.664355804550943
+    },
+    {
+      "sample": 718,
+      "centered_coarse_pressure_rms": 0.025836621540738444,
+      "native_fluid_pressure_mean_removed": -0.03695187871901633
+    },
+    {
+      "sample": 719,
+      "centered_coarse_pressure_rms": 0.10967935993801199,
+      "native_fluid_pressure_mean_removed": 3.919009333356554
+    },
+    {
+      "sample": 720,
+      "centered_coarse_pressure_rms": 0.05866881021496793,
+      "native_fluid_pressure_mean_removed": -0.5548184461209138
+    },
+    {
+      "sample": 721,
+      "centered_coarse_pressure_rms": 0.4824781025683576,
+      "native_fluid_pressure_mean_removed": 16.866691274417438
+    },
+    {
+      "sample": 722,
+      "centered_coarse_pressure_rms": 0.03453473899415975,
+      "native_fluid_pressure_mean_removed": -0.9945546670662554
+    },
+    {
+      "sample": 723,
+      "centered_coarse_pressure_rms": 0.19290046107835207,
+      "native_fluid_pressure_mean_removed": 4.070290695536268
+    },
+    {
+      "sample": 724,
+      "centered_coarse_pressure_rms": 0.030895433958285326,
+      "native_fluid_pressure_mean_removed": -1.045233942943849
+    },
+    {
+      "sample": 725,
+      "centered_coarse_pressure_rms": 0.15605346412743748,
+      "native_fluid_pressure_mean_removed": 2.5438677170334243
+    },
+    {
+      "sample": 726,
+      "centered_coarse_pressure_rms": 0.029831573715738337,
+      "native_fluid_pressure_mean_removed": -1.030927996923103
+    },
+    {
+      "sample": 727,
+      "centered_coarse_pressure_rms": 0.1475326009482501,
+      "native_fluid_pressure_mean_removed": 2.202373025905926
+    },
+    {
+      "sample": 728,
+      "centered_coarse_pressure_rms": 0.02556673994803601,
+      "native_fluid_pressure_mean_removed": -0.7159029224565141
+    },
+    {
+      "sample": 729,
+      "centered_coarse_pressure_rms": 0.10894136468343635,
+      "native_fluid_pressure_mean_removed": 0.7521767943115574
+    },
+    {
+      "sample": 730,
+      "centered_coarse_pressure_rms": 0.05978494864308605,
+      "native_fluid_pressure_mean_removed": -3.3171395448156833
+    },
+    {
+      "sample": 731,
+      "centered_coarse_pressure_rms": 0.4789799671212467,
+      "native_fluid_pressure_mean_removed": -13.353560254986041
+    },
+    {
+      "sample": 732,
+      "centered_coarse_pressure_rms": 0.0400703788221609,
+      "native_fluid_pressure_mean_removed": -1.821677507511889
+    },
+    {
+      "sample": 733,
+      "centered_coarse_pressure_rms": 0.25357368872139735,
+      "native_fluid_pressure_mean_removed": -9.128783750517384
+    },
+    {
+      "sample": 734,
+      "centered_coarse_pressure_rms": 0.03211534906998011,
+      "native_fluid_pressure_mean_removed": -1.0044639331311727
+    },
+    {
+      "sample": 735,
+      "centered_coarse_pressure_rms": 0.1660062291066815,
+      "native_fluid_pressure_mean_removed": -7.279727036005566
+    },
+    {
+      "sample": 736,
+      "centered_coarse_pressure_rms": 0.029533719086397486,
+      "native_fluid_pressure_mean_removed": -0.6767529781667362
+    },
+    {
+      "sample": 737,
+      "centered_coarse_pressure_rms": 0.1422811413633587,
+      "native_fluid_pressure_mean_removed": -6.692621678313534
+    },
+    {
+      "sample": 738,
+      "centered_coarse_pressure_rms": 0.025633510577565397,
+      "native_fluid_pressure_mean_removed": -0.19856067628422747
+    },
+    {
+      "sample": 739,
+      "centered_coarse_pressure_rms": 0.10763963386217296,
+      "native_fluid_pressure_mean_removed": -5.6568201602625745
+    },
+    {
+      "sample": 740,
+      "centered_coarse_pressure_rms": 0.06117047577147756,
+      "native_fluid_pressure_mean_removed": -0.5473141494483303
+    },
+    {
+      "sample": 741,
+      "centered_coarse_pressure_rms": 0.5187192933133641,
+      "native_fluid_pressure_mean_removed": 6.129170627216055
+    },
+    {
+      "sample": 742,
+      "centered_coarse_pressure_rms": 0.03639302284014553,
+      "native_fluid_pressure_mean_removed": -0.7861133330918171
+    },
+    {
+      "sample": 743,
+      "centered_coarse_pressure_rms": 0.20722132425594283,
+      "native_fluid_pressure_mean_removed": 1.5732573039221496
+    },
+    {
+      "sample": 744,
+      "centered_coarse_pressure_rms": 0.032285708082613794,
+      "native_fluid_pressure_mean_removed": -0.6571448650954617
+    },
+    {
+      "sample": 745,
+      "centered_coarse_pressure_rms": 0.16694316044807936,
+      "native_fluid_pressure_mean_removed": 1.0052070441751288
+    },
+    {
+      "sample": 746,
+      "centered_coarse_pressure_rms": 0.02970670710334063,
+      "native_fluid_pressure_mean_removed": -0.5435862555663152
+    },
+    {
+      "sample": 747,
+      "centered_coarse_pressure_rms": 0.14221415295590192,
+      "native_fluid_pressure_mean_removed": 0.6604775739014026
+    },
+    {
+      "sample": 748,
+      "centered_coarse_pressure_rms": 0.02678931180213331,
+      "native_fluid_pressure_mean_removed": -0.383338217902479
+    },
+    {
+      "sample": 749,
+      "centered_coarse_pressure_rms": 0.11649996344655619,
+      "native_fluid_pressure_mean_removed": 0.3026879653079234
+    },
+    {
+      "sample": 750,
+      "centered_coarse_pressure_rms": 0.05928890380882974,
+      "native_fluid_pressure_mean_removed": -2.9936518336767106
+    },
+    {
+      "sample": 751,
+      "centered_coarse_pressure_rms": 0.4739232529617151,
+      "native_fluid_pressure_mean_removed": 4.811519723124856
+    },
+    {
+      "sample": 752,
+      "centered_coarse_pressure_rms": 0.040556831089010106,
+      "native_fluid_pressure_mean_removed": -3.535458428635826
+    },
+    {
+      "sample": 753,
+      "centered_coarse_pressure_rms": 0.2334206400805105,
+      "native_fluid_pressure_mean_removed": 2.182917075778823
+    },
+    {
+      "sample": 754,
+      "centered_coarse_pressure_rms": 0.03005355808255874,
+      "native_fluid_pressure_mean_removed": -0.8781700951502315
+    },
+    {
+      "sample": 755,
+      "centered_coarse_pressure_rms": 0.1335659357200094,
+      "native_fluid_pressure_mean_removed": 0.6477106910386894
+    },
+    {
+      "sample": 756,
+      "centered_coarse_pressure_rms": 0.02809245864174737,
+      "native_fluid_pressure_mean_removed": -0.44938937259517053
+    },
+    {
+      "sample": 757,
+      "centered_coarse_pressure_rms": 0.11691081506327815,
+      "native_fluid_pressure_mean_removed": 0.2337874289285696
+    },
+    {
+      "sample": 758,
+      "centered_coarse_pressure_rms": 0.026625467943679544,
+      "native_fluid_pressure_mean_removed": -0.2095107311020715
+    },
+    {
+      "sample": 759,
+      "centered_coarse_pressure_rms": 0.10624637780418479,
+      "native_fluid_pressure_mean_removed": -0.09621527180546695
+    },
+    {
+      "sample": 760,
+      "centered_coarse_pressure_rms": 0.08071893009175624,
+      "native_fluid_pressure_mean_removed": -1.4686671119501518
+    },
+    {
+      "sample": 761,
+      "centered_coarse_pressure_rms": 0.7101619959291308,
+      "native_fluid_pressure_mean_removed": 5.684982331498435
+    },
+    {
+      "sample": 762,
+      "centered_coarse_pressure_rms": 0.04989706351157556,
+      "native_fluid_pressure_mean_removed": -3.884498815285411
+    },
+    {
+      "sample": 763,
+      "centered_coarse_pressure_rms": 0.3563322106336996,
+      "native_fluid_pressure_mean_removed": 2.758583262525195
+    },
+    {
+      "sample": 764,
+      "centered_coarse_pressure_rms": 0.046366865072109964,
+      "native_fluid_pressure_mean_removed": -3.969957041940746
+    },
+    {
+      "sample": 765,
+      "centered_coarse_pressure_rms": 0.30290037070776243,
+      "native_fluid_pressure_mean_removed": 2.2905377514126384
+    },
+    {
+      "sample": 766,
+      "centered_coarse_pressure_rms": 0.033027604790190845,
+      "native_fluid_pressure_mean_removed": -1.66404079976702
+    },
+    {
+      "sample": 767,
+      "centered_coarse_pressure_rms": 0.15903866150217175,
+      "native_fluid_pressure_mean_removed": 0.7553566285776387
+    },
+    {
+      "sample": 768,
+      "centered_coarse_pressure_rms": 0.02731495457597102,
+      "native_fluid_pressure_mean_removed": -0.2917444888172785
+    },
+    {
+      "sample": 769,
+      "centered_coarse_pressure_rms": 0.11133984270934257,
+      "native_fluid_pressure_mean_removed": -0.207975727876642
+    },
+    {
+      "sample": 770,
+      "centered_coarse_pressure_rms": 0.08633178726230736,
+      "native_fluid_pressure_mean_removed": 1.0536214507238606
+    },
+    {
+      "sample": 771,
+      "centered_coarse_pressure_rms": 0.7628044812522013,
+      "native_fluid_pressure_mean_removed": 1.7693671085743359
+    },
+    {
+      "sample": 772,
+      "centered_coarse_pressure_rms": 0.03985303843209734,
+      "native_fluid_pressure_mean_removed": -2.8677744083939727
+    },
+    {
+      "sample": 773,
+      "centered_coarse_pressure_rms": 0.22795761333520212,
+      "native_fluid_pressure_mean_removed": 2.8231436756363952
+    },
+    {
+      "sample": 774,
+      "centered_coarse_pressure_rms": 0.03104669136094825,
+      "native_fluid_pressure_mean_removed": -1.038063722630362
+    },
+    {
+      "sample": 775,
+      "centered_coarse_pressure_rms": 0.14032871973481545,
+      "native_fluid_pressure_mean_removed": 2.4795332991208787
+    },
+    {
+      "sample": 776,
+      "centered_coarse_pressure_rms": 0.028723820709819225,
+      "native_fluid_pressure_mean_removed": -0.5989465996088777
+    },
+    {
+      "sample": 777,
+      "centered_coarse_pressure_rms": 0.12189560205864527,
+      "native_fluid_pressure_mean_removed": 2.218925182900473
+    },
+    {
+      "sample": 778,
+      "centered_coarse_pressure_rms": 0.0274221471213065,
+      "native_fluid_pressure_mean_removed": -0.4131595765151737
+    },
+    {
+      "sample": 779,
+      "centered_coarse_pressure_rms": 0.1123450201761508,
+      "native_fluid_pressure_mean_removed": 2.019018235329392
+    },
+    {
+      "sample": 780,
+      "centered_coarse_pressure_rms": 0.08784740816017682,
+      "native_fluid_pressure_mean_removed": -2.6261767471407524
+    },
+    {
+      "sample": 781,
+      "centered_coarse_pressure_rms": 0.8284378179312543,
+      "native_fluid_pressure_mean_removed": -6.8545937033136255
+    },
+    {
+      "sample": 782,
+      "centered_coarse_pressure_rms": 0.05620682176155448,
+      "native_fluid_pressure_mean_removed": -4.053743380743825
+    },
+    {
+      "sample": 783,
+      "centered_coarse_pressure_rms": 0.4333306417032262,
+      "native_fluid_pressure_mean_removed": -3.7964043303676784
+    },
+    {
+      "sample": 784,
+      "centered_coarse_pressure_rms": 0.042515472510796126,
+      "native_fluid_pressure_mean_removed": -3.54390634781311
+    },
+    {
+      "sample": 785,
+      "centered_coarse_pressure_rms": 0.25719079786536453,
+      "native_fluid_pressure_mean_removed": -2.5159711871090664
+    },
+    {
+      "sample": 786,
+      "centered_coarse_pressure_rms": 0.03129225174510098,
+      "native_fluid_pressure_mean_removed": -0.8284390370181206
+    },
+    {
+      "sample": 787,
+      "centered_coarse_pressure_rms": 0.14441131408994656,
+      "native_fluid_pressure_mean_removed": -2.0188997706041643
+    },
+    {
+      "sample": 788,
+      "centered_coarse_pressure_rms": 0.02680440665378185,
+      "native_fluid_pressure_mean_removed": -0.11245451779335391
+    },
+    {
+      "sample": 789,
+      "centered_coarse_pressure_rms": 0.10753217364639268,
+      "native_fluid_pressure_mean_removed": -2.2268118419363963
+    },
+    {
+      "sample": 790,
+      "centered_coarse_pressure_rms": 0.08761311665803585,
+      "native_fluid_pressure_mean_removed": 0.4985056118406981
+    },
+    {
+      "sample": 791,
+      "centered_coarse_pressure_rms": 0.8280932018281213,
+      "native_fluid_pressure_mean_removed": 0.34238731105439174
+    },
+    {
+      "sample": 792,
+      "centered_coarse_pressure_rms": 0.05637580547414188,
+      "native_fluid_pressure_mean_removed": -2.256733374755734
+    },
+    {
+      "sample": 793,
+      "centered_coarse_pressure_rms": 0.43311813181214287,
+      "native_fluid_pressure_mean_removed": 1.6073101869400805
+    },
+    {
+      "sample": 794,
+      "centered_coarse_pressure_rms": 0.03732255968984603,
+      "native_fluid_pressure_mean_removed": -2.449594251473595
+    },
+    {
+      "sample": 795,
+      "centered_coarse_pressure_rms": 0.20172666360200656,
+      "native_fluid_pressure_mean_removed": 2.061530235454648
+    },
+    {
+      "sample": 796,
+      "centered_coarse_pressure_rms": 0.03570597067537474,
+      "native_fluid_pressure_mean_removed": -2.067985726473179
+    },
+    {
+      "sample": 797,
+      "centered_coarse_pressure_rms": 0.1839857684569046,
+      "native_fluid_pressure_mean_removed": 2.033860650110373
+    },
+    {
+      "sample": 798,
+      "centered_coarse_pressure_rms": 0.0270814455737557,
+      "native_fluid_pressure_mean_removed": -0.2666737521645218
+    },
+    {
+      "sample": 799,
+      "centered_coarse_pressure_rms": 0.10936252016027023,
+      "native_fluid_pressure_mean_removed": 1.290318243217133
+    },
+    {
+      "sample": 800,
+      "centered_coarse_pressure_rms": 0.09201342052527522,
+      "native_fluid_pressure_mean_removed": -1.0761943581832552
+    },
+    {
+      "sample": 801,
+      "centered_coarse_pressure_rms": 0.8288287872982799,
+      "native_fluid_pressure_mean_removed": 5.312937050839462
+    },
+    {
+      "sample": 802,
+      "centered_coarse_pressure_rms": 0.044348359010209365,
+      "native_fluid_pressure_mean_removed": -4.01911902192224
+    },
+    {
+      "sample": 803,
+      "centered_coarse_pressure_rms": 0.2782052749920004,
+      "native_fluid_pressure_mean_removed": 1.662237796241217
+    },
+    {
+      "sample": 804,
+      "centered_coarse_pressure_rms": 0.03431456080861622,
+      "native_fluid_pressure_mean_removed": -2.05682211377485
+    },
+    {
+      "sample": 805,
+      "centered_coarse_pressure_rms": 0.1692613271147711,
+      "native_fluid_pressure_mean_removed": 0.6579974600523045
+    },
+    {
+      "sample": 806,
+      "centered_coarse_pressure_rms": 0.030819532168240456,
+      "native_fluid_pressure_mean_removed": -1.04138126235152
+    },
+    {
+      "sample": 807,
+      "centered_coarse_pressure_rms": 0.1387814751463124,
+      "native_fluid_pressure_mean_removed": 0.2126362862841428
+    },
+    {
+      "sample": 808,
+      "centered_coarse_pressure_rms": 0.029971801686475896,
+      "native_fluid_pressure_mean_removed": -0.8284694112452261
+    },
+    {
+      "sample": 809,
+      "centered_coarse_pressure_rms": 0.1321381141632452,
+      "native_fluid_pressure_mean_removed": 0.09022481307469751
+    },
+    {
+      "sample": 810,
+      "centered_coarse_pressure_rms": 0.0538309159759685,
+      "native_fluid_pressure_mean_removed": -2.963605459705963
+    },
+    {
+      "sample": 811,
+      "centered_coarse_pressure_rms": 0.3996698605501758,
+      "native_fluid_pressure_mean_removed": 3.462242392247066
+    },
+    {
+      "sample": 812,
+      "centered_coarse_pressure_rms": 0.043376875933301445,
+      "native_fluid_pressure_mean_removed": -3.520629430324693
+    },
+    {
+      "sample": 813,
+      "centered_coarse_pressure_rms": 0.2713072474188124,
+      "native_fluid_pressure_mean_removed": 3.0318282522079563
+    },
+    {
+      "sample": 814,
+      "centered_coarse_pressure_rms": 0.0395216901438888,
+      "native_fluid_pressure_mean_removed": -3.0399741823714215
+    },
+    {
+      "sample": 815,
+      "centered_coarse_pressure_rms": 0.22398155618023496,
+      "native_fluid_pressure_mean_removed": 2.8008475947592886
+    },
+    {
+      "sample": 816,
+      "centered_coarse_pressure_rms": 0.03445967847491782,
+      "native_fluid_pressure_mean_removed": -1.7909571925294463
+    },
+    {
+      "sample": 817,
+      "centered_coarse_pressure_rms": 0.17235518590374135,
+      "native_fluid_pressure_mean_removed": 2.4114129405614997
+    },
+    {
+      "sample": 818,
+      "centered_coarse_pressure_rms": 0.027307563708875354,
+      "native_fluid_pressure_mean_removed": -0.26545217097769497
+    },
+    {
+      "sample": 819,
+      "centered_coarse_pressure_rms": 0.11162286151503263,
+      "native_fluid_pressure_mean_removed": 1.3354456211994923
+    },
+    {
+      "sample": 820,
+      "centered_coarse_pressure_rms": 0.0889167893222188,
+      "native_fluid_pressure_mean_removed": -1.7470270003440591
+    },
+    {
+      "sample": 821,
+      "centered_coarse_pressure_rms": 0.8291783733091446,
+      "native_fluid_pressure_mean_removed": 3.8566176952273383
+    },
+    {
+      "sample": 822,
+      "centered_coarse_pressure_rms": 0.03772179454933633,
+      "native_fluid_pressure_mean_removed": -2.9279175977664855
+    },
+    {
+      "sample": 823,
+      "centered_coarse_pressure_rms": 0.20587684526853844,
+      "native_fluid_pressure_mean_removed": 0.33590274048977464
+    },
+    {
+      "sample": 824,
+      "centered_coarse_pressure_rms": 0.03501544414955819,
+      "native_fluid_pressure_mean_removed": -2.1645713886283566
+    },
+    {
+      "sample": 825,
+      "centered_coarse_pressure_rms": 0.17789350486069447,
+      "native_fluid_pressure_mean_removed": 0.07975893430035717
+    },
+    {
+      "sample": 826,
+      "centered_coarse_pressure_rms": 0.030009007440387044,
+      "native_fluid_pressure_mean_removed": -0.7447353429839276
+    },
+    {
+      "sample": 827,
+      "centered_coarse_pressure_rms": 0.132224165089868,
+      "native_fluid_pressure_mean_removed": -0.5237506710749138
+    },
+    {
+      "sample": 828,
+      "centered_coarse_pressure_rms": 0.0272261873943399,
+      "native_fluid_pressure_mean_removed": -0.23120634662686848
+    },
+    {
+      "sample": 829,
+      "centered_coarse_pressure_rms": 0.11150497006300575,
+      "native_fluid_pressure_mean_removed": -0.9698220223703714
+    },
+    {
+      "sample": 830,
+      "centered_coarse_pressure_rms": 0.10039734194825259,
+      "native_fluid_pressure_mean_removed": -0.9115929335679211
+    },
+    {
+      "sample": 831,
+      "centered_coarse_pressure_rms": 0.9059008784750462,
+      "native_fluid_pressure_mean_removed": -0.7060610797098155
+    },
+    {
+      "sample": 832,
+      "centered_coarse_pressure_rms": 0.04806699304582912,
+      "native_fluid_pressure_mean_removed": -4.079525270880229
+    },
+    {
+      "sample": 833,
+      "centered_coarse_pressure_rms": 0.32312643984519157,
+      "native_fluid_pressure_mean_removed": 0.1853778654966678
+    },
+    {
+      "sample": 834,
+      "centered_coarse_pressure_rms": 0.04600879856619605,
+      "native_fluid_pressure_mean_removed": -4.033969360411936
+    },
+    {
+      "sample": 835,
+      "centered_coarse_pressure_rms": 0.3037823100442405,
+      "native_fluid_pressure_mean_removed": 0.1999667020113325
+    },
+    {
+      "sample": 836,
+      "centered_coarse_pressure_rms": 0.03204634410106513,
+      "native_fluid_pressure_mean_removed": -1.126356590961834
+    },
+    {
+      "sample": 837,
+      "centered_coarse_pressure_rms": 0.15061135994658736,
+      "native_fluid_pressure_mean_removed": -0.06986119805581355
+    },
+    {
+      "sample": 838,
+      "centered_coarse_pressure_rms": 0.028237874937899532,
+      "native_fluid_pressure_mean_removed": -0.3220584013370048
+    },
+    {
+      "sample": 839,
+      "centered_coarse_pressure_rms": 0.11853761809800294,
+      "native_fluid_pressure_mean_removed": -0.4709195997709377
+    },
+    {
+      "sample": 840,
+      "centered_coarse_pressure_rms": 0.059586702626274406,
+      "native_fluid_pressure_mean_removed": -3.943118792013875
+    },
+    {
+      "sample": 841,
+      "centered_coarse_pressure_rms": 0.46280070473387896,
+      "native_fluid_pressure_mean_removed": -10.773494143258395
+    },
+    {
+      "sample": 842,
+      "centered_coarse_pressure_rms": 0.044886499019756804,
+      "native_fluid_pressure_mean_removed": -3.0223830241727043
+    },
+    {
+      "sample": 843,
+      "centered_coarse_pressure_rms": 0.2873942304343234,
+      "native_fluid_pressure_mean_removed": -6.884691504435943
+    },
+    {
+      "sample": 844,
+      "centered_coarse_pressure_rms": 0.032459543555196764,
+      "native_fluid_pressure_mean_removed": -0.5006608030776777
+    },
+    {
+      "sample": 845,
+      "centered_coarse_pressure_rms": 0.15149819244561996,
+      "native_fluid_pressure_mean_removed": -4.129996736378558
+    },
+    {
+      "sample": 846,
+      "centered_coarse_pressure_rms": 0.02952428921136234,
+      "native_fluid_pressure_mean_removed": -0.15566228333274945
+    },
+    {
+      "sample": 847,
+      "centered_coarse_pressure_rms": 0.1267654467852406,
+      "native_fluid_pressure_mean_removed": -3.772808749470506
+    },
+    {
+      "sample": 848,
+      "centered_coarse_pressure_rms": 0.026793747561999003,
+      "native_fluid_pressure_mean_removed": -0.018089856862325282
+    },
+    {
+      "sample": 849,
+      "centered_coarse_pressure_rms": 0.10667755372890782,
+      "native_fluid_pressure_mean_removed": -3.5989465787336665
+    },
+    {
+      "sample": 850,
+      "centered_coarse_pressure_rms": 0.06104752179035053,
+      "native_fluid_pressure_mean_removed": -4.001129152847965
+    },
+    {
+      "sample": 851,
+      "centered_coarse_pressure_rms": 0.48619427064197285,
+      "native_fluid_pressure_mean_removed": -0.5260953524616984
+    },
+    {
+      "sample": 852,
+      "centered_coarse_pressure_rms": 0.04118719016071337,
+      "native_fluid_pressure_mean_removed": -3.0042983392014198
+    },
+    {
+      "sample": 853,
+      "centered_coarse_pressure_rms": 0.2393089714539068,
+      "native_fluid_pressure_mean_removed": -1.1820768198689702
+    },
+    {
+      "sample": 854,
+      "centered_coarse_pressure_rms": 0.032685340319630045,
+      "native_fluid_pressure_mean_removed": -0.8655749231735818
+    },
+    {
+      "sample": 855,
+      "centered_coarse_pressure_rms": 0.15588330769053022,
+      "native_fluid_pressure_mean_removed": -1.6437914068182555
+    },
+    {
+      "sample": 856,
+      "centered_coarse_pressure_rms": 0.030471671395939745,
+      "native_fluid_pressure_mean_removed": -0.42090294539434764
+    },
+    {
+      "sample": 857,
+      "centered_coarse_pressure_rms": 0.13608489767188658,
+      "native_fluid_pressure_mean_removed": -1.8455554567767378
+    },
+    {
+      "sample": 858,
+      "centered_coarse_pressure_rms": 0.02659244449744873,
+      "native_fluid_pressure_mean_removed": -0.010726944518302866
+    },
+    {
+      "sample": 859,
+      "centered_coarse_pressure_rms": 0.10466247204850544,
+      "native_fluid_pressure_mean_removed": -2.3720787538384385
+    },
+    {
+      "sample": 860,
+      "centered_coarse_pressure_rms": 0.07751717020803113,
+      "native_fluid_pressure_mean_removed": 1.694714416361711
+    },
+    {
+      "sample": 861,
+      "centered_coarse_pressure_rms": 0.6908259804522636,
+      "native_fluid_pressure_mean_removed": 22.57380545727638
+    },
+    {
+      "sample": 862,
+      "centered_coarse_pressure_rms": 0.04906029688903967,
+      "native_fluid_pressure_mean_removed": -2.0164450488407226
+    },
+    {
+      "sample": 863,
+      "centered_coarse_pressure_rms": 0.346868923496195,
+      "native_fluid_pressure_mean_removed": 12.367002391796483
+    },
+    {
+      "sample": 864,
+      "centered_coarse_pressure_rms": 0.03993411069056841,
+      "native_fluid_pressure_mean_removed": -2.5010866497594626
+    },
+    {
+      "sample": 865,
+      "centered_coarse_pressure_rms": 0.22756708371804849,
+      "native_fluid_pressure_mean_removed": 8.649141160316988
+    },
+    {
+      "sample": 866,
+      "centered_coarse_pressure_rms": 0.029925649292183755,
+      "native_fluid_pressure_mean_removed": -0.6814035227852336
+    },
+    {
+      "sample": 867,
+      "centered_coarse_pressure_rms": 0.13062359603613094,
+      "native_fluid_pressure_mean_removed": 5.069755533714276
+    },
+    {
+      "sample": 868,
+      "centered_coarse_pressure_rms": 0.02832736142942542,
+      "native_fluid_pressure_mean_removed": -0.39854630999832635
+    },
+    {
+      "sample": 869,
+      "centered_coarse_pressure_rms": 0.11806681745856556,
+      "native_fluid_pressure_mean_removed": 4.465529411501216
+    },
+    {
+      "sample": 870,
+      "centered_coarse_pressure_rms": 0.06932160213903099,
+      "native_fluid_pressure_mean_removed": 1.5213541687933434
+    },
+    {
+      "sample": 871,
+      "centered_coarse_pressure_rms": 0.602317024766411,
+      "native_fluid_pressure_mean_removed": -1.480487563396507
+    },
+    {
+      "sample": 872,
+      "centered_coarse_pressure_rms": 0.037523604459268174,
+      "native_fluid_pressure_mean_removed": -1.3448401680121782
+    },
+    {
+      "sample": 873,
+      "centered_coarse_pressure_rms": 0.19988261536218865,
+      "native_fluid_pressure_mean_removed": 3.3024465974126778
+    },
+    {
+      "sample": 874,
+      "centered_coarse_pressure_rms": 0.03181428409266894,
+      "native_fluid_pressure_mean_removed": -0.6951208636689234
+    },
+    {
+      "sample": 875,
+      "centered_coarse_pressure_rms": 0.1444152259827861,
+      "native_fluid_pressure_mean_removed": 3.606730464564623
+    },
+    {
+      "sample": 876,
+      "centered_coarse_pressure_rms": 0.02828523043656116,
+      "native_fluid_pressure_mean_removed": -0.3907705238417756
+    },
+    {
+      "sample": 877,
+      "centered_coarse_pressure_rms": 0.11679678998084556,
+      "native_fluid_pressure_mean_removed": 3.4854988334280335
+    },
+    {
+      "sample": 878,
+      "centered_coarse_pressure_rms": 0.02758458564913624,
+      "native_fluid_pressure_mean_removed": -0.3492859254383949
+    },
+    {
+      "sample": 879,
+      "centered_coarse_pressure_rms": 0.111115568495615,
+      "native_fluid_pressure_mean_removed": 3.411100611040554
+    },
+    {
+      "sample": 880,
+      "centered_coarse_pressure_rms": 0.07444300733996485,
+      "native_fluid_pressure_mean_removed": 3.0323441990970106
+    },
+    {
+      "sample": 881,
+      "centered_coarse_pressure_rms": 0.6428934373959321,
+      "native_fluid_pressure_mean_removed": 14.376837258323528
+    },
+    {
+      "sample": 882,
+      "centered_coarse_pressure_rms": 0.03836646936993003,
+      "native_fluid_pressure_mean_removed": -1.8779578381264699
+    },
+    {
+      "sample": 883,
+      "centered_coarse_pressure_rms": 0.2084018970759609,
+      "native_fluid_pressure_mean_removed": 8.032064095235848
+    },
+    {
+      "sample": 884,
+      "centered_coarse_pressure_rms": 0.03150560477738357,
+      "native_fluid_pressure_mean_removed": -0.9506604830898355
+    },
+    {
+      "sample": 885,
+      "centered_coarse_pressure_rms": 0.14270745633719842,
+      "native_fluid_pressure_mean_removed": 6.591115201261816
+    },
+    {
+      "sample": 886,
+      "centered_coarse_pressure_rms": 0.0290811770257473,
+      "native_fluid_pressure_mean_removed": -0.569408666066634
+    },
+    {
+      "sample": 887,
+      "centered_coarse_pressure_rms": 0.12337376874822654,
+      "native_fluid_pressure_mean_removed": 5.983667802112091
+    },
+    {
+      "sample": 888,
+      "centered_coarse_pressure_rms": 0.02780951173951696,
+      "native_fluid_pressure_mean_removed": -0.41002043784552533
+    },
+    {
+      "sample": 889,
+      "centered_coarse_pressure_rms": 0.11458754763617607,
+      "native_fluid_pressure_mean_removed": 5.64852886759916
+    },
+    {
+      "sample": 890,
+      "centered_coarse_pressure_rms": 0.08914316602472366,
+      "native_fluid_pressure_mean_removed": 3.5312472527057457
+    },
+    {
+      "sample": 891,
+      "centered_coarse_pressure_rms": 0.8052982667440735,
+      "native_fluid_pressure_mean_removed": 18.284988559141716
+    },
+    {
+      "sample": 892,
+      "centered_coarse_pressure_rms": 0.05661402619587444,
+      "native_fluid_pressure_mean_removed": -0.24122454320676584
+    },
+    {
+      "sample": 893,
+      "centered_coarse_pressure_rms": 0.4404505322274578,
+      "native_fluid_pressure_mean_removed": 12.034060093240916
+    },
+    {
+      "sample": 894,
+      "centered_coarse_pressure_rms": 0.03735085264974725,
+      "native_fluid_pressure_mean_removed": -1.9569641376667923
+    },
+    {
+      "sample": 895,
+      "centered_coarse_pressure_rms": 0.20062156945651838,
+      "native_fluid_pressure_mean_removed": 7.532972441898838
+    },
+    {
+      "sample": 896,
+      "centered_coarse_pressure_rms": 0.03249872437144515,
+      "native_fluid_pressure_mean_removed": -1.094041409107525
+    },
+    {
+      "sample": 897,
+      "centered_coarse_pressure_rms": 0.15321273691851442,
+      "native_fluid_pressure_mean_removed": 6.344326722616358
+    },
+    {
+      "sample": 898,
+      "centered_coarse_pressure_rms": 0.02676317514316602,
+      "native_fluid_pressure_mean_removed": -0.24981313204814834
+    },
+    {
+      "sample": 899,
+      "centered_coarse_pressure_rms": 0.10624996617422447,
+      "native_fluid_pressure_mean_removed": 4.57793468811059
+    },
+    {
+      "sample": 900,
+      "centered_coarse_pressure_rms": 0.09945469888898291,
+      "native_fluid_pressure_mean_removed": 0.37995152745015215
+    },
+    {
+      "sample": 901,
+      "centered_coarse_pressure_rms": 0.8841954107811996,
+      "native_fluid_pressure_mean_removed": 2.7056869307714866
+    },
+    {
+      "sample": 902,
+      "centered_coarse_pressure_rms": 0.04017895336932125,
+      "native_fluid_pressure_mean_removed": -2.5750639211601003
+    },
+    {
+      "sample": 903,
+      "centered_coarse_pressure_rms": 0.22891788270135274,
+      "native_fluid_pressure_mean_removed": 2.2134148616229243
+    },
+    {
+      "sample": 904,
+      "centered_coarse_pressure_rms": 0.03801387765168953,
+      "native_fluid_pressure_mean_removed": -2.0807417702193556
+    },
+    {
+      "sample": 905,
+      "centered_coarse_pressure_rms": 0.2057085656498312,
+      "native_fluid_pressure_mean_removed": 2.1055199933905766
+    },
+    {
+      "sample": 906,
+      "centered_coarse_pressure_rms": 0.033789474726110415,
+      "native_fluid_pressure_mean_removed": -1.020336673608711
+    },
+    {
+      "sample": 907,
+      "centered_coarse_pressure_rms": 0.16341683939313414,
+      "native_fluid_pressure_mean_removed": 1.7834311816819668
+    },
+    {
+      "sample": 908,
+      "centered_coarse_pressure_rms": 0.02911291095917983,
+      "native_fluid_pressure_mean_removed": -0.26133166741770425
+    },
+    {
+      "sample": 909,
+      "centered_coarse_pressure_rms": 0.12397175911903115,
+      "native_fluid_pressure_mean_removed": 1.1573995921141802
+    },
+    {
+      "sample": 910,
+      "centered_coarse_pressure_rms": 0.08580321181681434,
+      "native_fluid_pressure_mean_removed": -0.000674845398210969
+    },
+    {
+      "sample": 911,
+      "centered_coarse_pressure_rms": 0.8099138225606161,
+      "native_fluid_pressure_mean_removed": 1.8150893235113241
+    },
+    {
+      "sample": 912,
+      "centered_coarse_pressure_rms": 0.046176328734339606,
+      "native_fluid_pressure_mean_removed": -3.1371912893445564
+    },
+    {
+      "sample": 913,
+      "centered_coarse_pressure_rms": 0.30559360435046307,
+      "native_fluid_pressure_mean_removed": 2.2923806892558987
+    },
+    {
+      "sample": 914,
+      "centered_coarse_pressure_rms": 0.042350725406748134,
+      "native_fluid_pressure_mean_removed": -2.837300900346689
+    },
+    {
+      "sample": 915,
+      "centered_coarse_pressure_rms": 0.2580918744627885,
+      "native_fluid_pressure_mean_removed": 2.2644686576456015
+    },
+    {
+      "sample": 916,
+      "centered_coarse_pressure_rms": 0.03460060924434581,
+      "native_fluid_pressure_mean_removed": -1.206497284994594
+    },
+    {
+      "sample": 917,
+      "centered_coarse_pressure_rms": 0.17132015918866778,
+      "native_fluid_pressure_mean_removed": 1.9717514894596988
+    },
+    {
+      "sample": 918,
+      "centered_coarse_pressure_rms": 0.028900886474874096,
+      "native_fluid_pressure_mean_removed": -0.24246836904394944
+    },
+    {
+      "sample": 919,
+      "centered_coarse_pressure_rms": 0.12251933303346023,
+      "native_fluid_pressure_mean_removed": 1.3418569249255285
+    },
+    {
+      "sample": 920,
+      "centered_coarse_pressure_rms": 0.04780914749593472,
+      "native_fluid_pressure_mean_removed": -1.0062269202588208
+    },
+    {
+      "sample": 921,
+      "centered_coarse_pressure_rms": 0.3164402244333641,
+      "native_fluid_pressure_mean_removed": -4.316185467481423
+    },
+    {
+      "sample": 922,
+      "centered_coarse_pressure_rms": 0.03834573508309501,
+      "native_fluid_pressure_mean_removed": -0.6235818393241815
+    },
+    {
+      "sample": 923,
+      "centered_coarse_pressure_rms": 0.20839730255388034,
+      "native_fluid_pressure_mean_removed": -1.3273164638836834
+    },
+    {
+      "sample": 924,
+      "centered_coarse_pressure_rms": 0.03383019944919374,
+      "native_fluid_pressure_mean_removed": -0.3855666503379601
+    },
+    {
+      "sample": 925,
+      "centered_coarse_pressure_rms": 0.16165912440046853,
+      "native_fluid_pressure_mean_removed": -0.16559708109567423
+    },
+    {
+      "sample": 926,
+      "centered_coarse_pressure_rms": 0.028713644354359903,
+      "native_fluid_pressure_mean_removed": -0.26694074359096537
+    },
+    {
+      "sample": 927,
+      "centered_coarse_pressure_rms": 0.11854716586038849,
+      "native_fluid_pressure_mean_removed": 0.6165940050873298
+    },
+    {
+      "sample": 928,
+      "centered_coarse_pressure_rms": 0.027917582682771617,
+      "native_fluid_pressure_mean_removed": -0.25341967827204775
+    },
+    {
+      "sample": 929,
+      "centered_coarse_pressure_rms": 0.11259862016091932,
+      "native_fluid_pressure_mean_removed": 0.6739319171806594
+    },
+    {
+      "sample": 930,
+      "centered_coarse_pressure_rms": 0.08745479157089278,
+      "native_fluid_pressure_mean_removed": 5.256835247477584
+    },
+    {
+      "sample": 931,
+      "centered_coarse_pressure_rms": 0.7856554656396331,
+      "native_fluid_pressure_mean_removed": 25.25857695934402
+    },
+    {
+      "sample": 932,
+      "centered_coarse_pressure_rms": 0.05184683547213038,
+      "native_fluid_pressure_mean_removed": 0.6747196394624568
+    },
+    {
+      "sample": 933,
+      "centered_coarse_pressure_rms": 0.37885669346149187,
+      "native_fluid_pressure_mean_removed": 15.032879838611926
+    },
+    {
+      "sample": 934,
+      "centered_coarse_pressure_rms": 0.04036098380252548,
+      "native_fluid_pressure_mean_removed": -1.045382387882762
+    },
+    {
+      "sample": 935,
+      "centered_coarse_pressure_rms": 0.23319668772059193,
+      "native_fluid_pressure_mean_removed": 11.13683249165563
+    },
+    {
+      "sample": 936,
+      "centered_coarse_pressure_rms": 0.03229812987071014,
+      "native_fluid_pressure_mean_removed": -0.6632976000957265
+    },
+    {
+      "sample": 937,
+      "centered_coarse_pressure_rms": 0.1502282555642538,
+      "native_fluid_pressure_mean_removed": 8.504668366185212
+    },
+    {
+      "sample": 938,
+      "centered_coarse_pressure_rms": 0.029546819996361835,
+      "native_fluid_pressure_mean_removed": -0.38143526562727154
+    },
+    {
+      "sample": 939,
+      "centered_coarse_pressure_rms": 0.1270112865121169,
+      "native_fluid_pressure_mean_removed": 7.56261309432894
+    },
+    {
+      "sample": 940,
+      "centered_coarse_pressure_rms": 0.061623720988368984,
+      "native_fluid_pressure_mean_removed": -0.180503209333932
+    },
+    {
+      "sample": 941,
+      "centered_coarse_pressure_rms": 0.5001560386432735,
+      "native_fluid_pressure_mean_removed": 13.191060041583574
+    },
+    {
+      "sample": 942,
+      "centered_coarse_pressure_rms": 0.046990569659258415,
+      "native_fluid_pressure_mean_removed": -1.8390605448661255
+    },
+    {
+      "sample": 943,
+      "centered_coarse_pressure_rms": 0.30804082773940883,
+      "native_fluid_pressure_mean_removed": 9.218270337522284
+    },
+    {
+      "sample": 944,
+      "centered_coarse_pressure_rms": 0.03667431699793005,
+      "native_fluid_pressure_mean_removed": -1.2501021097498883
+    },
+    {
+      "sample": 945,
+      "centered_coarse_pressure_rms": 0.193292434179001,
+      "native_fluid_pressure_mean_removed": 6.554306462869486
+    },
+    {
+      "sample": 946,
+      "centered_coarse_pressure_rms": 0.03319236415106042,
+      "native_fluid_pressure_mean_removed": -0.6786066974682609
+    },
+    {
+      "sample": 947,
+      "centered_coarse_pressure_rms": 0.1574662943685417,
+      "native_fluid_pressure_mean_removed": 5.537120998751501
+    },
+    {
+      "sample": 948,
+      "centered_coarse_pressure_rms": 0.028108722005525257,
+      "native_fluid_pressure_mean_removed": -0.12780459009745565
+    },
+    {
+      "sample": 949,
+      "centered_coarse_pressure_rms": 0.11525289430564466,
+      "native_fluid_pressure_mean_removed": 3.960214440404305
+    },
+    {
+      "sample": 950,
+      "centered_coarse_pressure_rms": 0.07636186725770046,
+      "native_fluid_pressure_mean_removed": -0.7422824411499278
+    },
+    {
+      "sample": 951,
+      "centered_coarse_pressure_rms": 0.6776667998140282,
+      "native_fluid_pressure_mean_removed": 18.953229854773564
+    },
+    {
+      "sample": 952,
+      "centered_coarse_pressure_rms": 0.04293811165381691,
+      "native_fluid_pressure_mean_removed": -2.6628244872866733
+    },
+    {
+      "sample": 953,
+      "centered_coarse_pressure_rms": 0.25857273382684903,
+      "native_fluid_pressure_mean_removed": 6.595787472791238
+    },
+    {
+      "sample": 954,
+      "centered_coarse_pressure_rms": 0.03267715595317179,
+      "native_fluid_pressure_mean_removed": -0.8308837553590473
+    },
+    {
+      "sample": 955,
+      "centered_coarse_pressure_rms": 0.15247457008400145,
+      "native_fluid_pressure_mean_removed": 3.078891214704458
+    },
+    {
+      "sample": 956,
+      "centered_coarse_pressure_rms": 0.029978577168764453,
+      "native_fluid_pressure_mean_removed": -0.350668969948288
+    },
+    {
+      "sample": 957,
+      "centered_coarse_pressure_rms": 0.12994694366052956,
+      "native_fluid_pressure_mean_removed": 2.1889973836456775
+    },
+    {
+      "sample": 958,
+      "centered_coarse_pressure_rms": 0.026438573924265737,
+      "native_fluid_pressure_mean_removed": 0.0028424537607939166
+    },
+    {
+      "sample": 959,
+      "centered_coarse_pressure_rms": 0.10257233372012516,
+      "native_fluid_pressure_mean_removed": 0.9080341511605026
+    },
+    {
+      "sample": 960,
+      "centered_coarse_pressure_rms": 0.05792754954695537,
+      "native_fluid_pressure_mean_removed": 0.5124809602526789
+    },
+    {
+      "sample": 961,
+      "centered_coarse_pressure_rms": 0.45146225162139575,
+      "native_fluid_pressure_mean_removed": 14.272805571126787
+    },
+    {
+      "sample": 962,
+      "centered_coarse_pressure_rms": 0.049054851363620144,
+      "native_fluid_pressure_mean_removed": -0.8795185616582724
+    },
+    {
+      "sample": 963,
+      "centered_coarse_pressure_rms": 0.33960078261272897,
+      "native_fluid_pressure_mean_removed": 11.770496319919697
+    },
+    {
+      "sample": 964,
+      "centered_coarse_pressure_rms": 0.03582515949389085,
+      "native_fluid_pressure_mean_removed": -1.1617353532151982
+    },
+    {
+      "sample": 965,
+      "centered_coarse_pressure_rms": 0.18241075344692453,
+      "native_fluid_pressure_mean_removed": 7.884572526248769
+    },
+    {
+      "sample": 966,
+      "centered_coarse_pressure_rms": 0.03339007495486611,
+      "native_fluid_pressure_mean_removed": -0.8387685912968341
+    },
+    {
+      "sample": 967,
+      "centered_coarse_pressure_rms": 0.15962264565528242,
+      "native_fluid_pressure_mean_removed": 7.190700848958908
+    },
+    {
+      "sample": 968,
+      "centered_coarse_pressure_rms": 0.028069537146378554,
+      "native_fluid_pressure_mean_removed": -0.21481187092889123
+    },
+    {
+      "sample": 969,
+      "centered_coarse_pressure_rms": 0.11515028718706823,
+      "native_fluid_pressure_mean_removed": 5.475478422127234
+    },
+    {
+      "sample": 970,
+      "centered_coarse_pressure_rms": 0.05775572376832486,
+      "native_fluid_pressure_mean_removed": 1.4091316679479928
+    },
+    {
+      "sample": 971,
+      "centered_coarse_pressure_rms": 0.45082232697475005,
+      "native_fluid_pressure_mean_removed": 18.668539732363268
+    },
+    {
+      "sample": 972,
+      "centered_coarse_pressure_rms": 0.04708771925762771,
+      "native_fluid_pressure_mean_removed": -0.5054230836544924
+    },
+    {
+      "sample": 973,
+      "centered_coarse_pressure_rms": 0.31689773898132984,
+      "native_fluid_pressure_mean_removed": 14.502091032645998
+    },
+    {
+      "sample": 974,
+      "centered_coarse_pressure_rms": 0.03571002355289806,
+      "native_fluid_pressure_mean_removed": -1.070472805060378
+    },
+    {
+      "sample": 975,
+      "centered_coarse_pressure_rms": 0.18230849893329104,
+      "native_fluid_pressure_mean_removed": 9.955757095097827
+    },
+    {
+      "sample": 976,
+      "centered_coarse_pressure_rms": 0.032244582813769886,
+      "native_fluid_pressure_mean_removed": -0.6756766161935894
+    },
+    {
+      "sample": 977,
+      "centered_coarse_pressure_rms": 0.14821743516298075,
+      "native_fluid_pressure_mean_removed": 8.58233748225826
+    },
+    {
+      "sample": 978,
+      "centered_coarse_pressure_rms": 0.027838767912179693,
+      "native_fluid_pressure_mean_removed": -0.20559855101643215
+    },
+    {
+      "sample": 979,
+      "centered_coarse_pressure_rms": 0.11401449709740573,
+      "native_fluid_pressure_mean_removed": 6.892062099390669
+    },
+    {
+      "sample": 980,
+      "centered_coarse_pressure_rms": 0.09678208756628066,
+      "native_fluid_pressure_mean_removed": -4.087418244322288
+    },
+    {
+      "sample": 981,
+      "centered_coarse_pressure_rms": 0.8644517270631903,
+      "native_fluid_pressure_mean_removed": -15.688855710161494
+    },
+    {
+      "sample": 982,
+      "centered_coarse_pressure_rms": 0.05295041136190833,
+      "native_fluid_pressure_mean_removed": -3.813794416411256
+    },
+    {
+      "sample": 983,
+      "centered_coarse_pressure_rms": 0.3819842608662169,
+      "native_fluid_pressure_mean_removed": -7.864368266492055
+    },
+    {
+      "sample": 984,
+      "centered_coarse_pressure_rms": 0.04489926728731982,
+      "native_fluid_pressure_mean_removed": -2.794629744090234
+    },
+    {
+      "sample": 985,
+      "centered_coarse_pressure_rms": 0.2820930423544472,
+      "native_fluid_pressure_mean_removed": -6.279111177717681
+    },
+    {
+      "sample": 986,
+      "centered_coarse_pressure_rms": 0.03175189291647331,
+      "native_fluid_pressure_mean_removed": -0.21373193677698762
+    },
+    {
+      "sample": 987,
+      "centered_coarse_pressure_rms": 0.1449315988553579,
+      "native_fluid_pressure_mean_removed": -4.354581111979843
+    },
+    {
+      "sample": 988,
+      "centered_coarse_pressure_rms": 0.029166883970126848,
+      "native_fluid_pressure_mean_removed": -0.02906219987822598
+    },
+    {
+      "sample": 989,
+      "centered_coarse_pressure_rms": 0.12345452966919189,
+      "native_fluid_pressure_mean_removed": -4.169839091081009
+    },
+    {
+      "sample": 990,
+      "centered_coarse_pressure_rms": 0.054955226935616705,
+      "native_fluid_pressure_mean_removed": 1.05221614244787
+    },
+    {
+      "sample": 991,
+      "centered_coarse_pressure_rms": 0.4113068148022319,
+      "native_fluid_pressure_mean_removed": 14.630278789274008
+    },
+    {
+      "sample": 992,
+      "centered_coarse_pressure_rms": 0.04105580200317817,
+      "native_fluid_pressure_mean_removed": -1.162301159637672
+    },
+    {
+      "sample": 993,
+      "centered_coarse_pressure_rms": 0.23876185693901306,
+      "native_fluid_pressure_mean_removed": 10.57209268287433
+    },
+    {
+      "sample": 994,
+      "centered_coarse_pressure_rms": 0.030746136518004057,
+      "native_fluid_pressure_mean_removed": -0.5788346379934017
+    },
+    {
+      "sample": 995,
+      "centered_coarse_pressure_rms": 0.1365772378719151,
+      "native_fluid_pressure_mean_removed": 7.563827356916496
+    },
+    {
+      "sample": 996,
+      "centered_coarse_pressure_rms": 0.02961188318442742,
+      "native_fluid_pressure_mean_removed": -0.4552990638401611
+    },
+    {
+      "sample": 997,
+      "centered_coarse_pressure_rms": 0.1269430242786973,
+      "native_fluid_pressure_mean_removed": 7.18203334646187
+    },
+    {
+      "sample": 998,
+      "centered_coarse_pressure_rms": 0.027797458794578837,
+      "native_fluid_pressure_mean_removed": -0.28462734057686095
+    },
+    {
+      "sample": 999,
+      "centered_coarse_pressure_rms": 0.11277838235255659,
+      "native_fluid_pressure_mean_removed": 6.543423372407974
+    }
+  ],
+  "test_model_metrics_computed": false,
+  "production_accepted": false,
+  "warning": "Pressure labels differ from legacy64. Old joint-model pilot pressure results are not final benchmark evidence; new training must start from scratch with fresh train-only output normalization."
+}

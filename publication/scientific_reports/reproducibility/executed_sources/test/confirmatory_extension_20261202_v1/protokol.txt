@@ -1,0 +1,64 @@
+CONFIRMATORY EXTENSION PROTOCOL — LOCKED 2026-12-02
+
+Objective
+---------
+Estimate the repeat-level performance difference between each of four local
+LLM configurators and TPE with enough independent search repetitions for a
+proper paired confirmatory analysis. Statistical significance is not
+guaranteed and will not be manufactured by optional stopping.
+
+Separation from the historical study
+------------------------------------
+The three historical search repeats are pilot evidence only. They are excluded
+from the primary confirmatory p-values and intervals. The confirmatory sample
+contains 15 entirely new search repeats with disjoint search, trial-training,
+sampler, and final-training seeds. Historical test results are not read by the
+search or training workflow.
+
+Frozen task and methods
+-----------------------
+The FlowBench steady 3-D corrected-64 dataset, exact-geometry 70/15/15 split,
+normalization, compact FNO, 20-epoch budget, 12 trials per search, three shared
+starts, prompt, deterministic decoding, hyperparameter bounds, validation
+objective, checkpoint rule, and failure policy remain unchanged. Methods are
+random search, TPE, Qwen3-8B, Ministral-3-8B, Phi-4-mini, and Granite-3.3-8B.
+Random search is descriptive; the four LLM-minus-TPE comparisons are primary.
+
+Replication and pairing
+-----------------------
+Each method receives 15 independent searches. Within a repeat, every method
+uses the same three shared starting configurations and compatible trial seeds.
+The validation-selected winner of every method-repeat is retrained from scratch
+with the same five final seeds. Exact configuration-seed duplicates may be
+stored once but retain every logical method-repeat reference.
+
+Primary analysis
+----------------
+For each confirmatory repeat, held-out geometry-macro S is averaged over all 15
+test geometries and five final seeds. Each LLM is paired with TPE in the same
+repeat. The primary two-sided test enumerates all 2^15 = 32,768 paired sign
+assignments. Four p-values are Bonferroni-adjusted to familywise alpha 0.05.
+All 15 paired effects, effect means, adjusted 98.75% repeat-bootstrap intervals,
+component errors, and sensitivity analyses will be reported regardless of
+direction or significance.
+
+Stopping and access rules
+-------------------------
+All 15 repeats and all methods must complete or the confirmatory phase is
+reported as incomplete. There is no significance-based early stopping, sample
+size extension, selective rerun, or selective method omission. Search and
+training use train/validation data only. Test evaluation is a separate release
+after every winner and checkpoint is locked.
+
+Resources
+---------
+The fail-closed physical ledger caps the complete train/validation phase at 250
+GPU-hours. Jobs use one NVIDIA H200 each, at most the scheduler/account permits.
+The cap is a safety ceiling, not a target. Every submitted or interrupted job
+remains charged according to the frozen accounting rules.
+
+Interpretation boundary
+-----------------------
+Inference is conditional on this dataset, fixed split, prompt, search space,
+hardware, and short-training budget. The extension tests stochastic search
+repeatability; it does not establish universal superiority across CFD tasks.

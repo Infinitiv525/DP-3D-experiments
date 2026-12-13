@@ -1,0 +1,460 @@
+{
+  "experiment_root": "/mnt/project/perun2601449/dp_llm_cfd",
+  "local_import_dependency_check": "PASS",
+  "measurement_source_count": 13,
+  "missing_local_imports": [],
+  "recovery_source_count": 2,
+  "server": "login01.perun.tuke.sk",
+  "sources": [
+    {
+      "bytes": 157291,
+      "frozen_in": [
+        "training_freeze"
+      ],
+      "path": "public_data/flowbench/937c672604d4c9f39aceedf1fa2f0a603695264b/uniform64_native_gauge/pressure_gauge_audit.json",
+      "retrieved_from": "/mnt/project/perun2601449/dp_llm_cfd/public_data/flowbench/937c672604d4c9f39aceedf1fa2f0a603695264b/uniform64_native_gauge/pressure_gauge_audit.json",
+      "sha256": "349edcb7e806116ee91f827e87106d2b8c8ec9670cf313b28f9791fcdcec9d43"
+    },
+    {
+      "bytes": 83141,
+      "frozen_in": [
+        "training_freeze"
+      ],
+      "path": "public_data/flowbench/937c672604d4c9f39aceedf1fa2f0a603695264b/uniform64_native_gauge/split.json",
+      "retrieved_from": "/mnt/project/perun2601449/dp_llm_cfd/public_data/flowbench/937c672604d4c9f39aceedf1fa2f0a603695264b/uniform64_native_gauge/split.json",
+      "sha256": "778d3631a4094f7a24e317e047bd3ddb31545ea46aad38a70d3ed918ebee49f5"
+    },
+    {
+      "bytes": 3470,
+      "frozen_in": [
+        "training_freeze"
+      ],
+      "path": "results/llm_feasibility/prepare_123299/granite33_8b.json",
+      "retrieved_from": "/mnt/project/perun2601449/dp_llm_cfd/results/llm_feasibility/prepare_123299/granite33_8b.json",
+      "sha256": "1436534386790cddcf5757a1f16db1c63374666a99fc2131e1702c688fdc5db7"
+    },
+    {
+      "bytes": 3773,
+      "frozen_in": [
+        "training_freeze"
+      ],
+      "path": "results/llm_feasibility/prepare_123299/ministral3_8b.json",
+      "retrieved_from": "/mnt/project/perun2601449/dp_llm_cfd/results/llm_feasibility/prepare_123299/ministral3_8b.json",
+      "sha256": "a0f99f83c8af197e23e5d494f1bb564aee5b23c26aa07d0a067b286a8ba91bea"
+    },
+    {
+      "bytes": 3302,
+      "frozen_in": [
+        "training_freeze"
+      ],
+      "path": "results/llm_feasibility/prepare_123299/phi4_mini.json",
+      "retrieved_from": "/mnt/project/perun2601449/dp_llm_cfd/results/llm_feasibility/prepare_123299/phi4_mini.json",
+      "sha256": "92fc0c1b272b83199b6e5c6d5035f0c842df7fc12fb4665d8236e5ba7d6bc917"
+    },
+    {
+      "bytes": 3575,
+      "frozen_in": [
+        "training_freeze"
+      ],
+      "path": "results/llm_feasibility/prepare_123299/qwen3_8b.json",
+      "retrieved_from": "/mnt/project/perun2601449/dp_llm_cfd/results/llm_feasibility/prepare_123299/qwen3_8b.json",
+      "sha256": "418e2df55103b04a7ade9299bc4c3c64ef7cb3ebe85761863bbf00cca7a78f07"
+    },
+    {
+      "bytes": 8449,
+      "frozen_in": [
+        "training_freeze"
+      ],
+      "path": "results/llm_feedback/cycle_123438/normalization.json",
+      "retrieved_from": "/mnt/project/perun2601449/dp_llm_cfd/results/llm_feedback/cycle_123438/normalization.json",
+      "sha256": "4be8c93636019e6ab4765dc366e041dd28a0bc97fb560b715b0c44192edf2ce9"
+    },
+    {
+      "bytes": 18544,
+      "frozen_in": [
+        "training_freeze"
+      ],
+      "path": "results/llm_search_prepare/main_release_124502/asset_receipt.json",
+      "retrieved_from": "/mnt/project/perun2601449/dp_llm_cfd/results/llm_search_prepare/main_release_124502/asset_receipt.json",
+      "sha256": "7588e225528b40db32762a854993a9afcae00523953de47a5fbaeef1c6efdb9e"
+    },
+    {
+      "bytes": 7424,
+      "frozen_in": [
+        "training_freeze"
+      ],
+      "path": "results/llm_search_prepare/main_release_124502/freeze.json",
+      "retrieved_from": "/mnt/project/perun2601449/dp_llm_cfd/results/llm_search_prepare/main_release_124502/freeze.json",
+      "sha256": "dede13c651aaa5d574f84beb6f4a610b45c85051ac27f5aa97dedd2479931522"
+    },
+    {
+      "bytes": 4916,
+      "frozen_in": [
+        "training_freeze"
+      ],
+      "path": "test/config/flowbench_confirmatory_20261202.json",
+      "retrieved_from": "/mnt/project/perun2601449/dp_llm_cfd/test/config/flowbench_confirmatory_20261202.json",
+      "sha256": "85c03e61df05036063a627e9ba381476849d1545c5653c3bc1e3f342e34cc44e"
+    },
+    {
+      "bytes": 962,
+      "frozen_in": [
+        "training_freeze"
+      ],
+      "path": "test/config/llm_configurator_v3_20261021.json",
+      "retrieved_from": "/mnt/project/perun2601449/dp_llm_cfd/test/config/llm_configurator_v3_20261021.json",
+      "sha256": "11df0b1e4f6c44fe0694fa7f2499bd0a8ce2828fd54d92a8c729c7c6ad618309"
+    },
+    {
+      "bytes": 1094,
+      "frozen_in": [
+        "training_freeze"
+      ],
+      "path": "test/confirmatory_extension_20261202_v1/power_plan.json",
+      "retrieved_from": "/mnt/project/perun2601449/dp_llm_cfd/test/confirmatory_extension_20261202_v1/power_plan.json",
+      "sha256": "f5337c24dc00dcdc5df388503a560c157fd058a96562dc97dacf02fb270ae229"
+    },
+    {
+      "bytes": 3237,
+      "frozen_in": [
+        "training_freeze"
+      ],
+      "path": "test/confirmatory_extension_20261202_v1/protokol.txt",
+      "retrieved_from": "/mnt/project/perun2601449/dp_llm_cfd/test/confirmatory_extension_20261202_v1/protokol.txt",
+      "sha256": "75f542f18e5d6d350a2f72c0900a078d30b449305b464f26603f89ade1a77028"
+    },
+    {
+      "bytes": 3555,
+      "frozen_in": [
+        "measurement_authorization"
+      ],
+      "path": "test/confirmatory_extension_20261202_v1/test_measurement_protocol.txt",
+      "retrieved_from": "/mnt/project/perun2601449/dp_llm_cfd/test/confirmatory_extension_20261202_v1/test_measurement_protocol.txt",
+      "sha256": "942134d1a84d49936a36d5144f65a0c4422ad0d7b8465cabb2719e33ada1036b"
+    },
+    {
+      "bytes": 8943,
+      "frozen_in": [
+        "training_freeze"
+      ],
+      "path": "test/llm/allocation_budget.py",
+      "retrieved_from": "/mnt/project/perun2601449/dp_llm_cfd/test/llm/allocation_budget.py",
+      "sha256": "99e7e7328b727b05079dee3d182b28799683e369c40da0997234c73592d7c8f9"
+    },
+    {
+      "bytes": 8084,
+      "frozen_in": [
+        "measurement_authorization"
+      ],
+      "path": "test/llm/collect_confirmatory_measurement_v1.py",
+      "retrieved_from": "/mnt/project/perun2601449/dp_llm_cfd/test/llm/collect_confirmatory_measurement_v1.py",
+      "sha256": "7dcb6428b0df6a7dce525e439248df36464af69f894392e525870697e82cfb1c"
+    },
+    {
+      "bytes": 6865,
+      "frozen_in": [
+        "training_freeze"
+      ],
+      "path": "test/llm/configurator_contract_v3.py",
+      "retrieved_from": "/mnt/project/perun2601449/dp_llm_cfd/test/llm/configurator_contract_v3.py",
+      "sha256": "73983f4a52458e8146766b25203f918b441fd406800bc82db0a403b07dcd36d1"
+    },
+    {
+      "bytes": 1060,
+      "frozen_in": [
+        "training_freeze"
+      ],
+      "path": "test/llm/configurator_transport_v1.py",
+      "retrieved_from": "/mnt/project/perun2601449/dp_llm_cfd/test/llm/configurator_transport_v1.py",
+      "sha256": "08a4fda7e77825d0c36dc339842ed68cfe23f0c4ad9bc03759a1cf7c3145fa6d"
+    },
+    {
+      "bytes": 11115,
+      "frozen_in": [
+        "training_freeze"
+      ],
+      "path": "test/llm/confirmatory_execution.py",
+      "retrieved_from": "/mnt/project/perun2601449/dp_llm_cfd/test/llm/confirmatory_execution.py",
+      "sha256": "a96d691ff91d22b16bdbafbaa9a336efa049d6d3eb6c1fbe9984c0a84d8ce1bc"
+    },
+    {
+      "bytes": 14286,
+      "frozen_in": [
+        "measurement_authorization"
+      ],
+      "path": "test/llm/confirmatory_measurement_gate_v1.py",
+      "retrieved_from": "/mnt/project/perun2601449/dp_llm_cfd/test/llm/confirmatory_measurement_gate_v1.py",
+      "sha256": "7e9a9358ba3653c0478fe8c5986070a358f7a1e6b7cac0a18d304fe877c20bd6"
+    },
+    {
+      "bytes": 13576,
+      "frozen_in": [
+        "training_freeze"
+      ],
+      "path": "test/llm/confirmatory_protocol.py",
+      "retrieved_from": "/mnt/project/perun2601449/dp_llm_cfd/test/llm/confirmatory_protocol.py",
+      "sha256": "71ce39c0dfc56c25ca4c5d40b9dc4dca49aa38273c10ae53c727f60cc34bb87a"
+    },
+    {
+      "bytes": 3089,
+      "frozen_in": [
+        "training_freeze",
+        "measurement_authorization"
+      ],
+      "path": "test/llm/confirmatory_statistics.py",
+      "retrieved_from": "/mnt/project/perun2601449/dp_llm_cfd/test/llm/confirmatory_statistics.py",
+      "sha256": "af9bb0c28e7102959f89d21acd6a0e636009c696ee5823701a9220abe59aa948"
+    },
+    {
+      "bytes": 8406,
+      "frozen_in": [
+        "training_freeze"
+      ],
+      "path": "test/llm/confirmatory_submit.py",
+      "retrieved_from": "/mnt/project/perun2601449/dp_llm_cfd/test/llm/confirmatory_submit.py",
+      "sha256": "853797fef308d61a4e88a9a753269e53a1a1d7e26059b1b0084a533bcdab41c3"
+    },
+    {
+      "bytes": 11103,
+      "frozen_in": [
+        "training_freeze"
+      ],
+      "path": "test/llm/confirmatory_workflow.py",
+      "retrieved_from": "/mnt/project/perun2601449/dp_llm_cfd/test/llm/confirmatory_workflow.py",
+      "sha256": "cadd076307fff134a5977463943590c127368477ab2d4e8353a080c495cb265a"
+    },
+    {
+      "bytes": 7842,
+      "frozen_in": [
+        "training_freeze"
+      ],
+      "path": "test/llm/freeze_confirmatory_release.py",
+      "retrieved_from": "/mnt/project/perun2601449/dp_llm_cfd/test/llm/freeze_confirmatory_release.py",
+      "sha256": "1b4ea96ec370681c0ee071ed33b6d43920257c3f705302dee85c09aac6f02c69"
+    },
+    {
+      "bytes": 12402,
+      "frozen_in": [
+        "training_freeze"
+      ],
+      "path": "test/llm/persistent_search.py",
+      "retrieved_from": "/mnt/project/perun2601449/dp_llm_cfd/test/llm/persistent_search.py",
+      "sha256": "82bd2c23af705df28dc7db0b16fd1cd23e4bfee07d1c8b23876ec15d3b63e406"
+    },
+    {
+      "bytes": 1866,
+      "frozen_in": [
+        "training_freeze"
+      ],
+      "path": "test/llm/propose_configuration_transport_v1.py",
+      "retrieved_from": "/mnt/project/perun2601449/dp_llm_cfd/test/llm/propose_configuration_transport_v1.py",
+      "sha256": "1799e79456b4fb89368297ad5dd4145913b0a33d0455ee9d93049b04735e2784"
+    },
+    {
+      "bytes": 6077,
+      "frozen_in": [
+        "training_freeze"
+      ],
+      "path": "test/llm/propose_configuration_v3.py",
+      "retrieved_from": "/mnt/project/perun2601449/dp_llm_cfd/test/llm/propose_configuration_v3.py",
+      "sha256": "bf5df494ac08311d1eedd462268a501555badd9923efa0a5b75a811361b5c828"
+    },
+    {
+      "bytes": 3164,
+      "frozen_in": [
+        "measurement_authorization"
+      ],
+      "path": "test/llm/review_failed_measurement_preflight_v1.py",
+      "retrieved_from": "/mnt/project/perun2601449/dp_llm_cfd/test/llm/review_failed_measurement_preflight_v1.py",
+      "sha256": "0a59b1836a4962a4fedad54a3aeb11f150bb1eb6f1d13b89cdbbcc2323786851"
+    },
+    {
+      "bytes": 6896,
+      "frozen_in": [
+        "training_freeze"
+      ],
+      "path": "test/llm/search_controls.py",
+      "retrieved_from": "/mnt/project/perun2601449/dp_llm_cfd/test/llm/search_controls.py",
+      "sha256": "150470a93e972b617544cd47c6bdb5c7a63867b3788262184f8575996e57dc01"
+    },
+    {
+      "bytes": 1928,
+      "frozen_in": [
+        "training_freeze"
+      ],
+      "path": "test/llm/sequential_feedback.py",
+      "retrieved_from": "/mnt/project/perun2601449/dp_llm_cfd/test/llm/sequential_feedback.py",
+      "sha256": "3cc10cda91462bad303449e8cb3767883b8a30eee0b3470f9db58779d8397482"
+    },
+    {
+      "bytes": 2364,
+      "frozen_in": [
+        "training_freeze"
+      ],
+      "path": "test/llm/settle_allocation_uid.py",
+      "retrieved_from": "/mnt/project/perun2601449/dp_llm_cfd/test/llm/settle_allocation_uid.py",
+      "sha256": "9d9574f5ad55a44ae8ac2ff88d36d153aab3b88a64476336b02fd649cd6456ac"
+    },
+    {
+      "bytes": 15153,
+      "frozen_in": [
+        "training_freeze"
+      ],
+      "path": "test/llm/smoke_local_configurator.py",
+      "retrieved_from": "/mnt/project/perun2601449/dp_llm_cfd/test/llm/smoke_local_configurator.py",
+      "sha256": "5609bfab57f78e27e9369a861a1ef6f6929ad7479b5ce482d30b8396b30331b1"
+    },
+    {
+      "bytes": 10407,
+      "frozen_in": [
+        "measurement_authorization"
+      ],
+      "path": "test/llm/submit_confirmatory_measurement_v1.py",
+      "retrieved_from": "/mnt/project/perun2601449/dp_llm_cfd/test/llm/submit_confirmatory_measurement_v1.py",
+      "sha256": "b6641769e9055475226501d91ebe8b6a2008c3056096ff07224bb09a20fe16c1"
+    },
+    {
+      "bytes": 1536,
+      "frozen_in": [
+        "measurement_authorization"
+      ],
+      "path": "test/llm/test_confirmatory_measurement_v1.py",
+      "retrieved_from": "/mnt/project/perun2601449/dp_llm_cfd/test/llm/test_confirmatory_measurement_v1.py",
+      "sha256": "cb84a4a601b12a36cba41bfc747bde67f2e9f16e4aa1e5bae764b4c2ddad4eb2"
+    },
+    {
+      "bytes": 5029,
+      "frozen_in": [
+        "training_freeze"
+      ],
+      "path": "test/llm/test_confirmatory_protocol.py",
+      "retrieved_from": "/mnt/project/perun2601449/dp_llm_cfd/test/llm/test_confirmatory_protocol.py",
+      "sha256": "9b931ecee6c8576417767c2f068ca78b3dece1094d86e1dcf7d8ffeff4785abf"
+    },
+    {
+      "bytes": 1325,
+      "frozen_in": [
+        "training_freeze"
+      ],
+      "path": "test/llm/test_confirmatory_statistics.py",
+      "retrieved_from": "/mnt/project/perun2601449/dp_llm_cfd/test/llm/test_confirmatory_statistics.py",
+      "sha256": "1445583806f8fa43edd1b39b037928a94ed75bc9221dfacf9f15d48e7d9f36ad"
+    },
+    {
+      "bytes": 3273,
+      "frozen_in": [
+        "training_freeze"
+      ],
+      "path": "test/llm/test_confirmatory_workflow.py",
+      "retrieved_from": "/mnt/project/perun2601449/dp_llm_cfd/test/llm/test_confirmatory_workflow.py",
+      "sha256": "776b1f6ea46aba9dc2c0a4062484d4b8a4075e57dff650d5eaaccb45e2a15f94"
+    },
+    {
+      "bytes": 669,
+      "frozen_in": [
+        "training_freeze"
+      ],
+      "path": "test/scripts/120_confirmatory_worker.sbatch",
+      "retrieved_from": "/mnt/project/perun2601449/dp_llm_cfd/test/scripts/120_confirmatory_worker.sbatch",
+      "sha256": "47c09c76667338b8d48519270a72ba5aded4f7d3e310d0c961c0bc3fe1656c83"
+    },
+    {
+      "bytes": 778,
+      "frozen_in": [
+        "measurement_authorization"
+      ],
+      "path": "test/scripts/121_confirmatory_measurement.sbatch",
+      "retrieved_from": "/mnt/project/perun2601449/dp_llm_cfd/test/scripts/121_confirmatory_measurement.sbatch",
+      "sha256": "ede19a1cee7a24cf299d73d9bbae971687dc8425b3b99e90fb4ae946e182e9d0"
+    },
+    {
+      "bytes": 712,
+      "frozen_in": [
+        "measurement_recovery_authorization"
+      ],
+      "path": "test/scripts/122_confirmatory_measurement_recovery.sbatch",
+      "retrieved_from": "/mnt/project/perun2601449/dp_llm_cfd/test/scripts/122_confirmatory_measurement_recovery.sbatch",
+      "sha256": "487c97b302afb11ee27f45019f5eb030734e46da91a43aacfb1639e08596d0bd"
+    },
+    {
+      "bytes": 1134,
+      "frozen_in": [
+        "training_freeze",
+        "measurement_authorization"
+      ],
+      "path": "test/training/flowbench_physics.py",
+      "retrieved_from": "/mnt/project/perun2601449/dp_llm_cfd/test/training/flowbench_physics.py",
+      "sha256": "dd26b896c30a7a0ccc317f562b19c2dd2119de34860076101ed3cd0e7a7a24e7"
+    },
+    {
+      "bytes": 3815,
+      "frozen_in": [
+        "training_freeze",
+        "measurement_authorization"
+      ],
+      "path": "test/training/flowbench_protocol_metrics.py",
+      "retrieved_from": "/mnt/project/perun2601449/dp_llm_cfd/test/training/flowbench_protocol_metrics.py",
+      "sha256": "e4f0d2e6d89dd76e52a021655e2a75b2eb1f92a164345fc2bd05823010de56a2"
+    },
+    {
+      "bytes": 5746,
+      "frozen_in": [
+        "training_freeze",
+        "measurement_authorization"
+      ],
+      "path": "test/training/fno_model.py",
+      "retrieved_from": "/mnt/project/perun2601449/dp_llm_cfd/test/training/fno_model.py",
+      "sha256": "286fc76f885ffb365be9a8bf76acec71e15853ae816c6a1f820be30447477bf4"
+    },
+    {
+      "bytes": 10306,
+      "frozen_in": [
+        "measurement_authorization"
+      ],
+      "path": "test/training/measure_confirmatory_accuracy_v1.py",
+      "retrieved_from": "/mnt/project/perun2601449/dp_llm_cfd/test/training/measure_confirmatory_accuracy_v1.py",
+      "sha256": "2ee962d1d63befb21602223cac9dc563750fd65e60a8b1b5d0ec64e81c5ea070"
+    },
+    {
+      "bytes": 2539,
+      "frozen_in": [
+        "measurement_recovery_authorization"
+      ],
+      "path": "test/training/recover_confirmatory_accuracy_group_v1.py",
+      "retrieved_from": "/mnt/project/perun2601449/dp_llm_cfd/test/training/recover_confirmatory_accuracy_group_v1.py",
+      "sha256": "fd3c44fe76fde0b3a7ca935a002b980d3bc6fb3fe48f4f21ebcd7f9a2df57a7a"
+    },
+    {
+      "bytes": 4470,
+      "frozen_in": [
+        "training_freeze"
+      ],
+      "path": "test/training/train_flowbench_confirmatory.py",
+      "retrieved_from": "/mnt/project/perun2601449/dp_llm_cfd/test/training/train_flowbench_confirmatory.py",
+      "sha256": "5f0fafcf3f168d8f7a29d308ba29d5f0f0376d28ee2340bb62ee6a4a9f05420d"
+    },
+    {
+      "bytes": 9444,
+      "frozen_in": [
+        "training_freeze"
+      ],
+      "path": "test/training/train_flowbench_protocol.py",
+      "retrieved_from": "/mnt/project/perun2601449/dp_llm_cfd/test/training/train_flowbench_protocol.py",
+      "sha256": "b1575230442c7a71e4dd9ad1b07f6327d30abff81be576310427e74c47155dae"
+    },
+    {
+      "bytes": 11220,
+      "frozen_in": [
+        "training_freeze",
+        "measurement_authorization"
+      ],
+      "path": "test/training/train_flowbench_smoke.py",
+      "retrieved_from": "/mnt/project/perun2601449/dp_llm_cfd/test/training/train_flowbench_smoke.py",
+      "sha256": "8030d5f0ba7de270367a69659e9cccba45f52d2e41e8ddf90c8844e83098c15b"
+    }
+  ],
+  "status": "ALL_FROZEN_SOURCES_VERIFIED",
+  "training_freeze_sha256": "445d3f3c41e161b9074f553ad77bae6f7bb8bc89da110bb4c88ab6abe7895fd2",
+  "training_freeze_source_count": 39,
+  "unique_source_count": 49
+}

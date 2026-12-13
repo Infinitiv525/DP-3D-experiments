@@ -1,0 +1,105 @@
+{
+  "status": "LOCAL_MODEL_VERIFIED",
+  "spec": {
+    "label": "ministral3_8b",
+    "repo": "mistralai/Ministral-3-8B-Instruct-2512",
+    "revision": "5b26027e7b19eeb4b7352e1fed3926375dd2cb4d",
+    "license": "apache-2.0",
+    "loader": "mistral3_dequantize_fp8"
+  },
+  "path": "/mnt/project/perun2601449/dp_llm_cfd/public_models/llm_feasibility/ministral3_8b/5b26027e7b19eeb4b7352e1fed3926375dd2cb4d",
+  "download_bytes": 20875282355,
+  "download_and_verification_seconds": 88.63875154699781,
+  "files": [
+    {
+      "file": "README.md",
+      "bytes": 20311,
+      "sha256": "2f37208c16b180cfcc12f94c1a61dd720c5d8106ec3802d7e20c6818dcde5044",
+      "official_lfs_sha256": null
+    },
+    {
+      "file": "SYSTEM_PROMPT.txt",
+      "bytes": 2361,
+      "sha256": "0a735af35f974ddfc9fc87c6cb64ee096e833a22deeba131b84463d7efc23544",
+      "official_lfs_sha256": null
+    },
+    {
+      "file": "chat_template.jinja",
+      "bytes": 11912,
+      "sha256": "74eeb55fd3341286ec3fd44e902b7120721acc81cd394e96b431f85e93a1ea56",
+      "official_lfs_sha256": null
+    },
+    {
+      "file": "config.json",
+      "bytes": 1903,
+      "sha256": "196c38570bb4bc8168a59cc0189c9a9b9974be8dcca6b46dfc109dbd250c01aa",
+      "official_lfs_sha256": null
+    },
+    {
+      "file": "consolidated.safetensors",
+      "bytes": 10420633176,
+      "sha256": "ab5e41c341ac8331e653f572218e6bf29082b2360c0207c1f84d9a3c963b27fe",
+      "official_lfs_sha256": "ab5e41c341ac8331e653f572218e6bf29082b2360c0207c1f84d9a3c963b27fe"
+    },
+    {
+      "file": "generation_config.json",
+      "bytes": 131,
+      "sha256": "e0923390059f84a9180b00e5501778acc45ea9856cd7f2fd68208b360927c677",
+      "official_lfs_sha256": null
+    },
+    {
+      "file": "model-00001-of-00003.safetensors",
+      "bytes": 4983094790,
+      "sha256": "5a4d6e02534a2a10ce9b54ee1d91020617429d348f09de4cf912bcae362a9fc9",
+      "official_lfs_sha256": "5a4d6e02534a2a10ce9b54ee1d91020617429d348f09de4cf912bcae362a9fc9"
+    },
+    {
+      "file": "model-00002-of-00003.safetensors",
+      "bytes": 4992892530,
+      "sha256": "ca3b3df6c15e1f1e19977b1bb3e1bb8ec77798c2687f0dd87337b0737002f619",
+      "official_lfs_sha256": "ca3b3df6c15e1f1e19977b1bb3e1bb8ec77798c2687f0dd87337b0737002f619"
+    },
+    {
+      "file": "model-00003-of-00003.safetensors",
+      "bytes": 444667504,
+      "sha256": "ee2a5e33fe9dfdc8c013aa856fbafcb1bb9b4168f96ddef9484baa23adcb5d35",
+      "official_lfs_sha256": "ee2a5e33fe9dfdc8c013aa856fbafcb1bb9b4168f96ddef9484baa23adcb5d35"
+    },
+    {
+      "file": "model.safetensors.index.json",
+      "bytes": 103195,
+      "sha256": "91360719f4ce9383f46bb5750cd0b8cb4aec070dd8804c11ed94585a9924409b",
+      "official_lfs_sha256": null
+    },
+    {
+      "file": "params.json",
+      "bytes": 1185,
+      "sha256": "3d7e9a056d06e624e5b2fa81c74c4c58640cd8449f4f864c5da8133118a0b96d",
+      "official_lfs_sha256": null
+    },
+    {
+      "file": "processor_config.json",
+      "bytes": 976,
+      "sha256": "ece2373c2ae391bce18785a1810543bc6173a1f28b6767cffab2c35dbea5f002",
+      "official_lfs_sha256": null
+    },
+    {
+      "file": "tekken.json",
+      "bytes": 16753784,
+      "sha256": "600bb27946565481ecf51ba8aee252e49b9a68507866080ac9c30185bb312843",
+      "official_lfs_sha256": "600bb27946565481ecf51ba8aee252e49b9a68507866080ac9c30185bb312843"
+    },
+    {
+      "file": "tokenizer.json",
+      "bytes": 17077420,
+      "sha256": "99cf274236c60277fcfad861a5a1007518687ad06ba8938760f50b55ffa0b1ef",
+      "official_lfs_sha256": "99cf274236c60277fcfad861a5a1007518687ad06ba8938760f50b55ffa0b1ef"
+    },
+    {
+      "file": "tokenizer_config.json",
+      "bytes": 21177,
+      "sha256": "4a05af595aa11c3436d3b68a616219ae99b303426f708a12b31bc9ce32530728",
+      "official_lfs_sha256": null
+    }
+  ]
+}

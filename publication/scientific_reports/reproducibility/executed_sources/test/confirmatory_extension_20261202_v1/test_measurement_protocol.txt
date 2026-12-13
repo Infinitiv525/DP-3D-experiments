@@ -1,0 +1,62 @@
+JEDNORAZOVÉ TESTOVACIE MERANIE POTVRDZUJÚCEHO 3-D FNO/LLM EXPERIMENTU
+====================================================================
+
+Účel
+-----
+Po úplnom uzamknutí 90 hľadaní a 235 finálnych fyzických FNO sietí sa všetky
+siete presne raz vyhodnotia na držanej testovacej množine. Po otvorení testu sa
+už nesmie meniť architektúra, konfigurácia, checkpoint, výber víťaza, počet
+opakovaní ani štatistický postup. Výsledky sa zaznamenajú bez ohľadu na smer.
+
+Povolenie a zámok
+-----------------
+Používateľ 2026-12-03 odpovedal „Ano suhlasim“ na výslovnú otázku, či povoľuje
+jednorazové otvorenie testovacej množiny a finálne štatistické vyhodnotenie.
+Pred numerickým importom sa uzamknú hashe katalógu, 235 checkpointov, 455
+logických referencií, splitu, normalizácie, hodnotiaceho kódu a štatistiky.
+
+Validačný preflight
+-------------------
+Najprv sa na 15 validačných prípadoch (jeden z každej geometrie) overia dva
+uzamknuté checkpointy, načítanie modelu, normalizácia, tlaková kalibrácia,
+fluid maska a metriky. Preflight nesmie čítať testovacie cieľové polia. Ak
+zlyhá, testovacia fáza sa nespustí a automatické opakovanie nie je povolené.
+
+Testovacie meranie
+------------------
+Test obsahuje 150 prípadov: 15 geometrií krát 10 Reynoldsových čísel. 235
+fyzických checkpointov sa rozdelí do piatich vopred určených skupín po 47.
+Každý checkpoint sa vyhodnotí na všetkých 150 prípadoch. Uložia sa riadky pre
+každý prípad, agregácie pre každú geometriu, velocity error, pressure error,
+S = (velocity error + pressure error)/2 a divergence diagnostika. Presné
+duplicity používajú ten istý fyzický výsledok a nevydávajú sa za nové nezávislé
+meranie. Neúspešná testovacia skupina sa automaticky neopakuje.
+
+Primárna štatistika
+-------------------
+Z 455 logických referencií sa zostaví tensor
+6 metód x 15 geometrií x 15 nových search opakovaní x 5 finálnych semien.
+Geometrie a semená sa najprv spriemerujú v rámci každého search opakovania.
+Štyri vopred určené LLM mínus TPE kontrasty sa otestujú presným obojstranným
+párovým sign-flip testom cez všetkých 32 768 priradení znamienok. Familywise
+alfa 0,05 sa kontroluje Bonferroniho korekciou. Efekty dostanú vopred určené
+98,75 % párové bootstrapové intervaly s 10 000 replikáciami a seed 520001.
+Pôvodné tri pilotné opakovania sa do primárnej inferencie nezahrnú.
+
+Výpočtová a dátová bezpečnosť
+-----------------------------
+Jeden validačný preflight má limit 900 GPU-s. Päť accuracy skupín má po 7200
+GPU-s a celý ich rozpočet sa rezervuje pred prvým otvorením testu. Každá úloha
+je odoslaná s --no-requeue a najprv na hold. Testovacie ID sú sprístupnené iba
+cez fail-closed wrapper. Výstupy, job identity, runtime, summary a hashe sa
+archivujú. Táto fáza netrénuje ani neupravuje žiadnu sieť.
+
+Revízia 2
+---------
+Prvý validačný preflight skončil ešte pri importe nepoužitého pomocného modulu,
+pretože numerické prostredie neobsahovalo balík psutil. Nevznikol authorization
+claim ani výstupný priečinok a neboli otvorené žiadne validačné alebo testovacie
+ID či polia. Zlyhanie bolo samostatne uzavreté a jeho stdout/stderr hashe sú
+uložené v interrupted_preflight_review.json. Revízia 2 používa atómový zapisovač
+priamo z measurement gate a neimportuje daný pomocný modul. Všetky ostatné
+modely, dáta, metriky, rozdelenie skupín, rozpočty a štatistika ostávajú rovnaké.
