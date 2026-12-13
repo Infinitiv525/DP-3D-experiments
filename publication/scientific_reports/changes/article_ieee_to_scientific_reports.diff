@@ -142,7 +142,7 @@
  
  \subsection{Search, Selection, and Final Training}
  Each adaptive method received 15 independent search repeats and 12 counted
-@@ -400,14 +338,17 @@
+@@ -400,14 +338,29 @@
  retained in the machine-readable record. Fig.~\ref{fig:workflow} summarizes the
  frozen protocol.
  
@@ -159,10 +159,22 @@
 +
 +\paragraph*{Software preparation}
 +Software preparation included AI-assisted code development as disclosed in the Acknowledgements. The authors verified the executed implementation, numerical outputs, and statistical analysis.
++
++\paragraph*{Code availability}
++The executed source files for FNO training, local LLM configuration, and
++held-out evaluation are available in the
++\href{https://github.com/Infinitiv525/DP-3D-experiments/tree/663f88bba32c64af2b46e0c0f6da3fd3adf7ece7/publication/scientific_reports/reproducibility}{Scientific Reports reproducibility archive}
++of the versioned research repository \cite{tomascik2026repository}.
++The archive includes the original prompt, configuration files, environment
++records, and SHA-256 manifests verified against the frozen experiment records.
++Statistical reproduction scripts and inputs are available in the accompanying
++artifact release \cite{tomascik2026artifacts}. Full execution requires the
++external inputs and computational environment described in
++Section~\ref{sec:reproducibility}.
  
  \section{Evaluation and Statistical Analysis}
  \label{sec:evaluation}
-@@ -507,18 +448,19 @@
+@@ -507,18 +460,19 @@
  
  \subsection{Held-Out Predictive Accuracy}
  TPE obtained the lowest mean score and pressure error
@@ -185,7 +197,7 @@
  \midrule
  Manual & 0.2543 & \textbf{0.1172} & 0.3915 & +39.1\% \\
  Random & 0.2127 & 0.1228 & 0.3026 & +16.4\% \\
-@@ -529,16 +471,7 @@
+@@ -529,16 +483,7 @@
  Granite-3.3-8B & 0.2449 & 0.1253 & 0.3644 & +34.0\% \\
  \bottomrule
  \end{tabular}
@@ -203,7 +215,7 @@
  
  \subsection{Primary LLM--TPE Contrasts}
  All four LLM method means had higher final test error than TPE
-@@ -550,17 +483,19 @@
+@@ -550,17 +495,19 @@
  main experiment, TPE outperformed all four LLM selectors under the stated
  conditional inference.
  
@@ -226,7 +238,7 @@
  \midrule
  Qwen3-8B & 0.06178 & [0.04916, 0.07492] & 0.0000610 & 0.000244 & 15/15 \\
  Ministral-3-8B & 0.05090 & [0.03319, 0.06772] & 0.0001221 & 0.000488 & 14/15 \\
-@@ -568,11 +503,11 @@
+@@ -568,11 +515,11 @@
  Granite-3.3-8B & 0.06206 & [0.04819, 0.07602] & 0.0000610 & 0.000244 & 15/15 \\
  \bottomrule
  \end{tabular}
@@ -242,7 +254,7 @@
  \caption{Prespecified paired effects. Horizontal bars are paired-repeat 98.75\%
  bootstrap intervals; colored points show the 15 paired search-repeat effects.
  Positive differences favor TPE.}
-@@ -588,13 +523,15 @@
+@@ -588,13 +535,15 @@
  15 searches for both Ministral and Granite, five for Phi, two for Qwen and
  random search, and none for TPE.
  
@@ -260,7 +272,7 @@
  \midrule
  Random & 12.00 & 0/135 & 2/15 & 123.86 & 0 \\
  TPE & 12.00 & 0/135 & 0/15 & 124.10 & 0 \\
-@@ -604,9 +541,9 @@
+@@ -604,9 +553,9 @@
  Granite-3.3-8B & 3.67 & 115/125 & 10/15 & 118.06 & 14.62 \\
  \bottomrule
  \end{tabular}
@@ -273,7 +285,7 @@
  \centering
  \includegraphics[width=0.89\textwidth]{article_figures/fig4_search_trajectories.png}
  \caption{Best validation score observed after each counted trial. Lines show
-@@ -614,7 +551,7 @@
+@@ -614,7 +563,7 @@
  repeats; they are not confidence intervals. The first three trials were common
  starts, and repeated LLM proposals consumed the budget.}
  \label{fig:search}
@@ -282,7 +294,7 @@
  
  Repeated proposals are a plausible mechanism for poor sample efficiency, but
  the frozen experiment does not establish causality. Each duplicate was trained
-@@ -623,31 +560,13 @@
+@@ -623,31 +572,13 @@
  common starts, whereas several LLM trajectories plateaued.
  
  A post-experiment descriptive audit classified every adaptive LLM proposal
@@ -315,7 +327,7 @@
  
  \subsection{Training Horizon and Checkpoint Selection}
  Figure~\ref{fig:training} summarizes all 235 physical final trainings. Median
-@@ -660,14 +579,14 @@
+@@ -660,14 +591,14 @@
  fixed short-horizon HPO comparison. It does not show that the same ranking
  would persist after longer training or with a larger FNO.
  
@@ -332,7 +344,7 @@
  
  \subsection{Qualitative Flow-Field Illustration}
  Figure~\ref{fig:flow} shows an actual held-out prediction retained from the
-@@ -682,7 +601,7 @@
+@@ -682,7 +613,7 @@
  discrepancies are more pronounced, consistent with $E_U=0.101$ and
  $E_p=0.261$ for this example.
  
@@ -341,7 +353,7 @@
  \centering
  \includegraphics[width=0.99\textwidth]{article_figures/fig8_final_flow_case.png}
  \caption{Central $z$-plane of a rule-selected preliminary TPE prediction on a
-@@ -691,7 +610,7 @@
+@@ -691,7 +622,7 @@
  cells, are $E_U=0.101$, $E_p=0.261$, and $S=0.181$. The case is illustrative
  and excluded from primary inference.}
  \label{fig:flow}
@@ -350,7 +362,7 @@
  
  \subsection{Validity and Decision Overhead}
  Of 540 counted LLM decision slots, 528 produced a valid configuration, nine
-@@ -702,18 +621,9 @@
+@@ -702,18 +633,9 @@
  rationale, expected effect, risk, and evidence fields.
  
  The LLM decision process added a mean 8.35--14.62 min per repeat to roughly
@@ -370,7 +382,7 @@
  
  \subsection{Architecture-Level FNO Inference Latency}
  In the separate 70-network preliminary latency audit, the worst
-@@ -727,15 +637,6 @@
+@@ -727,15 +649,6 @@
  surrogates execute rapidly on the tested H200 setup; it does not imply that LLM
  configuration caused the speed or establish application-independent real-time
  suitability.
@@ -386,7 +398,22 @@
  
  \section{Discussion}
  \label{sec:discussion}
-@@ -874,27 +775,14 @@
+@@ -839,9 +752,11 @@
+ \cite{tomascik2026repository,tomascik2026artifacts}. The supplement explicitly
+ separates reproduction of statistics from end-to-end reproduction of search,
+ training, and measurement. The executed full-source manifest records the exact
+-protocol, model revisions, prompt contract, entry points, and SHA-256 values;
+-the corresponding executed sources must be included in the next public archive
+-revision before end-to-end reproducibility is claimed. Full retraining also
++protocol, model revisions, prompt contract, entry points, and SHA-256 values.
++The corresponding executed sources and supporting metadata are included in
++the repository's Scientific Reports archive and have been checked against the
++frozen SHA-256 records. Source integrity was verified; a clean end-to-end
++rerun was not performed. Full retraining also
+ requires the external FlowBench inputs, a Linux/Slurm environment, and an
+ NVIDIA H200-class GPU.
+ 
+@@ -874,27 +789,14 @@
  supports future tests of hybrid, diversity-constrained, or task-specialized
  LLM--optimizer designs rather than unmodified direct candidate generation.
  
@@ -422,7 +449,7 @@
  
  \section*{Acknowledgment}
  The authors thank the Technical University of Ko{\v{s}}ice for access to the
-@@ -905,33 +793,24 @@
+@@ -905,33 +807,24 @@
  preparation, language editing, and LaTeX formatting. The authors verified the
  scientific content and retain full responsibility for the article.
  
@@ -510,7 +537,7 @@
 +\raggedbottom
 +\renewcommand{\thefigure}{S\arabic{figure}}
 +\renewcommand{\thetable}{S\arabic{table}}
-+\section*{Supplementary Note S1: Main Experiment Record Integrity}
++\section*{Supplementary Note: Main Experiment Record Integrity}
 +\label{app:audit}
 +Three preliminary search repeats per method were used to develop and verify the
 +protocol; each preliminary winner was evaluated with five common final-training

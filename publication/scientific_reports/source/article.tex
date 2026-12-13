@@ -350,6 +350,18 @@ and checkpoints are locked.}
 \paragraph*{Software preparation}
 Software preparation included AI-assisted code development as disclosed in the Acknowledgements. The authors verified the executed implementation, numerical outputs, and statistical analysis.
 
+\paragraph*{Code availability}
+The executed source files for FNO training, local LLM configuration, and
+held-out evaluation are available in the
+\href{https://github.com/Infinitiv525/DP-3D-experiments/tree/663f88bba32c64af2b46e0c0f6da3fd3adf7ece7/publication/scientific_reports/reproducibility}{Scientific Reports reproducibility archive}
+of the versioned research repository \cite{tomascik2026repository}.
+The archive includes the original prompt, configuration files, environment
+records, and SHA-256 manifests verified against the frozen experiment records.
+Statistical reproduction scripts and inputs are available in the accompanying
+artifact release \cite{tomascik2026artifacts}. Full execution requires the
+external inputs and computational environment described in
+Section~\ref{sec:reproducibility}.
+
 \section{Evaluation and Statistical Analysis}
 \label{sec:evaluation}
 
@@ -740,9 +752,11 @@ and scripts needed to reproduce the reported statistics
 \cite{tomascik2026repository,tomascik2026artifacts}. The supplement explicitly
 separates reproduction of statistics from end-to-end reproduction of search,
 training, and measurement. The executed full-source manifest records the exact
-protocol, model revisions, prompt contract, entry points, and SHA-256 values;
-the corresponding executed sources must be included in the next public archive
-revision before end-to-end reproducibility is claimed. Full retraining also
+protocol, model revisions, prompt contract, entry points, and SHA-256 values.
+The corresponding executed sources and supporting metadata are included in
+the repository's Scientific Reports archive and have been checked against the
+frozen SHA-256 records. Source integrity was verified; a clean end-to-end
+rerun was not performed. Full retraining also
 requires the external FlowBench inputs, a Linux/Slurm environment, and an
 NVIDIA H200-class GPU.
 

@@ -1,0 +1,39 @@
+UZAVRETIE BODOV 1, 2 A 3 PRED ODOSLANÍM DO SCIENTIFIC REPORTS
+
+1. ZDROJOVÉ SÚBORY
+
+Súbory boli prečítané priamo z Perunu bez zmeny serverových súborov
+a bez spustenia výpočtovej úlohy. Všetkých 12 položiek z pôvodného
+EXECUTED_SOURCE_MANIFEST.md sa zhoduje s historickými SHA-256 súčtami.
+Archív je rozšírený o ďalšie pôvodné zmrazené závislosti a merací kód.
+Spolu obsahuje 49 rôznych zdrojových a metadátových súborov, overených
+podľa pôvodného tréningového, meracieho a obnovovacieho záznamu.
+Preverené sú aj importy miestnych modulov. Dátové polia a váhy modelov
+sa nesťahovali. Prenos mal približne 169 kB v komprimovanej podobe.
+
+Archív a vysvetlenie: reproducibility/README.md
+Samostatné overenie: python reproducibility/verify_archive.py
+Prenosný balík: output/executed_experiment_sources.zip
+Nemenný Git commit zdrojov: 663f88bba32c64af2b46e0c0f6da3fd3adf7ece7
+
+2. DOSTUPNOSŤ KÓDU V ČLÁNKU
+
+V metodike pribudlo Code availability. Odkaz vedie priamo na uvedený
+nemenný commit zdrojového archívu. Odsek Reproducibility and Data
+Availability už neuvádza, že zdroje treba ešte doplniť. Rozlišuje
+overenie pôvodných zdrojov od celého opakovaného spustenia experimentu.
+Takéto nové spustenie sa neuskutočnilo a článok ho ani netvrdí.
+
+3. OZNAČENIE PRÍLOHY A KONTROLA
+
+Nadpis Supplementary Note S1 je zmenený na Supplementary Note.
+Samotný pôvodný text poznámky sa nemenil. V hlavnom článku nebol
+žiadny textový odkaz na Note S1, ktorý by bolo treba prečíslovať.
+Aktualizované sú PDF, LaTeX ZIP, oba diffy a dokumentácia zmien.
+Článok má 19 strán a Supplementary Information 4 strany.
+Abstrakt má pôvodných 197 slov. Výsledky, tabuľkové čísla, obrázky,
+bibliografické záznamy, poradie častí a pôvodná IEEE verzia sú zachované.
+
+Pred skutočným odoslaním zostáva administratíva časopisu a krytie APC.
+Sprievodný list sa obsahovo nemenil; jeho dátum treba nastaviť podľa
+skutočného dňa odoslania. Článok nebol odoslaný do redakcie.

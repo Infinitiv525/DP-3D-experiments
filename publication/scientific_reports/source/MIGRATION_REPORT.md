@@ -7,14 +7,15 @@ The authoritative content source is the approved IEEE manuscript
 ## Restored exactly
 
 - The complete 197-word abstract, full title, and keywords.
-- All approved scientific paragraphs from Introduction through Conclusion,
-  including all section titles and their original order.
+- All approved scientific methods, results, discussion, and conclusions,
+  including all section titles and their original order. The authorized
+  source-availability paragraph now records completed restoration accurately.
 - Separate Background, Materials and Methods before Results, Evaluation
   and Statistical Analysis, Limitations, Reproducibility and Data
   Availability, and Conclusion.
 - Original wording of every figure and table caption, the original table
   entries, the shared faculty affiliation, and Acknowledgment wording.
-- The approved appendix text, placed in Supplementary Note S1.
+- The approved appendix text, placed in an unnumbered Supplementary Note.
 
 The previous optional editorial changes were reversed: shortened abstract,
 merged sections, moved Methods, rewritten data/code availability section,
@@ -30,7 +31,7 @@ and three tables; three figures and two tables are in the supplement.
 Their text references and numbering follow those locations. The original
 appendix is in the supplement rather than in the main manuscript.
 
-Required statements for data availability, author contributions, competing
+Required statements for code availability, data availability, author contributions, competing
 interests, and correspondence remain. A short generic AI coding disclosure
 is retained in Materials and Methods as requested by the journal; the
 OpenAI Codex name appears only in the original Acknowledgment. The original
@@ -40,11 +41,27 @@ acknowledgement paragraph. Author biographies are archived as metadata.
 ## Verified
 
 `python check_migration.py` passes exact abstract equality, canonical
-scientific-body and section-order equality, all original captions,
+scientific-body equality with the authorized exceptions below, section-order
+equality, all original captions,
 verbatim appendix preservation, five unchanged numerical tables, eight
 unchanged image hashes, 28 citation keys, and byte-identical BibTeX input.
-The only exclusions from body equality are the mandatory Methods disclosure,
+The only exclusions from body equality are the two mandatory Methods
+declarations, the authorized update of the source-availability paragraph,
 float placement and formatting, and display-item references moved by quota.
+
+## Executed-source restoration
+
+Read-only retrieval from Perun restored all 12 entries of the historical
+executed-source manifest with exact SHA-256 matches. The archive also includes
+the remaining frozen training dependencies, input metadata, held-out
+measurement sources, and the two operational recovery sources: 49 distinct
+files verified against the original training/measurement records. Static
+inspection found no omitted imports of local experiment modules.
+
+`reproducibility/verify_archive.py` verifies all archived files and the original
+hash records using only the Python standard library. The source archive and
+the unchanged statistical artifact release serve different purposes. No
+clean-machine end-to-end rerun or additional experiment was performed.
 
 The main manuscript has 19 template pages; the separate supplement
 has 4. Both compile without errors, undefined references/citations,

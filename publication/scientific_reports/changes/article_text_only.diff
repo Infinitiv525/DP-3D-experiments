@@ -1,23 +1,43 @@
 --- Approved IEEE article - narrative text
 +++ Scientific Reports article - narrative text
-@@ -247,2 +247,7 @@
+@@ -247,2 +247,16 @@
  
 +Software preparation
 +
 +Software preparation included AI-assisted code development as disclosed in the Acknowledgements.
 +The authors verified the executed implementation, numerical outputs, and statistical analysis.
 +
++Code availability
++
++The executed source files for FNO training, local LLM configuration, and held-out evaluation are
++available in the Scientific Reports reproducibility archive of the versioned research repository
++[25]. The archive includes the original prompt, configuration files, environment records, and
++SHA-256 manifests verified against the frozen experiment records. Statistical reproduction
++scripts and inputs are available in the accompanying artifact release [26]. Full execution
++requires the external inputs and computational environment described in Section 8.
++
  Evaluation and Statistical Analysis
-@@ -529,2 +534,8 @@
+@@ -501,5 +515,7 @@
+ manifest records the exact protocol, model revisions, prompt contract, entry points, and SHA-256
+-values; the corresponding executed sources must be included in the next public archive revision
+-before end-to-end reproducibility is claimed. Full retraining also requires the external
+-FlowBench inputs, a Linux/Slurm environment, and an NVIDIA H200-class GPU.
++values. The corresponding executed sources and supporting metadata are included in the
++repository's Scientific Reports archive and have been checked against the frozen SHA-256
++records. Source integrity was verified; a clean end-to-end rerun was not performed. Full
++retraining also requires the external FlowBench inputs, a Linux/Slurm environment, and an NVIDIA
++H200-class GPU.
+ 
+@@ -529,2 +545,8 @@
  
 +Data availability
 +
 +FlowBench inputs are available from the dataset authors [9]. The frozen experimental records and
 +statistical reproduction materials are available in the versioned research repository and
-+artifact release [27, 28]. Access and reproduction details are provided in Section 8.
++artifact release [25, 26]. Access and reproduction details are provided in Section 8.
 +
  Acknowledgment
-@@ -538 +549,16 @@
+@@ -538 +560,16 @@
  
 +Author contributions
 +

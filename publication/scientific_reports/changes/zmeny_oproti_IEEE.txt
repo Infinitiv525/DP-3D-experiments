@@ -9,7 +9,8 @@ Aktuálna verzia: sn-article-template/article.tex a supplementary.tex.
 - Pôvodný 197-slovný abstrakt je obnovený doslova. Nemenili sa ani
   jeho názvy modelov, p-hodnota, formulácie či označenie GPU-resident p99.
 - Plný názov a pôvodné kľúčové slová sú rovnaké.
-- Odborné odseky od Introduction po Conclusion a ich poradie sú rovnaké.
+- Metódy, výsledky, diskusia, závery a poradie častí zostávajú rovnaké.
+  Výnimkou sú povinné vyhlásenia a schválená aktualizácia dostupnosti kódu.
 - Pôvodné poradie hlavných častí je obnovené:
   Introduction;
   Background and Related Work;
@@ -76,7 +77,7 @@ Všetkých osem obrazových súborov a všetkých päť tabuliek je zachovaných
 4. PÔVODNÁ PRÍLOHA
 
 Celý pôvodný text Main Experiment Record Integrity je bez prepisovania
-presunutý do Supplementary Note S1. SR žiada prílohy mimo hlavného textu.
+presunutý do nečíslovanej Supplementary Note. SR žiada prílohy mimo hlavného textu.
 Rozšírené Supplementary Methods pridané prvou migráciou sa odstránili.
 Pôvodné technické reprodukčné podklady zostávajú v existujúcom archíve.
 
@@ -84,7 +85,10 @@ Pôvodné technické reprodukčné podklady zostávajú v existujúcom archíve.
 
 - Zostáva krátka samostatná Data availability, ktorá odkazuje na
   FlowBench, existujúci repozitár a pôvodný reprodukčný oddiel.
-  Pôvodný reprodukčný text tým nie je nahradený ani preformulovaný.
+  Pôvodný reprodukčný oddiel zostáva; jeho veta o chýbajúcich zdrojoch bola
+  aktualizovaná po ich overenom obnovení z Perunu.
+- V metodike je samostatné Code availability s odkazom na archív kódu,
+  promptu, konfigurácií a pôvodných záznamov prostredia a integrity.
 - Zostáva autorom potvrdené Author contributions a vyhlásenie
   The authors declare no competing interests.
 - Zostáva informácia o Supplementary Information a o korešpondencii.
@@ -100,8 +104,9 @@ Pôvodné technické reprodukčné podklady zostávajú v existujúcom archíve.
 6. OVERENIE ZHODY
 
 check_migration.py overuje celý odborný text a poradie častí po
-normalizácii medzier a technických odkazov. Výnimkou je len povinné
-metodické AI vyhlásenie a umiestnenie/zalamovanie presunutých objektov.
+normalizácii medzier a technických odkazov. Výnimkami sú povinné metodické
+AI vyhlásenie, Code availability, schválená aktualizácia odseku o obnovení
+zdrojov a umiestnenie/zalamovanie presunutých objektov.
 Samostatne overuje úplnú zhodu abstraktu, každého popisu, pôvodnej
 prílohy, čísel v tabuľkách, kontrolných súčtov obrázkov a bibliografie.
 
@@ -109,16 +114,29 @@ prílohy, čísel v tabuľkách, kontrolných súčtov obrázkov a bibliografie.
 article_ieee_to_scientific_reports.diff. Vedecké výsledky sa neprepočítali.
 Sprievodný list zostáva nezmenený.
 
+7. OBNOVENIE EXPERIMENTÁLNYCH ZDROJOV
+
+Z Perunu bolo obnovených a podľa pôvodných SHA-256 overených všetkých
+12 súborov z predchádzajúceho manifestu. Archív obsahuje aj ostatné
+zmrazené závislosti tréningu, malé vstupné metadáta, merací a obnovovací kód:
+spolu 49 rôznych súborov z pôvodných tréningových a meracích záznamov.
+Sú zachované pôvodné bajty, prompty, konfigurácie a záznamy prostredí.
+V metodike pribudlo Code availability. V reprodukčnom oddiele bola
+nahradená už neplatná veta o potrebe zdroje ešte obnoviť.
+Ide o overenie a archiváciu zdrojov; celý experiment sa znovu nespúšťal.
+Označenie Supplementary Note je bez čísla. Výsledky sa nemenili.
+Archív je v reproducibility/ a output/executed_experiment_sources.zip.
+
 KONTROLNÉ SÚČTY SHA-256
 
 ACCESS_latex_template_20260513/article.tex:
 fadd1576bdd71db5ff013d7cb74d763e06d9c4b1b7890b8021b5834d7f0a5d1f
 
 sn-article-template/article.tex:
-6c19cf63be8dd0ce32167eee644d305dd7b349d6264a7c497e952f7d42104228
+b504b80ff8c915485c8ce849c02c227a33973c6faa303d4cacf150929b2a4be7
 
 sn-article-template/supplementary.tex:
-d239104c8f63f0d7ea5d0781b135ad018a779c46b1795a132bda13a01fcc7943
+d153d5dbfd1b312cafb1c2c96ca4e860ae536a82a0a009f6390e86fbb144e7c8
 
 sn-article-template/article_references.bib:
 32e36c279dee303722ba63603e47f10ffde0fcd3506eb41ecd8504c869173ccd

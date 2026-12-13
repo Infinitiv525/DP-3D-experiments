@@ -213,21 +213,6 @@
 \newblock
   \urlprefix\url{https://huggingface.co/ibm-granite/granite-3.3-8b-instruct}.
 
-\bibitem{owen2012bootstrapping}
-\bibinfo{author}{Owen, A.~B.} \& \bibinfo{author}{Eckles, D.}
-\newblock \bibinfo{title}{Bootstrapping data arrays of arbitrary order}.
-\newblock \emph{\bibinfo{journal}{The Annals of Applied Statistics}}
-  \textbf{\bibinfo{volume}{6}}, \bibinfo{pages}{895--927}
-  (\bibinfo{year}{2012}).
-
-\bibitem{hesterberg2015}
-\bibinfo{author}{Hesterberg, T.~C.}
-\newblock \bibinfo{title}{What teachers should know about the bootstrap:
-  Resampling in the undergraduate statistics curriculum}.
-\newblock \emph{\bibinfo{journal}{The American Statistician}}
-  \textbf{\bibinfo{volume}{69}}, \bibinfo{pages}{371--386}
-  (\bibinfo{year}{2015}).
-
 \bibitem{tomascik2026repository}
 \bibinfo{author}{Toma{\v{s}}{\v{c}}{\'i}k, L.}
 \newblock \bibinfo{title}{Three-dimensional {FNO} and local-{LLM} flow
@@ -246,5 +231,20 @@
   (\bibinfo{year}{2026}).
 \newblock
   \urlprefix\url{https://github.com/Infinitiv525/DP-3D-experiments/releases/tag/fno-llm-confirmatory-v1}.
+
+\bibitem{owen2012bootstrapping}
+\bibinfo{author}{Owen, A.~B.} \& \bibinfo{author}{Eckles, D.}
+\newblock \bibinfo{title}{Bootstrapping data arrays of arbitrary order}.
+\newblock \emph{\bibinfo{journal}{The Annals of Applied Statistics}}
+  \textbf{\bibinfo{volume}{6}}, \bibinfo{pages}{895--927}
+  (\bibinfo{year}{2012}).
+
+\bibitem{hesterberg2015}
+\bibinfo{author}{Hesterberg, T.~C.}
+\newblock \bibinfo{title}{What teachers should know about the bootstrap:
+  Resampling in the undergraduate statistics curriculum}.
+\newblock \emph{\bibinfo{journal}{The American Statistician}}
+  \textbf{\bibinfo{volume}{69}}, \bibinfo{pages}{371--386}
+  (\bibinfo{year}{2015}).
 
 \end{thebibliography}

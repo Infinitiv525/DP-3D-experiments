@@ -26,6 +26,10 @@ submission or acceptance.
 - [Bibliography-style compatibility fix](changes/sn_nature_style_changes.diff)
 - [Migration and validation report](changes/MIGRATION_REPORT.md)
 - [Portable LaTeX source ZIP](archives/scientific_reports_source.zip)
+- [Executed experiment sources and verification guide](reproducibility/README.md)
+- [Portable experiment source ZIP](archives/executed_experiment_sources.zip)
+- [Submission-readiness changes](changes/PRIPRAVA_NA_ODOSLANIE.txt)
+- [Final PDF and content verification](changes/QA_REPORT.md)
 
 ## Editable article source
 
@@ -60,10 +64,12 @@ All original captions, numerical tables, equations, 28 bibliography records,
 and eight figure images are retained. The main manuscript uses five figures
 and three tables; the remaining three figures and two tables are in the
 supplement. The original appendix is preserved verbatim as Supplementary
-Note S1. Original author biographies are archived as
+Note without a number. Original author biographies are archived as
 [`source/author_biographies.txt`](source/author_biographies.txt).
-Only required publisher formatting, display references, and mandatory
-declarations differ from the approved article. No new experimental runs or
+Only required publisher formatting, display references, mandatory declarations,
+and the authorized source-restoration availability update differ from the
+approved article. The Methods section includes Code availability with a
+permanent link to the executed-source archive commit. No new experimental runs or
 inferential results were introduced.
 
 The cover letter records author-confirmed approval, absence of competing
@@ -74,9 +80,16 @@ date should be checked when it is actually submitted.
 The preceding article and statistical supplement remain at
 [`../fno-llm-confirmatory-v1/`](../fno-llm-confirmatory-v1/) and in the
 [existing artifact release](https://github.com/Infinitiv525/DP-3D-experiments/releases/tag/fno-llm-confirmatory-v1).
-The existing qualification about incomplete end-to-end executed-source
-restoration remains in the manuscript. This backup does not imply that this
-separate archival task has been completed.
+All 12 previously missing executed-source entries have been retrieved directly
+from Perun and match their historical SHA-256 values. Including dependencies,
+input metadata, held-out measurement, and recovery code, 49 distinct files
+were restored and verified against the original frozen records. The outdated
+source-restoration statement is updated in the manuscript. The Code
+availability hyperlink pins the source archive to commit
+[`663f88bba32c64af2b46e0c0f6da3fd3adf7ece7`](https://github.com/Infinitiv525/DP-3D-experiments/tree/663f88bba32c64af2b46e0c0f6da3fd3adf7ece7/publication/scientific_reports/reproducibility).
+The source bundle is separate from the existing statistical artifact release.
+Its standard-library verifier checks every archived file and the original
+hash records. No clean-machine installation or end-to-end rerun is claimed.
 
 ## Integrity
 
