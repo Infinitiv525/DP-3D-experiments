@@ -77,4 +77,6 @@ statistical analysis was performed.
 The local `sn-nature.bst` compatibility correction is unchanged. The previous
 migration and its GitHub commit remain part of the version history. This
 record and the current exact source diff supersede the earlier migration
-description; the cover letter remains unchanged.
+description. Author contributions follows References, with Additional
+information retained after it. The cover letter wording is unchanged apart
+from its updated date, 15 December 2026, in TXT, DOCX, and PDF.

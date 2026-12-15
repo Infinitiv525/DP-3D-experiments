@@ -29,6 +29,7 @@ submission or acceptance.
 - [Executed experiment sources and verification guide](reproducibility/README.md)
 - [Portable experiment source ZIP](archives/executed_experiment_sources.zip)
 - [Submission-readiness changes](changes/PRIPRAVA_NA_ODOSLANIE.txt)
+- [Submission instructions for Nikola](changes/POSTUP_PRE_NIKU.txt)
 - [Final PDF and content verification](changes/QA_REPORT.md)
 
 ## Editable article source
@@ -76,11 +77,14 @@ inferential results were introduced.
 Sections 2--5 each contain one short introductory sentence between the main
 section heading and its first subsection heading. Subsection titles and
 numbering are retained.
+Author contributions follows References, with Additional information after
+it. The statement wording is retained.
 
 The cover letter records author-confirmed approval, absence of competing
 interests, no concurrent journal consideration, and no prior editorial
 discussion about this work. It does not nominate reviewers. The letter's
-date should be checked when it is actually submitted.
+date is 15 December 2026 in the TXT, DOCX, and PDF versions. If submission
+takes place on a later day, update the letter date accordingly.
 
 The preceding article and statistical supplement remain at
 [`../fno-llm-confirmatory-v1/`](../fno-llm-confirmatory-v1/) and in the

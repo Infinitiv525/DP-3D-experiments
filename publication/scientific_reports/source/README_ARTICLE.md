@@ -18,6 +18,8 @@ Introduction--Results--Discussion--Methods ordering.
 - `zmeny_oproti_IEEE.txt`: the current list of remaining differences.
 - `article_ieee_to_scientific_reports.diff`: complete current source diff.
 - `article_text_only.diff`: prose comparison excluding formatting and relocation.
+- `POSTUP_PRE_NIKU.txt`: registration, upload categories, author metadata, and
+  final submission instructions for the corresponding author.
 - `reproducibility/`: 49 verified executed source/metadata files and original
   provenance, with a dependency-free integrity verifier.
 - `output/executed_experiment_sources.zip`: portable computational-source archive.
@@ -40,6 +42,9 @@ Author biographies are preserved verbatim in `author_biographies.txt` as
 metadata rather than IEEE biography blocks in the research manuscript.
 
 The Methods section now includes the required Code availability statement.
+Author contributions is placed after References, followed by Additional
+information. Its wording is unchanged. The cover letter date is
+15 December 2026 in TXT, DOCX, and PDF.
 Required end statements cover data availability, author contributions,
 competing interests, and correspondence. The existing generic disclosure
 of AI-assisted software preparation remains in Methods; the tool name is

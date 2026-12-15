@@ -3,6 +3,11 @@
 - Both TeX documents compile successfully; the final logs contain no undefined
   citations/references or overfull boxes.
 - Main manuscript: 19 pages; Supplementary Information: 4 pages.
+- Author contributions follows References in the compiled manuscript;
+  Additional information remains after Author contributions.
+- The cover letter remains one page, with date 15 December 2026 in its
+  TXT, DOCX, and rendered PDF versions. The existing document formatting
+  and all other cover-letter wording are retained.
 - All pages of the updated manuscript were rendered for visual inspection.
   Detail views cover the four section introductions requested by the supervisor.
   The earlier Methods declaration, reproducibility paragraph, and renamed

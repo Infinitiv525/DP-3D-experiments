@@ -2,13 +2,13 @@
   "repository": "Infinitiv525/DP-3D-experiments",
   "branch": "main",
   "folder": "publication/scientific_reports",
-  "base_commit": "2d8041875cb55563b4bcf899ba58b482eaa64ec6",
-  "scope": "Scientific Reports manuscript with supervisor-requested introductions before the first subsections of sections 2--5",
+  "base_commit": "2f91503f1c556c6ad5a6ce3221ea7714e0c14890",
+  "scope": "Scientific Reports submission materials with Author contributions after References, cover letter dated 15 December 2026, and current submission instructions",
   "approved_abstract_words": 197,
   "approved_scientific_body_restored": true,
   "manifest_excludes_itself": true,
-  "file_count_excluding_manifest": 105,
-  "total_bytes_excluding_manifest": 6519681,
+  "file_count_excluding_manifest": 106,
+  "total_bytes_excluding_manifest": 6531539,
   "files": [
     {
       "path": ".gitattributes",
@@ -22,13 +22,13 @@
     },
     {
       "path": "archives/scientific_reports_source.zip",
-      "bytes": 1340973,
-      "sha256": "005ef2be6386daa88c6e9f5f9cda2f7263fe7c03cefe7a7c5729ad9c61ba1d39"
+      "bytes": 1341238,
+      "sha256": "38ec343d7b64af1ac6bca4c29a7451866a30c2e7b126b481428162f209a8e1e8"
     },
     {
       "path": "changes/article_ieee_to_scientific_reports.diff",
       "bytes": 31910,
-      "sha256": "07dae78d6d5f3e121871e8b4e0dda5e92ac3d124e3a970a4a28e3e7ce11bde7c"
+      "sha256": "39d707d1ca44c0130e043bec88c360be5ca0b4ba15f125b01cf9f4b88e2f56d4"
     },
     {
       "path": "changes/article_text_only.diff",
@@ -37,18 +37,23 @@
     },
     {
       "path": "changes/MIGRATION_REPORT.md",
-      "bytes": 4340,
-      "sha256": "5295dbebdb2063b7cc7060e6074adfe2c00198f2f7a60cae934ad08f9226ccde"
+      "bytes": 4500,
+      "sha256": "73da9e0df93f0f39ca038c9720aee3456a118aec0dbb4d9e5101a1d45ad24025"
+    },
+    {
+      "path": "changes/POSTUP_PRE_NIKU.txt",
+      "bytes": 9473,
+      "sha256": "6de1a6f0d4e345e5d4b2aee2e4c39172acc49267bc1cf1e476cdd2a7e689e617"
     },
     {
       "path": "changes/PRIPRAVA_NA_ODOSLANIE.txt",
-      "bytes": 2479,
-      "sha256": "f0abb246b8a7171040de34cdda259ae7ae00c4d0b674b50071fffd0ff7765040"
+      "bytes": 2798,
+      "sha256": "6b52080d88b47cdc6731ef5b483ceb9bc0cd0c49b4bc44e5f6fac46ea5606102"
     },
     {
       "path": "changes/QA_REPORT.md",
-      "bytes": 1832,
-      "sha256": "37bbb50172b5816950599c056964fa56d42fa1a63dbdc1c91135f50c773e2d83"
+      "bytes": 2158,
+      "sha256": "775f5760033d0bf2e3905fc68158af09ef15db3e6bfb95af0cb6c59ed92de239"
     },
     {
       "path": "changes/sn_nature_style_changes.diff",
@@ -57,28 +62,28 @@
     },
     {
       "path": "changes/zmeny_oproti_IEEE.txt",
-      "bytes": 7815,
-      "sha256": "b510be939a4825201029d08fa2d2ae783fd463ac8ab02e0faf7c13b82d716d69"
+      "bytes": 8203,
+      "sha256": "07f314f92ce12ef0286da8258a7570b71ddfb6d53979411b44569316483331be"
     },
     {
       "path": "cover_letter/cover_letter_scientific_reports.docx",
       "bytes": 38235,
-      "sha256": "a8b2213aeced1b2bd735d067900dbd8f07adc179827bc153cc84a31043b5c6d6"
+      "sha256": "4b5070adb6cdfa60128f9d5e24e7bd6f488761c951ffe006a6b9dd9f037b7e21"
     },
     {
       "path": "cover_letter/cover_letter_scientific_reports.pdf",
       "bytes": 92187,
-      "sha256": "3c2e58e97b3c5ef0a45ed8501799446c80a636fdf5a4531c777cefe205a7b02f"
+      "sha256": "c50ea14194922d5ae21a8670235a38023ff508d2a7c84c0710ac862ce603248e"
     },
     {
       "path": "cover_letter/cover_letter_scientific_reports.txt",
       "bytes": 2675,
-      "sha256": "e55b712c78122f7228c4367a95bab57cb779a7f8f2bf6ec138f20c0d8ec638b7"
+      "sha256": "0c2821bd27ad2ad6edbd51e4fec9da778a21d54cf4897516a9757885dc3b2f34"
     },
     {
       "path": "manuscript/article_scientific_reports.pdf",
-      "bytes": 1385904,
-      "sha256": "7f48c83bef9c545b506694d5b4f1eab1d00754d32ccbf214ca5db6179bf20c3a"
+      "bytes": 1385934,
+      "sha256": "5a6290ac2eddcca0d2f99480790e7ecf481627b5b52dff72751ca7c3307fc1f5"
     },
     {
       "path": "manuscript/supplementary_information.pdf",
@@ -87,8 +92,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 6065,
-      "sha256": "80caff965ce74a350be3fdae8d38225d8f047b060e0d6dac516cefab19e27714"
+      "bytes": 6332,
+      "sha256": "34bf5c7a5d1ce984fbd020256d0b06f24ffa4a334d8f6a927b735bdb403ed7c2"
     },
     {
       "path": "reproducibility/executed_sources/public_data/flowbench/937c672604d4c9f39aceedf1fa2f0a603695264b/uniform64_native_gauge/pressure_gauge_audit.json",
@@ -407,8 +412,8 @@
     },
     {
       "path": "source/article.tex",
-      "bytes": 48879,
-      "sha256": "79c4d03150e80926026f6fd363eed0d548ba58f8f07acf0cdd686989bda5bff5"
+      "bytes": 48880,
+      "sha256": "ef60415c97a66e6ae2a587f8d1e035c782df9c2ba0df0790e1780e099d78e508"
     },
     {
       "path": "source/article_figures/fig0_workflow.png",
@@ -507,18 +512,18 @@
     },
     {
       "path": "source/migration_manifest.json",
-      "bytes": 2288,
-      "sha256": "5b1eefb68a3f1c43dd702239cc0cdde8fbb3fa70fd7247bb82403f8c2aaccec6"
+      "bytes": 2440,
+      "sha256": "876579abc8bcbb85675cf971932c59b2e4de5814a5a12fb70b748bd986562eeb"
     },
     {
       "path": "source/MIGRATION_REPORT.md",
-      "bytes": 4340,
-      "sha256": "5295dbebdb2063b7cc7060e6074adfe2c00198f2f7a60cae934ad08f9226ccde"
+      "bytes": 4500,
+      "sha256": "73da9e0df93f0f39ca038c9720aee3456a118aec0dbb4d9e5101a1d45ad24025"
     },
     {
       "path": "source/README_ARTICLE.md",
-      "bytes": 4773,
-      "sha256": "767a8e37c3c94b7ec6c0eda774d61b8840a65d05f89f067d40a4650009718aaf"
+      "bytes": 5090,
+      "sha256": "3f8b5a513a79bb81b4bb4d490c064a7cf55c355dadfa4d179999ed745d3faf77"
     },
     {
       "path": "source/sn-jnl.cls",
@@ -542,5 +547,13 @@
     "Four introductory sentences before the first subsections of sections 2--5"
   ],
   "executed_source_archive_commit": "663f88bba32c64af2b46e0c0f6da3fd3adf7ece7",
-  "verified_executed_source_files": 49
+  "verified_executed_source_files": 49,
+  "back_matter_order": [
+    "Data availability",
+    "Acknowledgment",
+    "References",
+    "Author contributions",
+    "Additional information"
+  ],
+  "cover_letter_date": "15 December 2026"
 }

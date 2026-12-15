@@ -480,7 +480,7 @@
  
  \section*{Acknowledgment}
  The authors thank the Technical University of Ko{\v{s}}ice for access to the
-@@ -905,33 +819,24 @@
+@@ -905,33 +819,25 @@
  preparation, language editing, and LaTeX formatting. The authors verified the
  scientific content and retain full responsibility for the article.
  
@@ -488,24 +488,8 @@
 +Computational resources were provided by the HPC Perun system at the
 +Technical University of Ko{\v{s}}ice under project perun2601449.
 +
-+\section*{Author contributions}
-+L.T. conceived and designed the experiments, developed the software, performed
-+the experiments, curated and analysed the data, prepared the visualisations,
-+and wrote the original manuscript. N.{\'A}. contributed the theoretical
-+background, provided access to high-performance computing resources, and
-+critically reviewed and edited the manuscript. N.T. contributed to the
-+analysis and interpretation of the results and to the preparation, review,
-+and editing of the manuscript.
-+
-+\section*{Additional information}
-+\textbf{Competing interests.} The authors declare no competing interests.
-+
-+Supplementary Information accompanies this manuscript. Correspondence and
-+requests for materials should be addressed to Nikola
-+Toma{\v{s}}{\v{c}}{\'i}kov{\'a} (\texttt{nikola.tomascikova@tuke.sk}).
-+
  \bibliography{article_references}
--
+ 
 -\begin{IEEEbiographynophoto}{Luk{\'a}{\v{s}} Toma{\v{s}}{\v{c}}{\'i}k}
 -is pursuing the Ph.D. degree with the Department of Computers and Informatics,
 -Faculty of Electrical Engineering and Informatics, Technical University of
@@ -532,6 +516,22 @@
 -\end{IEEEbiographynophoto}
 -
 -\EOD
++\section*{Author contributions}
++L.T. conceived and designed the experiments, developed the software, performed
++the experiments, curated and analysed the data, prepared the visualisations,
++and wrote the original manuscript. N.{\'A}. contributed the theoretical
++background, provided access to high-performance computing resources, and
++critically reviewed and edited the manuscript. N.T. contributed to the
++analysis and interpretation of the results and to the preparation, review,
++and editing of the manuscript.
++
++\section*{Additional information}
++\textbf{Competing interests.} The authors declare no competing interests.
++
++Supplementary Information accompanies this manuscript. Correspondence and
++requests for materials should be addressed to Nikola
++Toma{\v{s}}{\v{c}}{\'i}kov{\'a} (\texttt{nikola.tomascikova@tuke.sk}).
++
  \end{document}
 
 --- /dev/null

@@ -115,7 +115,7 @@ prílohy, čísel v tabuľkách, kontrolných súčtov obrázkov a bibliografie.
 
 Úplný aktuálny riadkový rozdiel je v
 article_ieee_to_scientific_reports.diff. Vedecké výsledky sa neprepočítali.
-Sprievodný list zostáva nezmenený.
+Znenie sprievodného listu je zachované okrem dátumu: 15 December 2026.
 
 7. OBNOVENIE EXPERIMENTÁLNYCH ZDROJOV
 
@@ -137,13 +137,20 @@ Evaluation and Statistical Analysis a Results je medzi hlavným
 nadpisom a prvým podnadpisom po jednej krátkej úvodnej vete.
 Podnadpisy sa neodstraňovali ani neprečíslovali. Výsledky sa nemenili.
 
+9. UMIESTNENIE AUTORSKÝCH PRÍSPEVKOV A DÁTUM LISTU
+
+Author contributions je presunuté za References; Additional information
+zostáva za ním. Znenie oboch vyhlásení je rovnaké. Sprievodný list má
+v TXT, DOCX a PDF dátum 15 December 2026. Aktualizovaný návod pre Niku
+už tento vyriešený formálny bod neuvádza ako prekážku odoslania.
+
 KONTROLNÉ SÚČTY SHA-256
 
 ACCESS_latex_template_20260513/article.tex:
 fadd1576bdd71db5ff013d7cb74d763e06d9c4b1b7890b8021b5834d7f0a5d1f
 
 sn-article-template/article.tex:
-79c4d03150e80926026f6fd363eed0d548ba58f8f07acf0cdd686989bda5bff5
+ef60415c97a66e6ae2a587f8d1e035c782df9c2ba0df0790e1780e099d78e508
 
 sn-article-template/supplementary.tex:
 d153d5dbfd1b312cafb1c2c96ca4e860ae536a82a0a009f6390e86fbb144e7c8
