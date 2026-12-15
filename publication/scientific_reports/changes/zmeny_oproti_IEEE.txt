@@ -10,7 +10,8 @@ Aktuálna verzia: sn-article-template/article.tex a supplementary.tex.
   jeho názvy modelov, p-hodnota, formulácie či označenie GPU-resident p99.
 - Plný názov a pôvodné kľúčové slová sú rovnaké.
 - Metódy, výsledky, diskusia, závery a poradie častí zostávajú rovnaké.
-  Výnimkou sú povinné vyhlásenia a schválená aktualizácia dostupnosti kódu.
+  Výnimkou sú povinné vyhlásenia, schválená aktualizácia dostupnosti kódu
+  a štyri krátke úvodné vety doplnené podľa pripomienky školiteľa.
 - Pôvodné poradie hlavných častí je obnovené:
   Introduction;
   Background and Related Work;
@@ -107,6 +108,8 @@ check_migration.py overuje celý odborný text a poradie častí po
 normalizácii medzier a technických odkazov. Výnimkami sú povinné metodické
 AI vyhlásenie, Code availability, schválená aktualizácia odseku o obnovení
 zdrojov a umiestnenie/zalamovanie presunutých objektov.
+Ďalšou výslovne overovanou výnimkou sú štyri úvodné vety medzi
+hlavnými nadpismi a prvými podnadpismi v častiach 2 až 5.
 Samostatne overuje úplnú zhodu abstraktu, každého popisu, pôvodnej
 prílohy, čísel v tabuľkách, kontrolných súčtov obrázkov a bibliografie.
 
@@ -127,13 +130,20 @@ Ide o overenie a archiváciu zdrojov; celý experiment sa znovu nespúšťal.
 Označenie Supplementary Note je bez čísla. Výsledky sa nemenili.
 Archív je v reproducibility/ a output/executed_experiment_sources.zip.
 
+8. PRIPOMIENKA ŠKOLITEĽA K NADPISOM
+
+V častiach Background and Related Work, Materials and Methods,
+Evaluation and Statistical Analysis a Results je medzi hlavným
+nadpisom a prvým podnadpisom po jednej krátkej úvodnej vete.
+Podnadpisy sa neodstraňovali ani neprečíslovali. Výsledky sa nemenili.
+
 KONTROLNÉ SÚČTY SHA-256
 
 ACCESS_latex_template_20260513/article.tex:
 fadd1576bdd71db5ff013d7cb74d763e06d9c4b1b7890b8021b5834d7f0a5d1f
 
 sn-article-template/article.tex:
-b504b80ff8c915485c8ce849c02c227a33973c6faa303d4cacf150929b2a4be7
+79c4d03150e80926026f6fd363eed0d548ba58f8f07acf0cdd686989bda5bff5
 
 sn-article-template/supplementary.tex:
 d153d5dbfd1b312cafb1c2c96ca4e860ae536a82a0a009f6390e86fbb144e7c8

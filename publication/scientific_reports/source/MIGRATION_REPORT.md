@@ -10,6 +10,8 @@ The authoritative content source is the approved IEEE manuscript
 - All approved scientific methods, results, discussion, and conclusions,
   including all section titles and their original order. The authorized
   source-availability paragraph now records completed restoration accurately.
+  Sections 2--5 also include the four supervisor-requested introductory
+  sentences before their first subsections.
 - Separate Background, Materials and Methods before Results, Evaluation
   and Statistical Analysis, Limitations, Reproducibility and Data
   Availability, and Conclusion.
@@ -47,7 +49,10 @@ verbatim appendix preservation, five unchanged numerical tables, eight
 unchanged image hashes, 28 citation keys, and byte-identical BibTeX input.
 The only exclusions from body equality are the two mandatory Methods
 declarations, the authorized update of the source-availability paragraph,
-float placement and formatting, and display-item references moved by quota.
+the four documented section introductions, float placement and formatting,
+and display-item references moved by quota. The checker verifies that each
+of sections 2--5 contains its exact approved introductory sentence before
+the first subsection.
 
 ## Executed-source restoration
 

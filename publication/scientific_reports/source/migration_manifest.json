@@ -22,7 +22,13 @@
   ],
   "preserved_ieee_source_sha256": "fadd1576bdd71db5ff013d7cb74d763e06d9c4b1b7890b8021b5834d7f0a5d1f",
   "preserved_bibliography_sha256": "32e36c279dee303722ba63603e47f10ffde0fcd3506eb41ecd8504c869173ccd",
-  "migration_policy": "Minimal mandatory Scientific Reports adaptation; approved IEEE abstract, scientific results and section order retained; authorized code-availability update after source restoration",
+  "migration_policy": "Minimal Scientific Reports adaptation; approved IEEE abstract, scientific results and section order retained; authorized availability updates and four section introductions requested by the supervisor",
+  "editorial_section_introductions": {
+    "sec:background": "The study builds on fluid surrogate modeling, physics-informed learning, neural operators, and sequential hyperparameter optimization.",
+    "sec:methods": "The experimental protocol fixes the data split, FNO architecture, search space, training budget, and configuration-selection rules before comparing the methods.",
+    "sec:evaluation": "The evaluation combines held-out predictive error, paired statistical comparisons, and separate measurements of computational cost and inference latency.",
+    "sec:results": "We compare the methods in terms of held-out accuracy, search behavior, training diagnostics, and computational performance."
+  },
   "approved_abstract_sha256_normalized_whitespace": "3916a2c02defb1dc601e4d2a92e436e8066cbaa7cfa88f031fab21aab199f23f",
   "original_appendix_location": "Supplementary Note (unnumbered)",
   "restored_experiment_sources": {

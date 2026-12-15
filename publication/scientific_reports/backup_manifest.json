@@ -2,13 +2,13 @@
   "repository": "Infinitiv525/DP-3D-experiments",
   "branch": "main",
   "folder": "publication/scientific_reports",
-  "base_commit": "663f88bba32c64af2b46e0c0f6da3fd3adf7ece7",
-  "scope": "Approved Scientific Reports manuscript with restored, hash-verified experiment sources, Code availability and unnumbered Supplementary Note",
+  "base_commit": "2d8041875cb55563b4bcf899ba58b482eaa64ec6",
+  "scope": "Scientific Reports manuscript with supervisor-requested introductions before the first subsections of sections 2--5",
   "approved_abstract_words": 197,
   "approved_scientific_body_restored": true,
   "manifest_excludes_itself": true,
   "file_count_excluding_manifest": 105,
-  "total_bytes_excluding_manifest": 6513311,
+  "total_bytes_excluding_manifest": 6519681,
   "files": [
     {
       "path": ".gitattributes",
@@ -22,33 +22,33 @@
     },
     {
       "path": "archives/scientific_reports_source.zip",
-      "bytes": 1340275,
-      "sha256": "853d25dc8c4e3cf42cc8fe0c8ef436e1503c51860afd8556442da093e2911250"
+      "bytes": 1340973,
+      "sha256": "005ef2be6386daa88c6e9f5f9cda2f7263fe7c03cefe7a7c5729ad9c61ba1d39"
     },
     {
       "path": "changes/article_ieee_to_scientific_reports.diff",
-      "bytes": 30706,
-      "sha256": "5dc813ecc7e095fb2e6a625dd4614f14c8e009905182cbf488034215527a7fce"
+      "bytes": 31910,
+      "sha256": "07dae78d6d5f3e121871e8b4e0dda5e92ac3d124e3a970a4a28e3e7ce11bde7c"
     },
     {
       "path": "changes/article_text_only.diff",
-      "bytes": 2854,
-      "sha256": "ab5662da2053c7f0d0f5710f0822df92fda2f8ef5f96a6397d93a67550325007"
+      "bytes": 3592,
+      "sha256": "dfe266c1196fbd5bb45cd5a3f63028af061e6244dcef7c0d500d2fe6792105a4"
     },
     {
       "path": "changes/MIGRATION_REPORT.md",
-      "bytes": 4054,
-      "sha256": "41bad2336329f35684740c3133250795692a5e20122374845f42570f781e56a5"
+      "bytes": 4340,
+      "sha256": "5295dbebdb2063b7cc7060e6074adfe2c00198f2f7a60cae934ad08f9226ccde"
     },
     {
       "path": "changes/PRIPRAVA_NA_ODOSLANIE.txt",
-      "bytes": 2066,
-      "sha256": "8f6562b7d4dc7e9b3fe9f563010e33f4154df327408d46da5fe6f79e73206b97"
+      "bytes": 2479,
+      "sha256": "f0abb246b8a7171040de34cdda259ae7ae00c4d0b674b50071fffd0ff7765040"
     },
     {
       "path": "changes/QA_REPORT.md",
-      "bytes": 1661,
-      "sha256": "499a633d0b419f586768145f4359d20f5420b551275f595c338a38ae8f0b1591"
+      "bytes": 1832,
+      "sha256": "37bbb50172b5816950599c056964fa56d42fa1a63dbdc1c91135f50c773e2d83"
     },
     {
       "path": "changes/sn_nature_style_changes.diff",
@@ -57,8 +57,8 @@
     },
     {
       "path": "changes/zmeny_oproti_IEEE.txt",
-      "bytes": 7302,
-      "sha256": "41d54e3e7cb16937110756647caa80a6d2eca933039761aababdc7f2d9e774c8"
+      "bytes": 7815,
+      "sha256": "b510be939a4825201029d08fa2d2ae783fd463ac8ab02e0faf7c13b82d716d69"
     },
     {
       "path": "cover_letter/cover_letter_scientific_reports.docx",
@@ -77,8 +77,8 @@
     },
     {
       "path": "manuscript/article_scientific_reports.pdf",
-      "bytes": 1385623,
-      "sha256": "1ea21a94886e1b969880821e1c75a251c2cae0876473401b572096075cf430b6"
+      "bytes": 1385904,
+      "sha256": "7f48c83bef9c545b506694d5b4f1eab1d00754d32ccbf214ca5db6179bf20c3a"
     },
     {
       "path": "manuscript/supplementary_information.pdf",
@@ -87,8 +87,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 5830,
-      "sha256": "105f3c0e4915ae0ea8903401bac57f2b7c4017b0086e3878dc5b039b459f9449"
+      "bytes": 6065,
+      "sha256": "80caff965ce74a350be3fdae8d38225d8f047b060e0d6dac516cefab19e27714"
     },
     {
       "path": "reproducibility/executed_sources/public_data/flowbench/937c672604d4c9f39aceedf1fa2f0a603695264b/uniform64_native_gauge/pressure_gauge_audit.json",
@@ -407,8 +407,8 @@
     },
     {
       "path": "source/article.tex",
-      "bytes": 48301,
-      "sha256": "b504b80ff8c915485c8ce849c02c227a33973c6faa303d4cacf150929b2a4be7"
+      "bytes": 48879,
+      "sha256": "79c4d03150e80926026f6fd363eed0d548ba58f8f07acf0cdd686989bda5bff5"
     },
     {
       "path": "source/article_figures/fig0_workflow.png",
@@ -507,18 +507,18 @@
     },
     {
       "path": "source/migration_manifest.json",
-      "bytes": 1557,
-      "sha256": "942673c2af1c576d90d230b151ecf1e8a5fede1f56a8a6fc4152a0debf0c7e64"
+      "bytes": 2288,
+      "sha256": "5b1eefb68a3f1c43dd702239cc0cdde8fbb3fa70fd7247bb82403f8c2aaccec6"
     },
     {
       "path": "source/MIGRATION_REPORT.md",
-      "bytes": 4054,
-      "sha256": "41bad2336329f35684740c3133250795692a5e20122374845f42570f781e56a5"
+      "bytes": 4340,
+      "sha256": "5295dbebdb2063b7cc7060e6074adfe2c00198f2f7a60cae934ad08f9226ccde"
     },
     {
       "path": "source/README_ARTICLE.md",
-      "bytes": 4537,
-      "sha256": "9516aa77eed83bbb86a12d2d3a325e6990b2ac97fbfb8c1ee9475c1448474691"
+      "bytes": 4773,
+      "sha256": "767a8e37c3c94b7ec6c0eda774d61b8840a65d05f89f067d40a4650009718aaf"
     },
     {
       "path": "source/sn-jnl.cls",
@@ -538,7 +538,8 @@
   ],
   "authorized_scientific_body_updates": [
     "Required Methods declarations",
-    "Source-restoration availability update"
+    "Source-restoration availability update",
+    "Four introductory sentences before the first subsections of sections 2--5"
   ],
   "executed_source_archive_commit": "663f88bba32c64af2b46e0c0f6da3fd3adf7ece7",
   "verified_executed_source_files": 49

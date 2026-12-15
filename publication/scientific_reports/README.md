@@ -67,10 +67,15 @@ supplement. The original appendix is preserved verbatim as Supplementary
 Note without a number. Original author biographies are archived as
 [`source/author_biographies.txt`](source/author_biographies.txt).
 Only required publisher formatting, display references, mandatory declarations,
-and the authorized source-restoration availability update differ from the
+the authorized source-restoration availability update, and four brief section
+introductions requested by the supervisor differ from the
 approved article. The Methods section includes Code availability with a
 permanent link to the executed-source archive commit. No new experimental runs or
 inferential results were introduced.
+
+Sections 2--5 each contain one short introductory sentence between the main
+section heading and its first subsection heading. Subsection titles and
+numbering are retained.
 
 The cover letter records author-confirmed approval, absence of competing
 interests, no concurrent journal consideration, and no prior editorial

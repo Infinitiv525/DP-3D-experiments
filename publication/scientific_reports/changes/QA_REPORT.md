@@ -3,16 +3,18 @@
 - Both TeX documents compile successfully; the final logs contain no undefined
   citations/references or overfull boxes.
 - Main manuscript: 19 pages; Supplementary Information: 4 pages.
-- All pages were rendered for visual inspection. Detail views cover the new
-  Methods declaration, the revised reproducibility paragraph, and the renamed
-  supplementary heading. Text, figures, tables, page boundaries, and references
+- All pages of the updated manuscript were rendered for visual inspection.
+  Detail views cover the four section introductions requested by the supervisor.
+  The earlier Methods declaration, reproducibility paragraph, and renamed
+  supplementary heading remain verified. Text, figures, tables, page boundaries, and references
   remain readable without clipping or overlap.
 - `check_migration.py` passes: the original 197-word abstract, section order,
   every original caption, appendix text, five numerical tables, eight figure
   hashes, and all 28 bibliography keys are retained. The bibliography source
   is byte-identical to the approved IEEE version.
-- The only authorized changes within the scientific body are the mandatory
-  Methods declarations and the source-restoration availability update.
+- The authorized changes within the scientific body are the mandatory
+  Methods declarations, the source-restoration availability update, and four
+  short introductory sentences before the first subsections of sections 2--5.
 - All 49 archived source/metadata files match the original frozen training,
   held-out measurement, or recovery records; all 12 historical manifest entries
   match as well. Static local-module dependency inspection passed.

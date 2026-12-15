@@ -34,6 +34,14 @@ Aktualizované sú PDF, LaTeX ZIP, oba diffy a dokumentácia zmien.
 Abstrakt má pôvodných 197 slov. Výsledky, tabuľkové čísla, obrázky,
 bibliografické záznamy, poradie častí a pôvodná IEEE verzia sú zachované.
 
+4. ZÁVEREČNÁ PRIPOMIENKA ŠKOLITEĽA
+
+Medzi nadpis hlavnej časti a prvý podnadpis v častiach 2, 3, 4 a 5 bola
+doplnená vždy jedna krátka úvodná veta. Podnadpisy zostávajú zachované.
+Vety stručne uvádzajú teoretické východiská, metodiku, vyhodnotenie
+a výsledky. Nepribudli výsledkové tvrdenia ani nové experimenty.
+Aktualizované sú PDF, zdrojový ZIP, oba diffy a kontrolné manifesty.
+
 Pred skutočným odoslaním zostáva administratíva časopisu a krytie APC.
 Sprievodný list sa obsahovo nemenil; jeho dátum treba nastaviť podľa
 skutočného dňa odoslania. Článok nebol odoslaný do redakcie.

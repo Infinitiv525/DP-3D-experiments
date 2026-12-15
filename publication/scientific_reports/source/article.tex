@@ -108,6 +108,9 @@ family-wise error control, and paired-repeat bootstrap intervals.
 \section{Background and Related Work}
 \label{sec:background}
 
+The study builds on fluid surrogate modeling, physics-informed learning,
+neural operators, and sequential hyperparameter optimization.
+
 \subsection{From Reduced Fluid Models to Learned CFD}
 Acceleration methods differ in how much of the numerical solver they replace.
 Treuille \emph{et al.} demonstrated real-time fluid simulation in a
@@ -165,6 +168,9 @@ select four bounded hyperparameters.
 
 \section{Materials and Methods}
 \label{sec:methods}
+
+The experimental protocol fixes the data split, FNO architecture, search space,
+training budget, and configuration-selection rules before comparing the methods.
 
 \subsection{FlowBench Task and Leakage-Resistant Split}
 This study used the steady three-dimensional lid-driven-cavity Navier--Stokes
@@ -365,6 +371,9 @@ Section~\ref{sec:reproducibility}.
 \section{Evaluation and Statistical Analysis}
 \label{sec:evaluation}
 
+The evaluation combines held-out predictive error, paired statistical
+comparisons, and separate measurements of computational cost and inference latency.
+
 \subsection{Predictive Metrics}
 For each case, relative errors were
 \begin{align}
@@ -457,6 +466,9 @@ and were not part of the latency measurement.
 
 \section{Results}
 \label{sec:results}
+
+We compare the methods in terms of held-out accuracy, search behavior,
+training diagnostics, and computational performance.
 
 \subsection{Held-Out Predictive Accuracy}
 TPE obtained the lowest mean score and pressure error

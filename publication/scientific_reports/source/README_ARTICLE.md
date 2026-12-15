@@ -2,7 +2,8 @@
 
 The article deliberately retains the approved IEEE abstract, scientific
 wording, section titles, and section order, apart from the authorized
-source-availability update and required declarations. It uses the supplied `sn-jnl.cls`
+source-availability update, required declarations, and four brief section
+introductions requested by the supervisor. It uses the supplied `sn-jnl.cls`
 and Nature reference style, without adopting the journal's optional
 Introduction--Results--Discussion--Methods ordering.
 
@@ -28,6 +29,8 @@ body retains Introduction; Background and Related Work; Materials and
 Methods; Evaluation and Statistical Analysis; Results; Discussion;
 Limitations and Threats to Validity; Reproducibility and Data Availability;
 and Conclusion. All captions and table data retain their original wording.
+Sections 2, 3, 4, and 5 each open with one short sentence before their first
+subsection; the subsection headings remain in place.
 
 Only display-item references change where a figure or table moved to the
 supplement. Five figures and three tables remain in the article. The
@@ -55,7 +58,8 @@ python check_migration.py
 The checker verifies exact abstract wording and canonical equality of the
 approved scientific body and section order after excluding moved floats,
 the two mandatory Methods declarations, the specifically authorized
-source-availability update, and updated display references. It also
+source-availability update, the four documented section introductions,
+and updated display references. It also
 checks original captions, appendix text, numerical tables, image hashes,
 all 28 citation keys, and byte-identical bibliography data.
 
