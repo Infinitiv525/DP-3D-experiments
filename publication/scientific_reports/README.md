@@ -36,14 +36,21 @@ submission or acceptance.
 
 ## Editable article source
 
-The ZIP is also extracted under [source/](source/). It contains one complete
-`article.tex`, one complete `supplementary.tex`, the unchanged bibliography,
-the supplied document class, the local Nature bibliography style, and all
-eight figures in their original PNG form, with available SVG versions.
-The unmodified publisher bibliography style is retained under `source/bst/`
-for comparison with the corrected local copy.
+The [submission source ZIP](archives/scientific_reports_source.zip) contains
+exactly 14 files: `article.tex`, `supplementary.tex`, `article_references.bib`,
+`article.bbl`, `sn-jnl.cls`, `sn-nature.bst`, and the eight referenced PNG
+figures. It excludes working notes, correspondence, migration reports, diffs,
+submission instructions, build logs, portal-copy text, and unused SVG files.
+Only a nonprinting template-migration comment is omitted from the packaged TeX
+files. Scientific text and formal disclosures are unchanged.
 
-With a TeX distribution providing `latexmk`, run from `source/`:
+The broader [source backup](source/) additionally retains working records and
+original image alternatives; it is not the submission ZIP. The unmodified
+publisher bibliography style is retained under `source/bst/` for comparison
+with the corrected local copy.
+
+After extracting the ZIP into an empty folder, use a standard TeX distribution
+providing `latexmk` and run from that folder (the main entry point is `article.tex`):
 
 ```powershell
 latexmk -pdf -interaction=nonstopmode -halt-on-error article.tex

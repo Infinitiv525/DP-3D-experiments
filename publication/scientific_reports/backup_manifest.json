@@ -2,13 +2,13 @@
   "repository": "Infinitiv525/DP-3D-experiments",
   "branch": "main",
   "folder": "publication/scientific_reports",
-  "base_commit": "78f21946544d0999c352af3f95a7924bd0941710",
-  "scope": "Data-availability technical-check correction: identical manuscript and canonical portal-copy wording and three URLs; corrected PDF and source package",
+  "base_commit": "cb0ce6bc0904da82a9a8eab3911670ee8b89e600",
+  "scope": "Clean compilation-only manuscript ZIP: 14 required files; no working notes, migration records, correspondence, or unused assets; independently rebuilt and PDF-layout-text matched",
   "approved_abstract_words": 197,
   "approved_scientific_body_restored": true,
   "manifest_excludes_itself": true,
   "file_count_excluding_manifest": 108,
-  "total_bytes_excluding_manifest": 6542661,
+  "total_bytes_excluding_manifest": 6416852,
   "files": [
     {
       "path": ".gitattributes",
@@ -22,8 +22,8 @@
     },
     {
       "path": "archives/scientific_reports_source.zip",
-      "bytes": 1342674,
-      "sha256": "b03436280805a2fbb4cd6c83bdd65e74ccf2f89cba51278459b1974907cfd1e4"
+      "bytes": 1214247,
+      "sha256": "bca5d91c1c1685f232eec76aeb1418a768dbe5693e43a0c96dcb60da6ab7aca8"
     },
     {
       "path": "changes/article_ieee_to_scientific_reports.diff",
@@ -52,8 +52,8 @@
     },
     {
       "path": "changes/QA_REPORT.md",
-      "bytes": 2492,
-      "sha256": "5d7466fa54dcf754c48874536ad3df01a2b271895e661600bc0a6cae2b68db6c"
+      "bytes": 3815,
+      "sha256": "fb5923c4f1d8584105134e08b02a0b129223d181e4796f494489217ebe89a9fb"
     },
     {
       "path": "changes/sn_nature_style_changes.diff",
@@ -97,8 +97,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 7125,
-      "sha256": "524457d215803f984bcb48076bb21ef4561edfa2d247328629a0692d466c8fb7"
+      "bytes": 7591,
+      "sha256": "b445d6234b98a68bb473bf0e62a68b91bf0b732d33f4668caf3c3e6e45c03f53"
     },
     {
       "path": "reproducibility/executed_sources/public_data/flowbench/937c672604d4c9f39aceedf1fa2f0a603695264b/uniform64_native_gauge/pressure_gauge_audit.json",
@@ -532,8 +532,8 @@
     },
     {
       "path": "source/README_ARTICLE.md",
-      "bytes": 5649,
-      "sha256": "cea7dd9eab0d28e2e662ffddc51100eeb5ef3d121c08088355d8409ba3ff6277"
+      "bytes": 6478,
+      "sha256": "c2b4f892c1fedd62c5631433cb23e9a88722fb5b948d76fc6d7245566e5375dd"
     },
     {
       "path": "source/sn-jnl.cls",

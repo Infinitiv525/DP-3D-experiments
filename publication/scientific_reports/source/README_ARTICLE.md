@@ -12,7 +12,8 @@ Introduction--Results--Discussion--Methods ordering.
 - `output/pdf/article_scientific_reports.pdf`: main manuscript.
 - `output/pdf/supplementary_information.pdf`: original appendix as
   an unnumbered Supplementary Note, two moved tables, and three moved figures.
-- `output/scientific_reports_source.zip`: portable source package.
+- `output/scientific_reports_source.zip`: clean, compilation-only source package
+  for submission (14 files; no working notes, diffs, or correspondence).
 - `output/cover_letter_scientific_reports.docx` and the corresponding PDF
   under `output/pdf/`: the unchanged, author-confirmed cover letter.
 - `zmeny_oproti_IEEE.txt`: the current list of remaining differences.
@@ -57,18 +58,29 @@ and original acknowledgement wording have been restored. The original
 HPC project footnote is retained as a paragraph in Acknowledgment.
 The Data availability statement now displays the three full URLs rather than
 relying on numerical bibliography citations. The corresponding plain-text
-file is included in the portable source ZIP. The compiled manuscript has
+file is available separately and is excluded from the source ZIP. The compiled manuscript has
 20 pages; the supplementary PDF remains 4 pages.
 
 ## Build and verification
 
+After extracting `output/scientific_reports_source.zip`, compile the main
+entry point `article.tex` and the separate supplement `supplementary.tex`:
+
 ```powershell
 latexmk -pdf -interaction=nonstopmode -halt-on-error article.tex
 latexmk -pdf -interaction=nonstopmode -halt-on-error supplementary.tex
-python check_migration.py
 ```
 
-The checker verifies exact abstract wording and canonical equality of the
+The ZIP contains only the two TeX files, `article_references.bib`, `article.bbl`,
+`sn-jnl.cls`, `sn-nature.bst`, and the eight referenced PNG images. Standard
+LaTeX packages are supplied by the TeX distribution. No local paths, private
+instructions, migration reports, diffs, portal-copy text, build logs, or unused
+SVG copies are added. A nonprinting template-migration comment is omitted from
+each packaged TeX file; the manuscript text, references, figures, and formal
+disclosures are unchanged. Existing working records remain outside this ZIP.
+
+In the full working directory, `python check_migration.py` verifies exact
+abstract wording and canonical equality of the
 approved scientific body and section order after excluding moved floats,
 the two mandatory Methods declarations, the specifically authorized
 source-availability update, the four documented section introductions,
