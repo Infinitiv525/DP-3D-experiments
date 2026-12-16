@@ -30,6 +30,8 @@ submission or acceptance.
 - [Portable experiment source ZIP](archives/executed_experiment_sources.zip)
 - [Submission-readiness changes](changes/PRIPRAVA_NA_ODOSLANIE.txt)
 - [Submission instructions for Nikola](changes/POSTUP_PRE_NIKU.txt)
+- [Exact Data availability text for the portal](source/DATA_AVAILABILITY_FOR_PORTAL.txt)
+- [Data-link technical-check correction and response](changes/TECHNICKA_OPRAVA_ODKAZOV.txt)
 - [Final PDF and content verification](changes/QA_REPORT.md)
 
 ## Editable article source
@@ -49,7 +51,7 @@ latexmk -pdf -interaction=nonstopmode -halt-on-error supplementary.tex
 ```
 
 The source package was compiled and the rendered PDFs were inspected before
-backup. The main article has 19 single-column template pages and
+backup. The main article has 20 single-column template pages and
 Supplementary Information has 4 pages. These are author-template page counts,
 not the publisher's final typeset pagination.
 
@@ -79,6 +81,15 @@ section heading and its first subsection heading. Subsection titles and
 numbering are retained.
 Author contributions follows References, with Additional information after
 it. The statement wording is retained.
+
+For the data-link technical check, the formal Data availability paragraph
+displays the exact three complete URLs and the same wording as the saved
+portal-copy text. PDF URI targets have been verified. This replaces the
+earlier availability paragraph that relied on numerical bibliography citations.
+The scientific body and reported results are unchanged. The expanded statement
+accounts for the change from 19 to 20 template pages. The corresponding author
+must upload the corrected manuscript and copy the canonical statement into
+the existing journal submission; this GitHub update does not edit that portal.
 
 The cover letter records author-confirmed approval, absence of competing
 interests, no concurrent journal consideration, and no prior editorial

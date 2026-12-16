@@ -30,7 +30,7 @@ Nadpis Supplementary Note S1 je zmenený na Supplementary Note.
 Samotný pôvodný text poznámky sa nemenil. V hlavnom článku nebol
 žiadny textový odkaz na Note S1, ktorý by bolo treba prečíslovať.
 Aktualizované sú PDF, LaTeX ZIP, oba diffy a dokumentácia zmien.
-Článok má 19 strán a Supplementary Information 4 strany.
+Článok má po rozšírení Data availability 20 strán a Supplementary Information 4 strany.
 Abstrakt má pôvodných 197 slov. Výsledky, tabuľkové čísla, obrázky,
 bibliografické záznamy, poradie častí a pôvodná IEEE verzia sú zachované.
 
@@ -51,4 +51,14 @@ jeho formátovanie zostali zachované. Návod je v POSTUP_PRE_NIKU.txt.
 
 Pred skutočným odoslaním zostáva administratíva časopisu a krytie APC.
 Ak sa článok odošle v iný deň, upraviť dátum listu podľa skutočného dňa.
-Článok nebol odoslaný do redakcie.
+Autor potvrdil odoslanie článku do redakcie.
+
+6. TECHNICKÁ KONTROLA REDAKCIE: ODKAZY NA DÁTA
+
+Po výzve redakcie bolo Data availability v článku zjednotené s textom
+pripraveným do formulára. Presný text je v DATA_AVAILABILITY_FOR_PORTAL.txt.
+Rukopis aj tento súbor obsahujú rovnaké tri úplné URL. Po normalizácii
+medzier je rovnaké aj celé znenie. Overené sú aj URI ciele v PDF.
+Rozšírené vyhlásenie zväčšilo sadzbu na 20 strán. Vedecký obsah sa nemenil.
+Pokyny na opravu existujúceho podania a návrh odpovede sú v
+TECHNICKA_OPRAVA_ODKAZOV.txt. Podací systém nebol ovládaný.

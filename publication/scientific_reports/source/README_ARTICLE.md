@@ -20,6 +20,10 @@ Introduction--Results--Discussion--Methods ordering.
 - `article_text_only.diff`: prose comparison excluding formatting and relocation.
 - `POSTUP_PRE_NIKU.txt`: registration, upload categories, author metadata, and
   final submission instructions for the corresponding author.
+- `DATA_AVAILABILITY_FOR_PORTAL.txt`: exact text to paste into the submission
+  system; its complete wording and three URLs match the manuscript statement.
+- `TECHNICKA_OPRAVA_ODKAZOV.txt`: instructions and draft response for the
+  editorial technical check on data-availability links.
 - `reproducibility/`: 49 verified executed source/metadata files and original
   provenance, with a dependency-free integrity verifier.
 - `output/executed_experiment_sources.zip`: portable computational-source archive.
@@ -51,6 +55,10 @@ of AI-assisted software preparation remains in Methods; the tool name is
 used only in the unchanged Acknowledgment. The shared faculty affiliation
 and original acknowledgement wording have been restored. The original
 HPC project footnote is retained as a paragraph in Acknowledgment.
+The Data availability statement now displays the three full URLs rather than
+relying on numerical bibliography citations. The corresponding plain-text
+file is included in the portable source ZIP. The compiled manuscript has
+20 pages; the supplementary PDF remains 4 pages.
 
 ## Build and verification
 

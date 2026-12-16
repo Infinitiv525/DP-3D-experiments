@@ -31,6 +31,12 @@
   },
   "approved_abstract_sha256_normalized_whitespace": "3916a2c02defb1dc601e4d2a92e436e8066cbaa7cfa88f031fab21aab199f23f",
   "original_appendix_location": "Supplementary Note (unnumbered)",
+  "data_availability_statement_file": "DATA_AVAILABILITY_FOR_PORTAL.txt",
+  "data_availability_urls": [
+    "https://huggingface.co/datasets/BGLab/FlowBench",
+    "https://github.com/Infinitiv525/DP-3D-experiments/tree/09e1ac014dd12a2a2c53aacbc204f9f53c652803",
+    "https://github.com/Infinitiv525/DP-3D-experiments/releases/tag/fno-llm-confirmatory-v1"
+  ],
   "back_matter_order": [
     "Data availability",
     "Acknowledgment",

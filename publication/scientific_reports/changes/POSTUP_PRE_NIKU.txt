@@ -7,6 +7,9 @@ má v TXT, DOCX aj PDF dátum 15 December 2026. Hlavné obrázky, tabuľky a ich
 popisy zostávajú v texte, čo všeobecné pokyny na prvé podanie povoľujú.
 Ak sa článok odošle v iný deň, upraviť dátum listu na skutočný deň odoslania.
 Pred finálnym Submit skontrolovať nahraté súbory a údaje podľa bodu 7.
+Po výzve redakcie na zjednotenie dostupnosti dát použiť opravené PDF
+a presný text DATA_AVAILABILITY_FOR_PORTAL.txt. Postup opätovného
+odoslania existujúceho podania je v TECHNICKA_OPRAVA_ODKAZOV.txt.
 
 1. REGISTRÁCIA A PRIHLÁSENIE
 
@@ -47,7 +50,7 @@ Hlavné tri dokumenty a ich zaradenie v portáli:
 
 A. Manuscript / Main manuscript
    output\pdf\article_scientific_reports.pdf
-   Aktuálne 19 strán; obsahuje autorov, hlavný text, hlavné obrázky aj tabuľky.
+   Aktuálne 20 strán; obsahuje autorov, hlavný text, hlavné obrázky aj tabuľky.
    Nahrať jednu aktuálnu čistú verziu s Author contributions za References.
 
 B. Supplementary Information
@@ -131,8 +134,10 @@ Competing interests:
 The authors declare no competing interests.
 
 Author contributions: prevziať celé existujúce vyhlásenie z článku.
-Data availability a Code availability: prevziať príslušné vyhlásenia
-a doplniť funkčné odkazy, ak portál nepovoľuje iba číselné bibliografické citácie.
+Data availability: vložiť presný úplný obsah DATA_AVAILABILITY_FOR_PORTAL.txt,
+vrátane všetkých troch URL. Vyhlásenie v aktuálnom PDF obsahuje rovnaký text.
+URL ani revízie neskracovať a nenahrádzať bibliografickými číslami.
+Code availability: prevziať príslušné vyhlásenie a odkaz z článku.
 
 Verejný archív aktuálneho článku:
 https://github.com/Infinitiv525/DP-3D-experiments/tree/main/publication/scientific_reports

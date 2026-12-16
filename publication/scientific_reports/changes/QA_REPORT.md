@@ -2,14 +2,20 @@
 
 - Both TeX documents compile successfully; the final logs contain no undefined
   citations/references or overfull boxes.
-- Main manuscript: 19 pages; Supplementary Information: 4 pages.
+- Main manuscript: 20 pages; Supplementary Information: 4 pages.
+- The Data availability statement matches the entire canonical portal-copy
+  text after whitespace normalization. Its three full URLs are identical
+  in the TeX statement and plain-text file; the compiled PDF's URI targets
+  have also been checked.
 - Author contributions follows References in the compiled manuscript;
   Additional information remains after Author contributions.
 - The cover letter remains one page, with date 15 December 2026 in its
   TXT, DOCX, and rendered PDF versions. The existing document formatting
   and all other cover-letter wording are retained.
 - All pages of the updated manuscript were rendered for visual inspection.
-  Detail views cover the four section introductions requested by the supervisor.
+  Detail views cover the expanded Data availability statement and final
+  declarations. The four section introductions requested by the supervisor
+  remain verified.
   The earlier Methods declaration, reproducibility paragraph, and renamed
   supplementary heading remain verified. Text, figures, tables, page boundaries, and references
   remain readable without clipping or overlap.

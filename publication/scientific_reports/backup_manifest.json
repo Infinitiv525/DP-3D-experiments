@@ -2,13 +2,13 @@
   "repository": "Infinitiv525/DP-3D-experiments",
   "branch": "main",
   "folder": "publication/scientific_reports",
-  "base_commit": "2f91503f1c556c6ad5a6ce3221ea7714e0c14890",
-  "scope": "Scientific Reports submission materials with Author contributions after References, cover letter dated 15 December 2026, and current submission instructions",
+  "base_commit": "78f21946544d0999c352af3f95a7924bd0941710",
+  "scope": "Data-availability technical-check correction: identical manuscript and canonical portal-copy wording and three URLs; corrected PDF and source package",
   "approved_abstract_words": 197,
   "approved_scientific_body_restored": true,
   "manifest_excludes_itself": true,
-  "file_count_excluding_manifest": 106,
-  "total_bytes_excluding_manifest": 6531539,
+  "file_count_excluding_manifest": 108,
+  "total_bytes_excluding_manifest": 6542661,
   "files": [
     {
       "path": ".gitattributes",
@@ -22,38 +22,38 @@
     },
     {
       "path": "archives/scientific_reports_source.zip",
-      "bytes": 1341238,
-      "sha256": "38ec343d7b64af1ac6bca4c29a7451866a30c2e7b126b481428162f209a8e1e8"
+      "bytes": 1342674,
+      "sha256": "b03436280805a2fbb4cd6c83bdd65e74ccf2f89cba51278459b1974907cfd1e4"
     },
     {
       "path": "changes/article_ieee_to_scientific_reports.diff",
-      "bytes": 31910,
-      "sha256": "39d707d1ca44c0130e043bec88c360be5ca0b4ba15f125b01cf9f4b88e2f56d4"
+      "bytes": 32306,
+      "sha256": "03f114ed71287abfb83aa793062646f2ce4878f77b349220a7e9b896407e3b97"
     },
     {
       "path": "changes/article_text_only.diff",
-      "bytes": 3592,
-      "sha256": "dfe266c1196fbd5bb45cd5a3f63028af061e6244dcef7c0d500d2fe6792105a4"
+      "bytes": 4061,
+      "sha256": "3e466db336069b9d4a080a32f1edcbe8a12c26904e7ec471adbc13d169eab1d3"
     },
     {
       "path": "changes/MIGRATION_REPORT.md",
-      "bytes": 4500,
-      "sha256": "73da9e0df93f0f39ca038c9720aee3456a118aec0dbb4d9e5101a1d45ad24025"
+      "bytes": 5121,
+      "sha256": "dffcf7a13de27ddcc78bb54a226b2b5521249e335f622a92765fa3029ffeefa6"
     },
     {
       "path": "changes/POSTUP_PRE_NIKU.txt",
-      "bytes": 9473,
-      "sha256": "6de1a6f0d4e345e5d4b2aee2e4c39172acc49267bc1cf1e476cdd2a7e689e617"
+      "bytes": 9833,
+      "sha256": "429adccfe54727ff05dfb09677e56a2b289e8faaadbe8c1b35acc3c629618168"
     },
     {
       "path": "changes/PRIPRAVA_NA_ODOSLANIE.txt",
-      "bytes": 2798,
-      "sha256": "6b52080d88b47cdc6731ef5b483ceb9bc0cd0c49b4bc44e5f6fac46ea5606102"
+      "bytes": 3405,
+      "sha256": "d1231c67c9acf6e168de9b2e2344a061fc11b9fdc8ad076ff486e1e40126819d"
     },
     {
       "path": "changes/QA_REPORT.md",
-      "bytes": 2158,
-      "sha256": "775f5760033d0bf2e3905fc68158af09ef15db3e6bfb95af0cb6c59ed92de239"
+      "bytes": 2492,
+      "sha256": "5d7466fa54dcf754c48874536ad3df01a2b271895e661600bc0a6cae2b68db6c"
     },
     {
       "path": "changes/sn_nature_style_changes.diff",
@@ -61,9 +61,14 @@
       "sha256": "bcb3d405f5f3a1529772316a3d4790b036b3f5dcffd413d3a04b46e461b12fc7"
     },
     {
+      "path": "changes/TECHNICKA_OPRAVA_ODKAZOV.txt",
+      "bytes": 2294,
+      "sha256": "1ef71babed1e49cc9bee868c0772e5134dfdea3c483605393c2f3f7ec26caa74"
+    },
+    {
       "path": "changes/zmeny_oproti_IEEE.txt",
-      "bytes": 8203,
-      "sha256": "07f314f92ce12ef0286da8258a7570b71ddfb6d53979411b44569316483331be"
+      "bytes": 8707,
+      "sha256": "d62ff6768b07e2b8ed3a83dc71e99fb324633878266fb4c094da396481ef34dd"
     },
     {
       "path": "cover_letter/cover_letter_scientific_reports.docx",
@@ -82,8 +87,8 @@
     },
     {
       "path": "manuscript/article_scientific_reports.pdf",
-      "bytes": 1385934,
-      "sha256": "5a6290ac2eddcca0d2f99480790e7ecf481627b5b52dff72751ca7c3307fc1f5"
+      "bytes": 1386577,
+      "sha256": "7856b9a015974288d6fc253d5e9ef7e35fe7bbae799f698d8dbd92f10beb8ed5"
     },
     {
       "path": "manuscript/supplementary_information.pdf",
@@ -92,8 +97,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 6332,
-      "sha256": "34bf5c7a5d1ce984fbd020256d0b06f24ffa4a334d8f6a927b735bdb403ed7c2"
+      "bytes": 7125,
+      "sha256": "524457d215803f984bcb48076bb21ef4561edfa2d247328629a0692d466c8fb7"
     },
     {
       "path": "reproducibility/executed_sources/public_data/flowbench/937c672604d4c9f39aceedf1fa2f0a603695264b/uniform64_native_gauge/pressure_gauge_audit.json",
@@ -412,8 +417,8 @@
     },
     {
       "path": "source/article.tex",
-      "bytes": 48880,
-      "sha256": "ef60415c97a66e6ae2a587f8d1e035c782df9c2ba0df0790e1780e099d78e508"
+      "bytes": 49271,
+      "sha256": "1278b299ba961510293746c50a25139126b5f5d3f078bba1398f9c7e98e117f4"
     },
     {
       "path": "source/article_figures/fig0_workflow.png",
@@ -511,19 +516,24 @@
       "sha256": "638d68f5b0e92ffb25d64d29c7334e1bac6bbf54574b602bc633af8d96e1fd9b"
     },
     {
+      "path": "source/DATA_AVAILABILITY_FOR_PORTAL.txt",
+      "bytes": 734,
+      "sha256": "504b0b329362b4fe65517624239ba5082043caaea22cd36daf3b7d8f91dfbcc3"
+    },
+    {
       "path": "source/migration_manifest.json",
-      "bytes": 2440,
-      "sha256": "876579abc8bcbb85675cf971932c59b2e4de5814a5a12fb70b748bd986562eeb"
+      "bytes": 2800,
+      "sha256": "ff4ff892600faf44d33433325743fe2472aa9d654155a37a1b43aebf6c205a72"
     },
     {
       "path": "source/MIGRATION_REPORT.md",
-      "bytes": 4500,
-      "sha256": "73da9e0df93f0f39ca038c9720aee3456a118aec0dbb4d9e5101a1d45ad24025"
+      "bytes": 5121,
+      "sha256": "dffcf7a13de27ddcc78bb54a226b2b5521249e335f622a92765fa3029ffeefa6"
     },
     {
       "path": "source/README_ARTICLE.md",
-      "bytes": 5090,
-      "sha256": "3f8b5a513a79bb81b4bb4d490c064a7cf55c355dadfa4d179999ed745d3faf77"
+      "bytes": 5649,
+      "sha256": "cea7dd9eab0d28e2e662ffddc51100eeb5ef3d121c08088355d8409ba3ff6277"
     },
     {
       "path": "source/sn-jnl.cls",
@@ -555,5 +565,13 @@
     "Author contributions",
     "Additional information"
   ],
-  "cover_letter_date": "15 December 2026"
+  "cover_letter_date": "15 December 2026",
+  "data_availability_urls": [
+    "https://huggingface.co/datasets/BGLab/FlowBench",
+    "https://github.com/Infinitiv525/DP-3D-experiments/tree/09e1ac014dd12a2a2c53aacbc204f9f53c652803",
+    "https://github.com/Infinitiv525/DP-3D-experiments/releases/tag/fno-llm-confirmatory-v1"
+  ],
+  "canonical_portal_statement_sha256": "504b0b329362b4fe65517624239ba5082043caaea22cd36daf3b7d8f91dfbcc3",
+  "main_manuscript_pages": 20,
+  "portal_update_performed_by_agent": false
 }

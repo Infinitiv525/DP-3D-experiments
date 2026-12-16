@@ -144,13 +144,22 @@ zostáva za ním. Znenie oboch vyhlásení je rovnaké. Sprievodný list má
 v TXT, DOCX a PDF dátum 15 December 2026. Aktualizovaný návod pre Niku
 už tento vyriešený formálny bod neuvádza ako prekážku odoslania.
 
+10. ZHODA ODKAZOV NA DÁTA PO TECHNICKEJ KONTROLE REDAKCIE
+
+Data availability bolo nahradené plným znením pripraveným do formulára,
+vrátane priamej URL FlowBench a dvoch zhodných URL archívov. Jednotný
+text je v DATA_AVAILABILITY_FOR_PORTAL.txt. Zhoda celého textu a troch
+URL sa kontroluje automaticky; overené sú aj URI ciele v PDF.
+Ostatný obsah článku sa nemenil. Rozšírenie vyhlásenia predĺžilo sadzbu
+z 19 na 20 strán. Existujúce podanie v portáli musí aktualizovať Nika.
+
 KONTROLNÉ SÚČTY SHA-256
 
 ACCESS_latex_template_20260513/article.tex:
 fadd1576bdd71db5ff013d7cb74d763e06d9c4b1b7890b8021b5834d7f0a5d1f
 
 sn-article-template/article.tex:
-ef60415c97a66e6ae2a587f8d1e035c782df9c2ba0df0790e1780e099d78e508
+1278b299ba961510293746c50a25139126b5f5d3f078bba1398f9c7e98e117f4
 
 sn-article-template/supplementary.tex:
 d153d5dbfd1b312cafb1c2c96ca4e860ae536a82a0a009f6390e86fbb144e7c8

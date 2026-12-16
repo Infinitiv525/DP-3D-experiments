@@ -68,7 +68,7 @@ hash records using only the Python standard library. The source archive and
 the unchanged statistical artifact release serve different purposes. No
 clean-machine end-to-end rerun or additional experiment was performed.
 
-The main manuscript has 19 template pages; the separate supplement
+The main manuscript has 20 template pages; the separate supplement
 has 4. Both compile without errors, undefined references/citations,
 or overfull boxes. The publisher class can emit underfull spacing diagnostics.
 Rendering is checked before delivery. No new experiment or inferential
@@ -80,3 +80,14 @@ record and the current exact source diff supersede the earlier migration
 description. Author contributions follows References, with Additional
 information retained after it. The cover letter wording is unchanged apart
 from its updated date, 15 December 2026, in TXT, DOCX, and PDF.
+
+## Data-availability link alignment
+
+The formal Data availability statement contains the exact wording and three
+full URLs in `DATA_AVAILABILITY_FOR_PORTAL.txt`, matching the previously
+prepared portal text. Source-level comparison checks complete textual equality
+after whitespace normalization; the compiled PDF's actual URI targets were
+verified. The scientific body, abstract, results, figures, tables, and
+bibliography remain unchanged. The additional displayed URLs account for
+the change from 19 to 20 template pages. Updating and resubmitting the actual
+journal portal remains the corresponding author's action.

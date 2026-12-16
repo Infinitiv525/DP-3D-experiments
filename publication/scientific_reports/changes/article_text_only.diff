@@ -50,16 +50,23 @@
 +retraining also requires the external FlowBench inputs, a Linux/Slurm environment, and an NVIDIA
 +H200-class GPU.
  
-@@ -529,2 +557,8 @@
+@@ -529,2 +557,15 @@
  
 +Data availability
 +
-+FlowBench inputs are available from the dataset authors [9]. The frozen experimental records and
-+statistical reproduction materials are available in the versioned research repository and
-+artifact release [25, 26]. Access and reproduction details are provided in Section 8.
++The steady three-dimensional lid-driven-cavity data analysed in this study are publicly
++available from the FlowBench dataset at https://huggingface.co/datasets/BGLab/FlowBench
++(revision 937c672604d4c9f39aceedf1fa2f0a603695264b), under the CC BY-NC 4.0 licence. The frozen
++experimental records, per-repeat scores, derived tables and figures, and materials needed to
++reproduce the statistical analyses are publicly available in the versioned research repository
++at
++https://github.com/Infinitiv525/DP-3D-experiments/tree/09e1ac014dd12a2a2c53aacbc204f9f53c652803
++and the artifact release at
++https://github.com/Infinitiv525/DP-3D-experiments/releases/tag/fno-llm-confirmatory-v1. The
++external FlowBench input arrays are not redistributed.
 +
  Acknowledgment
-@@ -538 +572,16 @@
+@@ -538 +579,16 @@
  
 +Author contributions
 +

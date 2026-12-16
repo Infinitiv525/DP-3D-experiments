@@ -1,0 +1,43 @@
+TECHNICKÁ OPRAVA: ZHODA DATA AVAILABILITY V ČLÁNKU A PORTÁLI
+
+Redakcia požiadala o zjednotenie odkazov na dostupnosť dát.
+V samostatnom vyhlásení v článku bol FlowBench uvedený bibliografickou
+citáciou, kým text pripravený do formulára obsahoval jeho priamu URL.
+
+OPRAVA V RUKOPISE
+
+Data availability v article.tex obsahuje rovnaké úplné znenie ako
+DATA_AVAILABILITY_FOR_PORTAL.txt, vrátane rovnakých troch URL.
+Kontrola porovnáva celý text po normalizácii medzier a cieľové URL.
+V zostavenom PDF boli skontrolované aj skutočné ciele hypertextových odkazov.
+Rozšírené vyhlásenie s úplnými URL predĺžilo sadzbu článku na 20 strán.
+Výsledky, abstrakt, tabuľky, obrázky a bibliografické záznamy sa nemenili.
+Pôvodné release archívy a schválený IEEE rukopis zostávajú zachované.
+
+ČO MÁ UROBIŤ NIKA
+
+1. Otvoriť existujúce podanie cez odkaz z e-mailu redakcie.
+2. Nahradiť hlavný rukopis aktuálnym article_scientific_reports.pdf.
+   Ak podanie používa LaTeX, nahradiť aj scientific_reports_source.zip;
+   hlavným dokumentom je article.tex.
+3. V poli Data availability ponechať Yes a celý text nahradiť presným
+   obsahom DATA_AVAILABILITY_FOR_PORTAL.txt. Nič doň nepridávať, neskracovať
+   URL, nemeniť commit ani nepoužiť namiesto URL číselné bibliografické citácie.
+4. Skontrolovať náhľad rukopisu aj obsah poľa v portáli: všetky tri odkazy
+   musia byť rovnaké, vrátane konkrétnej Git revízie a release tagu.
+5. Ak je k dispozícii pole na odpoveď redakcii, po vykonaní bodov 2 až 4
+   možno vložiť anglický text uvedený nižšie.
+6. Dokončiť požadovanú úpravu v rámci existujúceho podania a znovu ho
+   potvrdiť/odoslať. Nezakladať nový rukopis.
+
+TEXT ODPOVEDE PO ZJEDNOTENÍ PDF A FORMULÁRA
+
+Thank you for identifying this discrepancy. We have harmonised the Data
+availability statement in the manuscript and the submission system. The
+wording and all three data availability URLs are now identical in both locations.
+
+ROZSAH VYKONANEJ PRÁCE
+
+Pripravené sú opravený rukopis, zdrojový ZIP, jednotný text do formulára
+a aktualizovaná dokumentácia. Prihlásené podanie v systéme časopisu nebolo
+ovládané ani znovu odoslané; jeho zmenu vykoná korespondenčná autorka.
